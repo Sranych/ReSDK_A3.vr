@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -11,6 +11,7 @@ class(GMExtended) extends(GMStationBase)
 	var(name,"Тихий день");
 	var(desc,"Свободный режим. Развлекайтесь");
 	var(descExtended,"Ещё один относительно спокойный день.");
+	getterconst_func(getLocationDisplayName,"Грязноямск");
 	
 	var(deadThreshold,20);//порог смертности для завершения раунда
 	

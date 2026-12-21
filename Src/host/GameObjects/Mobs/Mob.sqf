@@ -1,11 +1,12 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
 
 #include "..\..\engine.hpp"
 #include "..\..\oop.hpp"
+#include "..\..\struct.hpp"
 #include "..\GameConstants.hpp"
 #include "..\..\PointerSystem\pointers.hpp"
 #include "..\..\ServerRpc\serverRpc.hpp"
@@ -317,6 +318,8 @@ region(Connect control events)
 		callSelf(onSyncPain);
 		callSelf(recalcBloodLoss);
 
+		netSyncObjVar(getSelf(owner),"rv_name",getVar(getSelf(client),name));
+		
 		callSelfParams(loadActions,null);
 
 		//хандлер звуков шагов
@@ -419,7 +422,14 @@ region(Connect control events)
 			];
 		};
 
-		format[_rand + _postrand,callSelfParams(getNameEx,"кто")] + _commonInfo + _medMes;
+		private _displayName = callSelfParams(getNameEx,"кто");
+		if (!_isSelf && {!isTypeOf(_usr,MobObserver)} && {!callSelfParams(isEmptySlot,INV_FACE)}) then {
+			private _faceItem = callSelfParams(getItemInSlot,INV_FACE);
+			if (isTypeOf(_faceItem,ItemMask) && {callFunc(_faceItem,hideIdentity)}) then {
+				_displayName = ifcheck(callSelf(isMale),"Незнакомец","Незнакомка");
+			};
+		};
+		format[_rand + _postrand,_displayName] + _commonInfo + _medMes;
 	};
 	
 	func(mindSay)

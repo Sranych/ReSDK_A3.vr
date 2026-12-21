@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -15,6 +15,7 @@ class(GMTVTGame) extends(GMStationBase)
 	var(desc,"Противостояние бойцов двух сторон."); //Описание краткое для голосований например
 	var(descExtended,"Новая Армия воюет с забытым поселением.");
 	
+	getterconst_func(getLocationDisplayName,"Где-то в пещерах");
 	getterconst_func(getLobbySoundName,"lobby\Faces_of_War.ogg");
 	getterconst_func(getLobbyBackground,PATH_PICTURE("lobby\tvtlobby.paa"));
 	getterconst_func(getReqPlayersMin,2);
@@ -425,7 +426,7 @@ class(GMTVTGame) extends(GMStationBase)
 	func(pickHeadUniform)
 	{
 		objParams();
-		private _l = ["hatshemag","hatoldushanka","workercap","cookercap","","","",""];
+		private _l = ["hatshemag","HatUshankaUp2","workercap","cookercap","","","",""];
 		if (getSelf(stage)>=1) then {
 			_l pushBack "CombatHat";
 			_l pushBack "CombatHat";
@@ -513,7 +514,7 @@ class(GMTVTGame) extends(GMStationBase)
 			};
 			callSelfParams(pickFirstWeapon,_mob arg getVar(_mob,mainHand));
 			//Разведчик
-			_m = ["SmallBackpack",_mob,INV_BACKPACK] call createItemInInventory;
+			_m = ["LeatherBackpackBrown",_mob,INV_BACKPACK] call createItemInInventory;
 			_itm = ["CampfireCreator",_m] call createItemInContainer;
 			setVar(_itm,fuelLeft,60*randInt(10,20));
 			["MatchBox",_cloth] call createItemInContainer;

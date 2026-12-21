@@ -67,11 +67,11 @@
           "name":"Рандомные шапки Лазутчика",
           "type":"array[classname]",
           "value":[
-            "HatOldUshanka",
+            "HatUshankaUp2",
             "HatUshanka",
             "WorkerCap",
-            "WorkerCoolCap",
-            "HatGrayOldUshanka"
+            "WorkerCap2",
+            "HatUshankaUp2"
           ],
           "category":"localvar",
           "group":"",

@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -191,6 +191,7 @@ interactCombat_load = {
 		_butt = [_d,BUTTON,sizes,_ctg] call createWidget; \
 		_butt setvariable ['mode',_mode]; \
 		_butt ctrlSetText name; \
+		interactCombat_map_defTypeWidgets set [_mode,_butt]; \
 		_butt ctrlAddEventHandler ["MouseButtonUp",interactCombat_onPressDef]; \
 		_butt ctrlSetTextColor [0.275,0.58,0,1]
 
@@ -394,4 +395,7 @@ interactCombat_syncView_onSBH = {
 	cd_curSelection = _tz;
 	call interactMenu_syncCurSelection;
 	
+	#ifdef SP_MODE
+	call sp_gui_syncInventoryVisible;
+	#endif
 }; rpcAdd("onSBH",interactCombat_syncView_onSBH);

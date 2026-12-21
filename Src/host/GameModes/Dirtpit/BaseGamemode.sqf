@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -488,6 +488,10 @@ class(GMStationIdeologyDictatorship) extends(GMStationIdeology)
 		callFuncParams(_docs,makeRegList,_mob arg _id);
 
 		private _baseRole = getVar(_mob,basicRole);
+
+		// disallow documents outside dirtpit
+		if (isTypeOf(_baseRole,IZabrodokBaseRole)) exitWith {};
+
 		private _class = callFunc(_baseRole,getClassName);
 
 		if (_class == "RHead") exitwith {
@@ -583,6 +587,7 @@ endclass
 class(GMStationIdeologyCavecity) extends(GMStationIdeology)
 	var(name,"Пещероград");
 	var(desc,"Община в пещерах");
+	getter_func(canVisible,false);
 
 	func(onStarted)
 	{
@@ -762,7 +767,7 @@ class(GMStationIdeologyCavecity) extends(GMStationIdeology)
 				};
 				for "_x" from 1 to randInt(10,15) do {
 					[
-						pick ["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],
+						pick ["HatUshankaUp2","HatUshanka","WorkerCap","WorkerCap2","HatUshankaUp"],
 					_cont] call createItemInContainer;
 				};
 				continue;

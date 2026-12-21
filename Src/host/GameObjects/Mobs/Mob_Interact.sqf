@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -733,6 +733,7 @@ region(Throwing)
 			true;
 		} count ["dx","throw"];
 		private _modThrow = 0;
+		modvar(_modThrow) + callFunc(_item,getThrowSkillModifier);
 		if callSelf(hasPainWithSuppress) then {
 			modvar(_modThrow) - 1;
 		};

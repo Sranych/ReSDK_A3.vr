@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -34,3 +34,4 @@ verb(wpnopnmode,"Оружие",noargs) //пример: разломить, со�
 	verb(spinrev,"Крутить барабан",noargs)
 	verb(dropammorev,"Опустошить барабан",noargs)
 verb(showOrgans,"Внутренности",noargs)
+verb(replacegrenadepin,"Вставить чеку",noargs)

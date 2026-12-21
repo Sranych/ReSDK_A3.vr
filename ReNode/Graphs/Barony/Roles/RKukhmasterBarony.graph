@@ -26,7 +26,7 @@
             -1
           ],
           "name":"Кухмастер",
-          "desc":"Главный кухарь всего имения. \nУ него есть небольшая забегаловка на первом этаже замка, в котором он иногда подкармливает местную стражу, но в основном его задачей является готовка всяческих изысков на баронский стол.\nВ последние смены, правда, всю еду выкупили и пора бы закупиться. \nТак еще и какие-то важные люди едут - надо подготовиться.",
+          "desc":"Главный кухарь всего имения. \nЗаведует роскошной столовой в главном зале замка, в которой он иногда подкармливает местную стражу, но чаще он принимает всяческих приезжих особ или кормит самого барона и его семью.\nКомандует своим помощником - поварешкой.\nВ последние смены, правда, вся еду потратили по всяческим поводам и пора бы зайти на склад к гриблану за пополнением. \nТак еще и какие-то важные люди едут - надо подготовиться.",
           "_deadTimeout":350,
           "_currentBaseSkills":[
             [
@@ -38,11 +38,11 @@
               11.0
             ],
             [
-              9.0,
+              10.0,
               11.0
             ],
             [
-              9.0,
+              10.0,
               11.0
             ]
           ],
@@ -50,15 +50,15 @@
             [
               "Готовка",
               [
-                2.0,
-                4.0
+                5.0,
+                6.0
               ]
             ],
             [
               "Фермерство",
               [
-                1.0,
-                3.0
+                5.0,
+                6.0
               ]
             ],
             [
@@ -72,10 +72,11 @@
               "Ножи",
               [
                 1.0,
-                2.0
+                1.0
               ]
             ]
-          ]
+          ],
+          "count":1
         },
         "methods":{
           "_canVisibleAfterStartConst":false
@@ -85,15 +86,15 @@
       "graphVersion":2
     },
     "mpos":[
-      1164.636981587063,
-      -191.6581588976776,
-      1430.0133480573775,
-      1345.8949158187083
+      2072.5445107521155,
+      -633.1907931851047,
+      1043.2480650161042,
+      981.8805317798626
     ],
-    "mzoom":-0.54
+    "mzoom":0.05
   },
   "nodes":{
-    "0x2094e63a050":{
+    "0x2b1c6ff50a0":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_Blueprint_Event_16x",
       "name":"Выдача снаряжения",
@@ -117,8 +118,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":279.0,
-      "height":131.10000000000002,
+      "width":243.0,
+      "height":108.55000000000001,
       "pos":[
         268.91374977387056,
         137.91485317802596
@@ -128,7 +129,7 @@
       "subgraph_session":{},
       "class_":"methods.ScriptedRole.getEquipment_0"
     },
-    "0x2094e63b410":{
+    "0x2b1c6ff78f0":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_Blueprint_Cast_16x",
       "name":"Преобразовать тип",
@@ -153,8 +154,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":382.0,
-      "height":133.75,
+      "width":324.0,
+      "height":123.5,
       "pos":[
         605.8674821049345,
         150.16881602510054
@@ -167,7 +168,7 @@
       },
       "class_":"control.castto"
     },
-    "0x20953447a50":{
+    "0x2b1c7092d80":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
       "name":"Задать количество в стаке",
@@ -191,8 +192,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":299.0,
-      "height":167.60000000000002,
+      "width":256.0,
+      "height":149.10000000000002,
       "pos":[
         3159.2723596605447,
         136.72985737287692
@@ -206,7 +207,7 @@
       },
       "class_":"methods.Stack.setStackCount_0"
     },
-    "0x20953444510":{
+    "0x2b1c7100500":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
       "name":"Задать типы ключа",
@@ -230,8 +231,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":324.0,
-      "height":171.8,
+      "width":321.0,
+      "height":153.3,
       "pos":[
         3072.546664649269,
         -222.15724798465544
@@ -245,7 +246,7 @@
       },
       "class_":"methods.Key._setKeyOwnerWrapper_0"
     },
-    "0x2094e45d410":{
+    "0x2b1c7100fb0":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
       "name":"Создать предмет в контейнере",
@@ -269,8 +270,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":349.0,
-      "height":134.8,
+      "width":296.0,
+      "height":124.55,
       "pos":[
         2684.529049915795,
         -34.171237491328355
@@ -283,7 +284,7 @@
       },
       "class_":"func.createItemInContainer"
     },
-    "0x2094be2a4d0":{
+    "0x2b1c7100aa0":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_Blueprint_Sequence_16x",
       "name":"Последовательность",
@@ -308,8 +309,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":294.0,
-      "height":109.60000000000001,
+      "width":251.0,
+      "height":99.35000000000001,
       "pos":[
         1385.2870553193407,
         206.92073551054133
@@ -345,19 +346,6 @@
           ],
           "type":"Exec",
           "style":1
-        },
-        {
-          "name":"Действие 2",
-          "multi_connection":false,
-          "display_name":true,
-          "color":[
-            255,
-            255,
-            255,
-            255
-          ],
-          "type":"Exec",
-          "style":1
         }
       ],
       "custom":{
@@ -366,7 +354,7 @@
       },
       "class_":"operators.sequence"
     },
-    "0x2094e481c90":{
+    "0x2b1c7101eb0":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_Blueprint_Sequence_16x",
       "name":"Последовательность",
@@ -391,8 +379,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":294.0,
-      "height":109.60000000000001,
+      "width":251.0,
+      "height":102.5,
       "pos":[
         2289.34018638454,
         -187.19432433631448
@@ -441,6 +429,19 @@
           ],
           "type":"Exec",
           "style":1
+        },
+        {
+          "name":"Действие 3",
+          "multi_connection":false,
+          "display_name":true,
+          "color":[
+            255,
+            255,
+            255,
+            255
+          ],
+          "type":"Exec",
+          "style":1
         }
       ],
       "custom":{
@@ -449,7 +450,7 @@
       },
       "class_":"operators.sequence"
     },
-    "0x2094e480ad0":{
+    "0x2b1c7101d00":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
       "name":"Создать предмет в контейнере",
@@ -473,8 +474,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":349.0,
-      "height":134.8,
+      "width":296.0,
+      "height":124.55,
       "pos":[
         2559.881268138387,
         207.16145145492814
@@ -487,7 +488,7 @@
       },
       "class_":"func.createItemInContainer"
     },
-    "0x209533632d0":{
+    "0x2b1c7101a30":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\node_base.png",
       "name":"RandInt",
@@ -512,8 +513,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":209.0,
-      "height":102.80000000000001,
+      "width":184.0,
+      "height":92.3,
       "pos":[
         2960.280177670589,
         349.500664852907
@@ -581,7 +582,7 @@
       },
       "class_":"math.randomInt"
     },
-    "0x209532cccd0":{
+    "0x2b1c7187050":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":[
         "data\\icons\\pill_16x.png",
@@ -609,8 +610,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":383.0,
-      "height":187.8,
+      "width":369.0,
+      "height":166.3,
       "pos":[
         3778.415775273099,
         -105.72196208798462
@@ -620,11 +621,11 @@
       "subgraph_session":{},
       "custom":{
         "Цель":"Объект GameObject",
-        "Значение":"Ключ кухмастер"
+        "Значение":"Ключ кухмастера"
       },
       "class_":"fields.GameObject.name_0.set"
     },
-    "0x209532ce150":{
+    "0x2b1c7187f20":{
       "type_":"runtime_domain.RuntimeNode",
       "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
       "name":"Создать предмет в инвентаре",
@@ -648,47 +649,8 @@
       "disabled":false,
       "selected":false,
       "visible":true,
-      "width":462.0,
-      "height":185.20000000000002,
-      "pos":[
-        1937.721554918271,
-        465.17004206554896
-      ],
-      "layout_direction":0,
-      "port_deletion_allowed":false,
-      "subgraph_session":{},
-      "custom":{
-        "Тип предмета":"CookerCap",
-        "Слот":"Голова"
-      },
-      "class_":"func.createItemInInventory"
-    },
-    "0x2094e458410":{
-      "type_":"runtime_domain.RuntimeNode",
-      "icon":"data\\icons\\icon_BluePrintEditor_Function_16px",
-      "name":"Создать предмет в инвентаре",
-      "color":[
-        0,
-        69,
-        104
-      ],
-      "border_color":[
-        74,
-        84,
-        85,
-        255
-      ],
-      "text_color":[
-        255,
-        255,
-        255,
-        180
-      ],
-      "disabled":false,
-      "selected":false,
-      "visible":true,
-      "width":462.0,
-      "height":185.20000000000002,
+      "width":366.0,
+      "height":169.70000000000002,
       "pos":[
         1776.8386942935285,
         -5.455112660740042
@@ -697,201 +659,244 @@
       "port_deletion_allowed":false,
       "subgraph_session":{},
       "custom":{
-        "Тип предмета":"CookerCloth",
+        "Тип предмета":"BarmenCloth",
         "Слот":"Одеяния"
       },
       "class_":"func.createItemInInventory"
+    },
+    "0x2b1c7101970":{
+      "type_":"runtime_domain.RuntimeNode",
+      "icon":[
+        "data\\icons\\pill_16x.png",
+        "#ff00ff"
+      ],
+      "name":"Имя",
+      "color":[
+        255,
+        0,
+        255,
+        255
+      ],
+      "border_color":[
+        74,
+        84,
+        85,
+        255
+      ],
+      "text_color":[
+        255,
+        255,
+        255,
+        180
+      ],
+      "disabled":false,
+      "selected":false,
+      "visible":true,
+      "width":369.0,
+      "height":166.3,
+      "pos":[
+        2578.1741673587558,
+        -594.9759008196834
+      ],
+      "layout_direction":0,
+      "port_deletion_allowed":false,
+      "subgraph_session":{},
+      "custom":{
+        "Цель":"Объект GameObject",
+        "Значение":"Одежда кухмастера"
+      },
+      "class_":"fields.GameObject.name_0.set"
     }
   },
   "connections":[
     {
       "out":[
-        "0x2094e63a050",
+        "0x2b1c6ff50a0",
         "Выход"
       ],
       "in":[
-        "0x2094e63b410",
+        "0x2b1c6ff78f0",
         "Вход"
       ]
     },
     {
       "out":[
-        "0x2094e63a050",
+        "0x2b1c6ff50a0",
         "Моб"
       ],
       "in":[
-        "0x2094e63b410",
+        "0x2b1c6ff78f0",
         "Входной объект"
       ]
     },
     {
       "out":[
-        "0x2094e63b410",
+        "0x2b1c6ff78f0",
         "Успешное преобразование"
       ],
       "in":[
-        "0x2094be2a4d0",
+        "0x2b1c7100aa0",
         "Вход"
       ]
     },
     {
       "out":[
-        "0x2094e63b410",
+        "0x2b1c6ff78f0",
         "Объект"
       ],
       "in":[
-        "0x2094e458410",
-        "Персонаж"
-      ]
-    },
-    {
-      "out":[
-        "0x2094e63b410",
-        "Объект"
-      ],
-      "in":[
-        "0x209532ce150",
+        "0x2b1c7187f20",
         "Персонаж"
       ]
     },
     {
       "in":[
-        "0x20953447a50",
+        "0x2b1c7092d80",
         "Вход"
       ],
       "out":[
-        "0x2094e480ad0",
+        "0x2b1c7101d00",
         "Выход"
       ]
     },
     {
       "in":[
-        "0x20953447a50",
+        "0x2b1c7092d80",
         "Цель"
       ],
       "out":[
-        "0x2094e480ad0",
+        "0x2b1c7101d00",
         "Предмет"
       ]
     },
     {
       "in":[
-        "0x20953447a50",
+        "0x2b1c7092d80",
         "Количество"
       ],
       "out":[
-        "0x209533632d0",
+        "0x2b1c7101a30",
         "Результат"
       ]
     },
     {
       "in":[
-        "0x20953444510",
+        "0x2b1c7100500",
         "Вход"
       ],
       "out":[
-        "0x2094e45d410",
+        "0x2b1c7100fb0",
         "Выход"
       ]
     },
     {
       "in":[
-        "0x20953444510",
+        "0x2b1c7100500",
         "Цель"
       ],
       "out":[
-        "0x2094e45d410",
+        "0x2b1c7100fb0",
         "Предмет"
       ]
     },
     {
       "out":[
-        "0x20953444510",
+        "0x2b1c7100500",
         "Выход"
       ],
       "in":[
-        "0x209532cccd0",
+        "0x2b1c7187050",
         "Вход"
       ]
     },
     {
       "in":[
-        "0x2094e45d410",
+        "0x2b1c7100fb0",
         "Вход"
       ],
       "out":[
-        "0x2094e481c90",
+        "0x2b1c7101eb0",
         "Действие 1"
       ]
     },
     {
       "in":[
-        "0x2094e45d410",
+        "0x2b1c7100fb0",
         "Контейнер"
       ],
       "out":[
-        "0x2094e458410",
+        "0x2b1c7187f20",
         "Предмет"
       ]
     },
     {
       "out":[
-        "0x2094e45d410",
+        "0x2b1c7100fb0",
         "Предмет"
       ],
       "in":[
-        "0x209532cccd0",
+        "0x2b1c7187050",
         "Цель"
       ]
     },
     {
       "out":[
-        "0x2094be2a4d0",
+        "0x2b1c7100aa0",
         "Действие 1"
       ],
       "in":[
-        "0x2094e458410",
-        "Вход"
-      ]
-    },
-    {
-      "out":[
-        "0x2094be2a4d0",
-        "Действие 2"
-      ],
-      "in":[
-        "0x209532ce150",
+        "0x2b1c7187f20",
         "Вход"
       ]
     },
     {
       "in":[
-        "0x2094e481c90",
+        "0x2b1c7101eb0",
         "Вход"
       ],
       "out":[
-        "0x2094e458410",
+        "0x2b1c7187f20",
         "Выход"
       ]
     },
     {
       "out":[
-        "0x2094e481c90",
+        "0x2b1c7101eb0",
         "Действие 2"
       ],
       "in":[
-        "0x2094e480ad0",
+        "0x2b1c7101d00",
+        "Вход"
+      ]
+    },
+    {
+      "out":[
+        "0x2b1c7101eb0",
+        "Действие 3"
+      ],
+      "in":[
+        "0x2b1c7101970",
         "Вход"
       ]
     },
     {
       "in":[
-        "0x2094e480ad0",
+        "0x2b1c7101d00",
         "Контейнер"
       ],
       "out":[
-        "0x2094e458410",
+        "0x2b1c7187f20",
         "Предмет"
+      ]
+    },
+    {
+      "out":[
+        "0x2b1c7187f20",
+        "Предмет"
+      ],
+      "in":[
+        "0x2b1c7101970",
+        "Цель"
       ]
     }
   ]

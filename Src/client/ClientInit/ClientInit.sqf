@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -33,6 +33,15 @@ if (not_equals(relicta_version,client_version) && isMultiplayer) exitWith {
     endMission "LOSER";
 };
 
+#ifndef EDITOR
+productVersion params ["", "", "", "", "_buildType"];
+if (_buildType != "Stable") exitWith {
+    errorformat("Wrong build type: %1",_buildType);
+    private _msg = format["Недопустимый тип билда: %1. Переключитесь на Stable ветку.",_buildType];
+    rpcCall("clientDisconnect",vec2("Вы были отключены от сервера",_msg));
+};
+#endif
+
 _canload_ = true;
 //validate gamma and squad
 if (isMultiplayer) then {
@@ -54,6 +63,8 @@ if (isMultiplayer) then {
 if (!_canload_) exitWith {error("Unknown reason of cannot load client")};
 
 player allowDamage false;
+
+call vs_audio_init;
 
 client_sys_loaded = true; //flag for skip static asserts on client
 

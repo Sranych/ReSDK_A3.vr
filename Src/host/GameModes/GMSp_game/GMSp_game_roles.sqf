@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -38,7 +38,8 @@ class(GMSp_game_BasicRole) extends(BasicRole) // BasicRole - базовая ро
 	var(classWoman,"MobWoman");
 
 	// Если данное поле true, то после смерти персонажа игрока сразу вернет в лобби вместо возможности зайти в призрака
-	var(returnInLobbyAfterDead,true);
+	var(returnInLobbyAfterDead,false);
+	var(deadTimeout,999999);
 
 	getter_func(spawnLocation,null);
 

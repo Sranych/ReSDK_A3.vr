@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -297,6 +297,36 @@ class(ElectricalShield) extends(ElectronicDeviceNode)
 		};
 	};
 
+	//! Принудительно соединяет все провода и восстанавливает питание щитка.
+	func(__enableAllWires)
+	{
+		objParams();
+		for "_i" from 0 to (count getSelf(wiresState)) - 1 do {
+			if ((getSelf(wiresState) select _i) == 0) then {
+				callSelfParams(onWireChangeState,_i);
+			};
+		};
+		setSelf(disabledWires,0);
+		setSelf(disabledSource,0);
+		callSelfParams(setEnable,true);
+		callSelf(updateNDisplay);
+	};
+
+endclass
+
+editor_attribute("EditorGenerated")
+class(ElectricalShieldSmall2) extends(ElectricalShield)
+	var(model,"metro_ob\model\big_box.p3d");
+endclass
+
+editor_attribute("EditorGenerated")
+class(ElectricalShieldBlock) extends(ElectricalShield)
+	var(model,"ml_exodusnew\svetonychka\svetonychka.p3d");
+endclass
+
+editor_attribute("EditorGenerated")
+class(ElectricalShieldRed) extends(ElectricalShield)
+	var(model,"ml_shabut\elboxxx\elbox.p3d");
 endclass
 
 class(ElectricalShieldSmall) extends(ElectricalShield)

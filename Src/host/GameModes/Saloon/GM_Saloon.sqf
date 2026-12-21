@@ -1,9 +1,10 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
 #include <..\GameMode.h>
+#include <..\..\ServerRpc\serverRpc.hpp>
 
 editor_attribute("CodeOnyGamemode")
 class(GMSaloon) extends(GMBase)
@@ -73,6 +74,7 @@ class(GMSaloon) extends(GMBase)
 	
 	var(duration,60 * 60); //1 час
 	getterconst_func(getMapName,"Saloon");
+	getterconst_func(getLocationDisplayName,"Злачник");
 	
 	var(task,nullPtr);
 	var(taskList,["Saloon_Task_Portfel" arg "Saloon_Task_Docs" arg "Saloon_Task_Kill"]);
@@ -147,7 +149,6 @@ class(GMSaloon) extends(GMBase)
 			callFunc(_gen,beginUpdateGenerator);
 		};
 		setVar(_gen,energyleft,100000000);
-		
 
 		if (count cm_allClients >= 20) then {	
 			setSelf(duration,60* (60*2));
@@ -199,7 +200,7 @@ class(GMSaloon) extends(GMBase)
 			for "_i" from 1 to randInt(0,5) do {["CombatHat",_yashsVerh] call createItemInContainer};
 			for "_i" from 1 to randInt(0,2) do {["ArmorMedium",_yashsVerh] call createItemInContainer};
 			for "_i" from 1 to randInt(1,4) do {["NomadCloth" + str randInt(1,15),_yashsVerh] call createItemInContainer};
-			for "_i" from 1 to randInt(1,6) do {[pick["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],_yashsVerh] call createItemInContainer};
+			for "_i" from 1 to randInt(1,6) do {[pick["HatUshankaUp2","HatUshanka","WorkerCap","WorkerCap2","HatUshankaUp"],_yashsVerh] call createItemInContainer};
 		
 		private _yashNiz = ["SquareWoodenBox",[3423.1,3676.12,19.3898],1,false,true] call getGameObjectOnPosition;
 			for "_i" from 1 to randInt(1,2) do {["PaperHolder",_yashNiz] call createItemInContainer};
@@ -407,7 +408,7 @@ class(Saloon_Task_Portfel) extends(Saloon_Task_Base)
 		_port = [getSelf(portfelClass),[3470.12,3605.8,23.5769],88,false] call createItemInWorld;
 		setSelf(portfel,_port);
 	};
-	getter_func(getDesc,"Надо грабануть владельца Дыры. У него есть целый чемодан со звяками. Нужно найти бабки и притащить их в общак. Общак в нашей хате.");
+	getter_func(getDesc,"Надо грабануть владельца Дыры. У него есть целый чемодан со звяками. Нужно найти бабки и притащить их в общак. Общак в нашей хате. Или можно чемоданчик этот вскрыть и лавэ потратить. Есть один мужик на ломне который знает как открывать замки, возможно он сможет помочь.");
 	func(getFinishDesc)
 	{
 		objParams_1(_result);
@@ -681,6 +682,7 @@ class(GMSaloonV2) extends(GMBase)
 		"RBanditMainSaloon",
 		"RBanditMiniSaloon",
 		"RTorgSaloon",
+		"RBrigadirSaloon",
 		"RDoctorSaloon"
 		]
 	};
@@ -697,10 +699,15 @@ class(GMSaloonV2) extends(GMBase)
 	
 	var(duration,t_asMin(90)); //1.5 часа
 	getterconst_func(getMapName,"SaloonV2");
+	getterconst_func(getLocationDisplayName,"Злачник");
 	
 	var(task,nullPtr);
 	//var(taskList,["Saloon_Task_PortfelV2"]);
-	var(taskList,["Saloon_Task_PortfelV2" arg "Saloon_Task_DocsV2" arg "Saloon_Task_KillV2"]);
+	var(taskList,["Saloon_Task_PortfelV2" arg "Saloon_Task_DocsV2" arg "Saloon_Task_KillV2" arg "Saloon_Task_RoofV2"]);
+	var(isEscapeSequenceStarted,false);
+	var(isEscapeSequenceFinished,false);
+	var_array(escapedPeopleNames);
+	getterconst_func(getEscapeFinishCode,9001);
 
 	var(protectedWalls,[]);//защитные стены убираются когда спавнится командир охров
 	var(countDoors,0);
@@ -711,10 +718,9 @@ class(GMSaloonV2) extends(GMBase)
 		#ifdef EDITOR
 		getSelf(taskList) deleteAt (getSelf(taskList) find "Saloon_Task_KillV2");
 		#endif
-		
-		private _task = pick getSelf(taskList);
-		_task = instantiate(_task);
-		setSelf(task,_task);
+
+		private _taskClass = ifcheck(!isNull(gm_saloon_forcedTask) && {gm_saloon_forcedTask != ""},gm_saloon_forcedTask,pick getSelf(taskList));
+		setSelf(task,instantiate(_taskClass));
 		
 		{
 			if (getVar(_x,name) == "Защитная стена") then {
@@ -734,6 +740,71 @@ class(GMSaloonV2) extends(GMBase)
 			callFunc(_gen,beginUpdateGenerator);
 		};
 		setVar(_gen,energyleft,100000000);
+
+		// Свет в этой части Злачника должен быть отключён со старта раунда.
+		private _lightShield = "PlantLightShield" call getObjectByRef;
+		assert_str(!isNullReference(_lightShield),"Global reference 'PlantLightShield' not found");
+		if !isNullReference(_lightShield) then {
+			callFunc(_lightShield,__disableAllWires);
+		};
+
+		private _exitShield = "ElectricalShieldSaloonExit" call getObjectByRef;
+		private _insertBlock = "HolotapeInsertBlock" call getObjectByRef;
+		private _exitPlayer = "SaloonExitPlayer" call getObjectByRef;
+		private _exitSpeaker = "SaloonExitSpeaker" call getObjectByRef;
+		private _exitGate1 = "SaloonExitGate1" call getObjectByRef;
+		private _exitGate2 = "SaloonExitGate2" call getObjectByRef;
+		private _exitLamps = [
+			"SaloonExitLamp1" call getObjectByRef,
+			"SaloonExitLamp2" call getObjectByRef,
+			"SaloonExitLamp3" call getObjectByRef,
+			"SaloonExitLamp4" call getObjectByRef
+		];
+		assert_str(!isNullReference(_exitShield),"Global reference 'ElectricalShieldSaloonExit' not found");
+		assert_str(!isNullReference(_insertBlock),"Global reference 'HolotapeInsertBlock' not found");
+		assert_str(!isNullReference(_exitPlayer),"Global reference 'SaloonExitPlayer' not found");
+		assert_str(!isNullReference(_exitSpeaker),"Global reference 'SaloonExitSpeaker' not found");
+		assert_str(!isNullReference(_exitGate1),"Global reference 'SaloonExitGate1' not found");
+		assert_str(!isNullReference(_exitGate2),"Global reference 'SaloonExitGate2' not found");
+		{
+			assert_str(!isNullReference(_x),format["Global reference 'SaloonExitLamp%1' not found",_forEachIndex + 1]);
+		} foreach _exitLamps;
+		if !isNullReference(_exitShield) then {
+			// Щиток запитан со старта, но подключенные к нему выключатели выключены.
+			{
+				if !isNullReference(_x) then {
+					callFuncParams(_x,setEnable,false);
+				};
+			} foreach getVar(_exitShield,edConnected);
+		};
+		// Прожекторы над воротами подключаются к щитку только после вставки кассеты.
+		{
+			if !isNullReference(_x) then {
+				private _owner = getVar(_x,edOwner);
+				if !isNullReference(_owner) then {
+					callFuncParams(_owner,removeConnection,_x);
+				};
+			};
+		} foreach _exitLamps;
+		{
+			if !isNullReference(_x) then {
+				if getVar(_x,isLocked) then {
+					callFuncParams(_x,setDoorLock,false arg false);
+				};
+				if getVar(_x,isOpen) then {
+					callFuncParams(_x,setDoorOpen,false arg true);
+				};
+				callFuncParams(_x,setDoorLock,true arg false);
+			};
+		} foreach [_exitGate1,_exitGate2];
+		if !isNullReference(_insertBlock) then {
+			private _scriptCreated = ["SaloonHolotapeInsertScript",_insertBlock] call createGameObjectScript;
+			assert_str(_scriptCreated,"Cannot assign SaloonHolotapeInsertScript to HolotapeInsertBlock");
+		};
+		if !isNullReference(_exitPlayer) then {
+			private _scriptCreated = ["SaloonHolotapePlayerScript",_exitPlayer] call createGameObjectScript;
+			assert_str(_scriptCreated,"Cannot assign SaloonHolotapePlayerScript to SaloonExitPlayer");
+		};
 		
 
 		if (count cm_allClients >= 20) then {	
@@ -781,94 +852,81 @@ class(GMSaloonV2) extends(GMBase)
 			);
 
 		//merchant store data
-		private _yashsVerh = ["SquareWoodenBox",[3429.86,3718.16,27.6708],1,false,true] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_yashsVerh),"_yashsVerh is null reference");
-
-			for "_i" from 1 to randInt(1,3) do {["ArmorLite",_yashsVerh] call createItemInContainer};
-			for "_i" from 1 to randInt(0,5) do {["CombatHat",_yashsVerh] call createItemInContainer};
-			for "_i" from 1 to randInt(0,2) do {["ArmorMedium",_yashsVerh] call createItemInContainer};
-			for "_i" from 1 to randInt(1,4) do {["NomadCloth" + str randInt(1,15),_yashsVerh] call createItemInContainer};
-			for "_i" from 1 to randInt(1,6) do {[pick["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],_yashsVerh] call createItemInContainer};
 		
-		private _yashNiz = ["SquareWoodenBox",[3426.2,3716.2,27.6826],1,false,true] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_yashNiz),"_yashNiz is null reference");
+		//Мешок с плохой одеждой
+		private _SaloonMerchantBox = ["SaloonMerchantBox",1,false,true] call getObjectByRef;
+			for "_i" from 1 to randInt(1,2) do {
+    			private _a = [
+        			"Castoffs" + str randInt(1,3),
+        			_SaloonMerchantBox
+    			] call createItemInContainer;
 
-			for "_i" from 1 to randInt(1,2) do {["PaperHolder",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(0,2) do {["PenRed",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(0,2) do {["PenBlack",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(1,3) do {["TorchDisabled",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(1,3) do {["CandleDisabled",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(0,2) do {["CampfireCreator",_yashNiz] call createItemInContainer};
-			for "_i" from 1 to randInt(0,10) do {["SigaretteDisabled",_yashNiz] call createItemInContainer};
-		
-		private _meshokleft = ["FabricBagBig2",[3428.48,3709.7,31.0566],1,false] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_meshokleft),"_meshokleft is null reference");
+				if !isNullReference(_a) then {
+					setVar(_a,ht,randInt(0,5));
+					setVar(_a,hp,round(getVar(_a,hpMax) * randInt(1,10) / 100));
+				};
+			};
 
-			for "_i" from 1 to randInt(3,6) do {["Egg",_meshokleft] call createItemInContainer};
-			for "_i" from 1 to randInt(1,2) do {["Meat",_meshokleft] call createItemInContainer};
-			for "_i" from 1 to randInt(1,5) do {["Bread",_meshokleft] call createItemInContainer};
+			for "_i" from 1 to randInt(1,2) do {
+    			private _a = [
+        			"CitizenCloth" + str randInt(1,2),
+        			_SaloonMerchantBox
+    			] call createItemInContainer;
+
+				if !isNullReference(_a) then {
+					setVar(_a,ht,randInt(0,5));
+					setVar(_a,hp,round(getVar(_a,hpMax) * randInt(1,10) / 100));
+				};
+			};
+
+			for "_i" from 1 to randInt(0,2) do {
+    			private _a = [
+        			pick["BrownBandannaMask", "BlackBandannaMask", "FaceCoverMask"],
+        			_SaloonMerchantBox
+    			] call createItemInContainer;
+
+				if !isNullReference(_a) then {
+					setVar(_a,ht,randInt(0,5));
+					setVar(_a,hp,round(getVar(_a,hpMax) * randInt(1,10) / 100));
+				};
+			};
+
+			for "_i" from 1 to randInt(0,2) do {
+    			private _a = [
+        			pick["FaceCoverMaskBig1","FaceCoverMaskBig2", "FaceCoverMaskBig3", "FaceCoverMaskBig4"],
+        			_SaloonMerchantBox
+    			] call createItemInContainer;
+
+				if !isNullReference(_a) then {
+					setVar(_a,ht,randInt(0,5));
+					setVar(_a,hp,round(getVar(_a,hpMax) * randInt(1,10) / 100));
+				};
+			};
+
+		//Мешок торгаша с продуктами		
+		private _SaloonMerchantFoodBag = ["SaloonMerchantFoodBag",1,false,true] call getObjectByRef;
+			for "_i" from 1 to randInt(3,6) do {["Egg",_SaloonMerchantFoodBag] call createItemInContainer};
+			for "_i" from 1 to randInt(1,2) do {["Meat",_SaloonMerchantFoodBag] call createItemInContainer};
+			for "_i" from 1 to randInt(1,5) do {["Bread",_SaloonMerchantFoodBag] call createItemInContainer};
 			
-		private _meshokleft2 = ["FabricBagBig2",[3425.11,3713.55,31.0538],1,false] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_meshokleft2),"_meshokleft2 is null reference");
-
+		// Мешок торгаша с алкоголем
+		private _SaloonMerchantAlcoBag = ["SaloonMerchantAlcoBag",1,false,true] call getObjectByRef;
 			for "_i" from 1 to randInt(1,4) do {
-				private _item = ["SpirtBottle",_meshokleft2] call createItemInContainer;
+				private _item = ["SpirtBottle",_SaloonMerchantAlcoBag] call createItemInContainer;
 				setVar(_item,bottleName,"Стальное пойло");
 			};
 			for "_i" from 1 to randInt(0,4) do {
-				private _item = ["SpirtBottle",_meshokleft2] call createItemInContainer;
+				private _item = ["SpirtBottle",_SaloonMerchantAlcoBag] call createItemInContainer;
 				setVar(_item,bottleName,"Серое пиво");
 			};
 			for "_i" from 1 to randInt(0,2) do {
-				private _item = ["SpirtBottle",_meshokleft2] call createItemInContainer;
+				private _item = ["SpirtBottle",_SaloonMerchantAlcoBag] call createItemInContainer;
 				setVar(_item,bottleName,"Грустная вода");
 			};
 			for "_i" from 1 to randInt(1,2) do {
-				private _item = ["MilkBottle",_meshokleft2] call createItemInContainer;
+				private _item = ["MilkBottle",_SaloonMerchantAlcoBag] call createItemInContainer;
 				setVar(_item,bottleName,"Калековское молоко");
 			};
-		
-		private _meshokright = ["FabricBagBig2",[3425.88,3716.19,28.6364],1,false] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_meshokright),"_meshokright is null reference");
-
-			for "_i" from 1 to randInt(1,3) do {["PainkillerBox",_meshokright] call createItemInContainer};
-			for "_i" from 1 to randInt(1,10) do {["Bandage",_meshokright] call createItemInContainer};
-			for "_i" from 1 to randInt(1,4) do {["NeedleWithThreads",_meshokright] call createItemInContainer};
-			
-		private _meshokright2 = ["FabricBagBig2",[3430.05,3716.14,31.0536],1,false] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_meshokright2),"_meshokright2 is null reference");
-
-			for "_i" from 1 to randInt(1,4) do {["Syringe",_meshokright2] call createItemInContainer};
-			for "_i" from 1 to randInt(0,3) do {["LiqPainkiller",_meshokright2] call createItemInContainer};
-			for "_i" from 1 to randInt(0,2) do {["LiqDemitolin",_meshokright2] call createItemInContainer};
-		
-		private _polki = ["Shelves",[3428.01,3718.45,27.683],1,false,true] call getGameObjectOnPosition;
-		assert_str(!isNullReference(_polki),"_polki is null reference");
-		
-		private _polkiLevels = [
-			0.55,
-			0.1,
-			-0.35,
-			-0.8
-		];
-		private _polkiX = 0.5;//rand(left-right)
-		private _polkiY = 0.1;//rand(front-back)
-		private _items = [
-			["ShortSword",randInt(-1,2)],
-			["RifleAuto",randInt(-1,1)],
-			["RifleSVT",randInt(0,1)],
-			["RifleFinisherSmall",randInt(0,3)],
-			["DBShotgun",randInt(0,2)],
-			["PistolPBM",randInt(0,3)],
-			["AmmoBoxRifle",randInt(1,5)],
-			["AmmoBoxShotgun",randInt(1,5)],
-			["AmmoBoxShotgunMini",randInt(0,1)],
-			["AmmoBoxPBM",randInt(1,5)],
-			["MagazineAuto",randInt(1,3)],
-			["MagazineSVT",randInt(1,3)],
-			["MagazineFinisher",randInt(1,3)],
-			["MagazinePBM",randInt(1,2)]
-		];
 		
 		private _toSpawn = [];
 		
@@ -902,10 +960,124 @@ class(GMSaloonV2) extends(GMBase)
 		//["2floor","1floor"] select ((getPosATL player) select 2 <= 23
 		getVar(getSelf(cages) select (_pos select 2 <= 31.9),isLocked)
 	};
+
+	func(getRoofMoneyValue)
+	{
+		objParams_1(_moneyObj);
+		if !isTypeOf(_moneyObj,Money) exitWith {0};
+		private _stackCount = getVar(_moneyObj,stackCount);
+		if isTypeOf(_moneyObj,Bryak) exitWith {_stackCount * 10};
+		_stackCount
+	};
+
+	func(collectRoofStartMoneyValue)
+	{
+		objParams();
+		private _total = 0;
+		{
+			modVar(_total,+ callSelfParams(getRoofMoneyValue,_x));
+		} foreach (["Money",true] call getAllItemsTypeOf);
+		_total
+	};
+
+	func(isMobInSBSCageArea)
+	{
+		objParams_1(_mob);
+		if isNullReference(_mob) exitWith {false};
+		(callFunc(_mob,getPos)) inArea [[3362.780,3654.742,33.725],4.6,2.2,0,true,5];
+	};
+
+	func(isMobInEscapeArea)
+	{
+		objParams_1(_mob);
+		if isNullReference(_mob) exitWith {false};
+		(callFunc(_mob,getPos)) inArea [[3346.00,3763.80,27.21],5,6,0,true,100];
+	};
+
+	func(startEscapeSequence)
+	{
+		objParams();
+		if getSelf(isEscapeSequenceStarted) exitWith {false};
+
+		private _exitShield = "ElectricalShieldSaloonExit" call getObjectByRef;
+		private _insertBlock = "HolotapeInsertBlock" call getObjectByRef;
+		private _exitGate1 = "SaloonExitGate1" call getObjectByRef;
+		private _exitGate2 = "SaloonExitGate2" call getObjectByRef;
+		private _exitLamps = [
+			"SaloonExitLamp1" call getObjectByRef,
+			"SaloonExitLamp2" call getObjectByRef,
+			"SaloonExitLamp3" call getObjectByRef,
+			"SaloonExitLamp4" call getObjectByRef
+		];
+		if (isNullReference(_exitShield) || {isNullReference(_insertBlock)} || {isNullReference(_exitGate1)} || {isNullReference(_exitGate2)}) exitWith {
+			error("GMSaloonV2::startEscapeSequence() - One or more escape objects are missing");
+			false
+		};
+
+		setSelf(isEscapeSequenceStarted,true);
+		{
+			if !isNullReference(_x) then {
+				callFuncParams(_exitShield,addConnection,_x);
+			};
+		} foreach _exitLamps;
+		if getVar(_exitGate1,isLocked) then {
+			callFuncParams(_exitGate1,setDoorLock,false arg false);
+		};
+		callFuncParams(_exitGate1,setDoorOpen,true arg true);
+		callSelf(playEscapeAlarm);
+		callSelfAfter(finishEscapeSequence,45);
+		true
+	};
+
+	func(playEscapeAlarm)
+	{
+		objParams();
+		if (!getSelf(isEscapeSequenceStarted) || getSelf(isEscapeSequenceFinished)) exitWith {};
+		private _exitSpeaker = "SaloonExitSpeaker" call getObjectByRef;
+		if isNullReference(_exitSpeaker) exitWith {};
+		callFuncParams(_exitSpeaker,playSound,"maps\saloon\saloon_gate_alert_hq_low" arg 1 arg 50 arg 1 arg null arg false);
+	};
+
+	func(finishEscapeSequence)
+	{
+		objParams();
+		if (!getSelf(isEscapeSequenceStarted) || getSelf(isEscapeSequenceFinished)) exitWith {};
+		private _exitGate1 = "SaloonExitGate1" call getObjectByRef;
+		private _exitGate2 = "SaloonExitGate2" call getObjectByRef;
+
+		if !isNullReference(_exitGate1) then {
+			callFuncParams(_exitGate1,setDoorOpen,false arg true);
+			callFuncParams(_exitGate1,setDoorLock,true arg false);
+		};
+
+		private _escapedNames = [];
+		private _rewardedClients = [];
+		{
+			if (!isNullReference(_x) && {!getVar(_x,isDead)} && {callSelfParams(isMobInEscapeArea,_x)}) then {
+				_escapedNames pushBackUnique (callFuncParams(_x,getNameEx,"кто"));
+				private _client = callFunc(_x,getLastPlayerClient);
+				if (!isNullReference(_client) && {!(_client in _rewardedClients)}) then {
+					_rewardedClients pushBack _client;
+					callFuncParams(_client,addPoints,1 arg true);
+				};
+			};
+		} foreach system_internal_list_allJoiners;
+		setSelf(escapedPeopleNames,_escapedNames);
+
+		if !isNullReference(_exitGate2) then {
+			if getVar(_exitGate2,isLocked) then {
+				callFuncParams(_exitGate2,setDoorLock,false arg false);
+			};
+			callFuncParams(_exitGate2,setDoorOpen,true arg true);
+		};
+		setSelf(isEscapeSequenceFinished,true);
+	};
 	
 	func(checkFinish)
 	{
 		objParams();
+		if getSelf(isEscapeSequenceFinished) exitWith {callSelf(getEscapeFinishCode)};
+		if getSelf(isEscapeSequenceStarted) exitWith {0};
 		#ifdef EDITOR
 		_r = callFunc(getSelf(task),checkFinish);
 		if (_r == -2) exitWith {0};
@@ -919,6 +1091,11 @@ class(GMSaloonV2) extends(GMBase)
 	func(getResultTextOnFinish)
 	{
 		objParams();
+		if (getSelf(finishResult) == callSelf(getEscapeFinishCode)) exitWith {
+			private _escapedNames = getSelf(escapedPeopleNames);
+			if (count _escapedNames == 0) exitWith {"Ворота открылись, но никому не удалось покинуть Злачник."};
+			"Эти люди дорого заплатили за возможность покинуть Злачник: " + (_escapedNames joinString ", ") + "." + " Они даже не могут себе представить, чем это обернётся.." + "."
+		};
 		private _post = format["<t align='left' color='#FAB475' font='PuristaMedium' size='1.5'>Задача бандитов: %1</t>",
 		callFunc(getSelf(task),getDesc)];
 		private _ft = callFuncParams(getSelf(task),getFinishDesc,getSelf(finishResult));
@@ -951,6 +1128,122 @@ class(GMSaloonV2) extends(GMBase)
 	var(isSBSCommandirSpawned,false); //заспавнился ли командир сбс
 endclass
 
+class(SaloonHolotapeInsertScript) extends(ScriptedGameObject)
+	var(isActivated,false);
+	func(_onInteractWithWrapper)
+	{
+		objParams_4(_with,_usr,_combat,_inventory);
+		if !isTypeOf(_with,Holotape) exitWith {
+			callSelf(callBaseInteractWith);
+		};
+		if getSelf(isActivated) exitWith {
+			callFuncParams(_usr,localSay,"Механизм уже активирован." arg "error");
+		};
+		if !isTypeOf(gm_currentMode,GMSaloonV2) exitWith {
+			callFuncParams(_usr,localSay,"Ничего не происходит." arg "error");
+		};
+		if !callFunc(gm_currentMode,startEscapeSequence) exitWith {
+			callFuncParams(_usr,localSay,"Механизм не отвечает." arg "error");
+		};
+
+		setSelf(isActivated,true);
+		callFuncParams(_usr,meSay,"вставляет кассету в устройство");
+	};
+endclass
+
+class(SaloonExitPlayer) extends(Item)
+	var(name,"Кассетный проигрыватель");
+	var(desc,"Старый прибор для воспроизведения магнитных кассет.");
+	var(model,"ml_shabut\exoduss\mayfun.p3d");
+	var(material,"MatSynt");
+	var(size,ITEM_SIZE_MEDIUM);
+	var(weight,1.5);
+endclass
+
+class(SaloonHolotapePlayerScript) extends(ScriptedGameObject)
+	var(insertedTape,nullPtr);
+	var(insertedTapeSlot,-1);
+	var(mainActionName,"Извлечь кассету");
+
+	func(getManagedSoundKey)
+	{
+		objParams();
+		format["saloon_tape_record_%1",getVar(getSelf(src),pointer)]
+	};
+
+	func(stopRecord)
+	{
+		objParams();
+		rpcSendToAll("sl_s_managed",[callSelf(getManagedSoundKey)]);
+	};
+
+	func(playRecord)
+	{
+		objParams();
+		private _player = getSelf(src);
+		private _source = callFunc(_player,getModelPosition);
+		private _soundData = ["maps\saloon\saloon_tape_record" arg _source arg 20 arg 1 arg 8];
+		private _nearMobs = _source nearEntities 45;
+		{
+			rpcSendToObject(_x,"sl_p_managed",[callSelf(getManagedSoundKey) arg _soundData]);
+			true
+		} count _nearMobs;
+	};
+
+	func(_onInteractWithWrapper)
+	{
+		objParams_4(_with,_usr,_combat,_inventory);
+		if !isTypeOf(_with,Holotape) exitWith {
+			callSelf(callBaseInteractWith);
+		};
+		if !isNullReference(getSelf(insertedTape)) exitWith {
+			callFuncParams(_usr,localSay,"В проигрывателе уже есть кассета." arg "error");
+		};
+
+		setSelf(insertedTapeSlot,getVar(_with,slot));
+		callFuncParams(_usr,removeItem,_with arg getSelf(src));
+		setSelf(insertedTape,_with);
+		callFuncParams(_usr,meSay,"вставляет кассету в проигрыватель");
+		callSelf(playRecord);
+	};
+
+	func(ejectTape)
+	{
+		objParams_1(_usr);
+		private _tape = getSelf(insertedTape);
+		if isNullReference(_tape) exitWith {false};
+
+		private _slotTo = getSelf(insertedTapeSlot);
+		if !callFuncParams(_usr,canSetItemOnSlot,_tape arg _slotTo) then {
+			_slotTo = getVar(_usr,activeHand);
+		};
+		if !callFuncParams(_usr,canSetItemOnSlot,_tape arg _slotTo) then {
+			_slotTo = callFunc(_usr,getNotActiveHand);
+		};
+		if !callFuncParams(_usr,canSetItemOnSlot,_tape arg _slotTo) exitWith {
+			callFuncParams(_usr,localSay,"Нужна свободная рука" pcomma " чтобы извлечь кассету." arg "error");
+			false
+		};
+		if !callFuncParams(_usr,addItem,_tape arg _slotTo) exitWith {
+			callFuncParams(_usr,localSay,"Не удаётся извлечь кассету." arg "error");
+			false
+		};
+
+		callSelf(stopRecord);
+		setSelf(insertedTape,nullPtr);
+		setSelf(insertedTapeSlot,-1);
+		callFuncParams(_usr,meSay,"извлекает кассету из проигрывателя");
+		true
+	};
+
+	func(_onMainActionWrapper)
+	{
+		objParams_1(_usr);
+		if isNullReference(getSelf(insertedTape)) exitWith {};
+		callSelfParams(ejectTape,_usr);
+	};
+endclass
+
 class(Saloon_Task_BaseV2) extends(IGamemodeSpecificClass)
 	func(onTaskInit) {}; //событие инициализации задачи
 	func(getDesc) {""}; //описание что надо сделать бандитам
@@ -972,6 +1265,145 @@ endclass
 
 
 
+class(Saloon_Task_RoofV2) extends(Saloon_Task_BaseV2)
+	var(debtValue,0);
+	var(banditMainMob,nullPtr);
+	var(barmenMob,nullPtr);
+	var(banditMainStash,nullPtr);
+	var(barmenStash,nullPtr);
+	var(banditMainClueText,"");
+	var(barmenClueText,"");
+	var(militiaBriefSent,false);
+	var(finishCode,0);
+	var(cageCountdown,-1);
+
+	func(onTaskInit)
+	{
+		objParams();
+
+		private _banditMainMob = getSelf(banditMainMob);
+		private _barmenMob = getSelf(barmenMob);
+
+		private _totalValue = callFunc(gm_currentMode,collectRoofStartMoneyValue);
+		private _debtValue = floor(_totalValue * 0.4);
+		if (_debtValue <= 0) then {_debtValue = 25};
+		setSelf(debtValue,_debtValue);
+
+		private _stashPoints = [
+			[vec3(3463.77,3589.05,25) arg 15 arg "Схрон в железном сарае. Если смотреть на входную дверь бара, надо направляться направо, сарай находится в конце улицы."] arg
+			[vec3(3408,3684.39,25) arg 182 arg "Недалеко от горящей бочки, на углу двора. Надо перешагнуть через лестницу справа от бочки."] arg
+			[vec3(3427.48,3631.08,29.6) arg 12 arg "Схрон в разрушенном здании напротив бара. На втором этаже вверх по лестнице."] arg
+			[vec3(3390.30,3649.57,27.7) arg 332 arg "Схрон в разрушенном здании напротив здания ополчения."] arg
+			[vec3(3430.07,3677.04,29.88) arg 7 arg "Схрон в разрушенном здании напротив лекарской. На втором этаже."]
+		];
+		_stashPoints = array_shuffle(_stashPoints);
+
+		private _banditMainPoint = _stashPoints deleteAt 0;
+		private _barmenPoint = _stashPoints deleteAt 0;
+		_banditMainPoint params ["_banditMainPos","_banditMainDir","_banditMainText"];
+		_barmenPoint params ["_barmenPos","_barmenDir","_barmenText"];
+
+		private _banditMainStash = ["RoofStash_SaloonV2" arg _banditMainPos arg _banditMainDir arg false] call createStructure;
+		private _barmenStash = ["RoofStash_SaloonV2" arg _barmenPos arg _barmenDir arg false] call createStructure;
+		setSelf(banditMainStash,_banditMainStash);
+		setSelf(barmenStash,_barmenStash);
+		setSelf(banditMainClueText,_banditMainText);
+		setSelf(barmenClueText,_barmenText);
+
+		if !isNullReference(_banditMainMob) then {
+			private _msgBanditMain = format[
+				"<t color='#FFB347'>За прошлую смену группировка задолжала %1 звяков ополченцам за крышу. Уже в эту смену ополченцы будут разыскивать нас и любой ценой добьются своего, ведь нам не раз удавалось с ними 'договориться' и избежать ответственности за все прошлые проступки... Долговой схрон: %2. Нужно где-то раздобыть звяки и отнести в положенное место. Ведь мы хотим дальше заниматься вседозволенным и прикрываться законом.</t>",
+				_debtValue,
+				_banditMainText
+			];
+			callFuncParams(_banditMainMob,addFirstJoinMessage,_msgBanditMain);
+		};
+		if !isNullReference(_barmenMob) then {
+			private _msgBarmen = format[
+				"<t color='#FFB347'>За прошлую смену бар 'Дыра' задолжал %1 звяков ополченцам за крышу. Уже в эту смену ополченцы придут в бар и любой ценой добьются своего, ведь нам не раз удавалось с ними 'договориться' и избежать ответственности. Долговой схрон: %2. Нужно где-то раздобыть звяки и отнести в положенное место. Иначе как мы будем продолжать работу, ведь ополченцы должны прийти уже в эту смену и поинтересоваться откуда у нас новые партии алкоголя и где лицензия на его продажу?</t>",
+				_debtValue,
+				_barmenText
+			];
+			callFuncParams(_barmenMob,addFirstJoinMessage,_msgBarmen);
+		};
+
+	};
+
+	getter_func(getDesc,"Пора платить по счетам.");
+
+	func(getFinishDesc)
+	{
+		objParams_1(_result);
+		if (_result == 5) exitWith {"Ополченцы закрыли и Барника, и Пахана в клетках. В Злачнике затишье."};
+		if (_result == 1) exitWith {"Пахан пережил разборку. Барник погиб, и теперь весь Злачник будет жить по воле 'Руки'."};
+		if (_result == 2) exitWith {"Барник пережил разборку. Пахан погиб и его место освободилось - надолго ли?"};
+		if (_result == 3) exitWith {"Ополченцы закрыли Барника в клетке. Пахан выстоял и теперь весь Злачник будет жить по воле 'Руки'."};
+		if (_result == 4) exitWith {"Ополченцы закрыли Пахана в клетке. Барник выстоял и его бар ждет лучшие времена."};
+		if (_result == -1) exitWith {"Начальник ополчения мёртв, платить крышу больше некому. В Злачнике начинается новый порядок."};
+		if (_result == -2) exitWith {"Удивительно спокойная и тихая смена в злачнике."};
+		if (_result == -3) exitWith {"Пахан и Барник мертвы. Ополченцы не получили звяки."};
+		"Сегодня не произошло ничего интересного...";
+	};
+
+	func(checkFinish)
+	{
+		objParams();
+		private _finishCode = getSelf(finishCode);
+		if (_finishCode != 0) exitWith {_finishCode};
+
+		private _banditMainMob = getSelf(banditMainMob);
+		private _barmenMob = getSelf(barmenMob);
+
+		private _timeGatePassed = gm_roundDuration >= 3600;
+		private _banditMainDead = !isNullReference(_banditMainMob) && {getVar(_banditMainMob,isDead)};
+		private _barmenDead = !isNullReference(_barmenMob) && {getVar(_barmenMob,isDead)};
+		if (_timeGatePassed && _banditMainDead && _barmenDead) exitWith {-3};
+		if (_timeGatePassed && _barmenDead) exitWith {1};
+		if (_timeGatePassed && _banditMainDead) exitWith {2};
+
+		private _barmenInCage = !isNullReference(_barmenMob) && {callFuncParams(gm_currentMode,isMobInSBSCageArea,_barmenMob)} && {!getVar(_barmenMob,isDead)};
+		private _banditInCage = !isNullReference(_banditMainMob) && {callFuncParams(gm_currentMode,isMobInSBSCageArea,_banditMainMob)} && {!getVar(_banditMainMob,isDead)};
+
+		// Запускаем таймер когда хоть кто-то оказался в клетке
+		private _countdown = getSelf(cageCountdown);
+		if ((_barmenInCage || _banditInCage) && {_countdown < 0}) then {
+			setSelf(cageCountdown,0);
+			_countdown = 0;
+		};
+		if (_countdown >= 0) then {
+			modSelf(cageCountdown, + 1);
+		};
+
+		// По истечении 120 сек - фиксируем кто в клетке на этот момент
+		if (getSelf(cageCountdown) >= 120) exitWith {
+			setSelf(cageCountdown,-1);
+			private _r = 0;
+			if (_barmenInCage && _banditInCage) then {_r = 5};
+			if (_barmenInCage && !_banditInCage) then {_r = 3};
+			if (_banditInCage && !_barmenInCage) then {_r = 4};
+			_r
+		};
+
+		if (gm_roundDuration >= getVar(gm_currentMode,duration)) exitWith {-2};
+		0
+	};
+
+	func(requestFinish)
+	{
+		objParams_1(_finishResult);
+		private _currentFinishCode = getSelf(finishCode);
+		if (_currentFinishCode != 0 && {_finishResult != -3}) exitWith {};
+		setSelf(finishCode,_finishResult);
+	};
+endclass
+
+	class(RoofStash_SaloonV2) extends(SquareWoodenBox)
+		var(name,"Деревянная коробка");
+		var(desc,"Крупная и пахнет странно");
+		getter_func(isMovable,true);
+	endclass
+
+
 class(Saloon_Task_PortfelV2) extends(Saloon_Task_BaseV2)
 	var(portfel,nullPtr);
 	var(portfelClass,"Suitcase_SaloonV2");
@@ -981,7 +1413,7 @@ class(Saloon_Task_PortfelV2) extends(Saloon_Task_BaseV2)
 		_port = [getSelf(portfelClass),[3484.31,3648.24,30.0941],0,false] call createItemInWorld;
 		setSelf(portfel,_port);
 	};
-	getter_func(getDesc,"Надо грабануть владельца Дыры. У него есть целый чемодан со звяками. Нужно найти бабки и притащить их в общак. Общак в нашей хате.");
+	getter_func(getDesc,"Надо грабануть владельца Дыры. У него есть целый чемодан со звяками. Нужно найти бабки и притащить их в общак на нашу хату" pcomma " ну или притаранить на ломню" pcomma " может там его вскрыть смогут.");
 	func(getFinishDesc)
 	{
 		objParams_1(_result);
@@ -989,7 +1421,6 @@ class(Saloon_Task_PortfelV2) extends(Saloon_Task_BaseV2)
 		if (_result == 1) exitWith {format["Бандиты принесли %1 в свой общак",callFunc(getSelf(portfel),getName)]};
 		if (_result == -2) exitWith {"Все бандиты погибли"};
 		if (_result == -3) exitWith {"Все бандиты под стражей"};
-		if (_result == -4) exitWith {format["Торгаш заполучил %1",callFunc(getSelf(portfel),getName)]};
 		if (_result == -5) exitWith {format["%2 увёл %1 у всех. Теперь он самый богатый человек в Злачнике!",callFunc(getSelf(portfel),getName),callFunc(getSelf(portfel),getStealerName)]};
 		"Сегодня не произошло ничего интересного...";
 	};
@@ -1004,7 +1435,6 @@ class(Saloon_Task_PortfelV2) extends(Saloon_Task_BaseV2)
 		if isNullReference(_portf) exitWith {0};
 		if (callFunc(_portf,isInWorld) && {(callFunc(_portf,getModelPosition) distance [3366.69,3743.81,27.6037]) <= 2}) exitWith {1};
 		if callSelf(isAllBanditsInCages) exitWith {-3};
-		if !getVar(_portf,isLockedSaloon) exitWith {-4};
 		if callFunc(_portf,isStolenSaloon) exitWith {-5};
 		#ifdef EDITOR
 		if (getVar(gm_currentMode,countAliveBandits) <= 0 && gm_roundDuration > 10) exitWith {-2};
@@ -1018,6 +1448,7 @@ endclass
 		var(name,pick["Бабосы" arg "Лавэ" arg "Лавандос" arg "Бабло"]);
 		var(desc,"Тяжеленный чемодан закрыт на маленький замочек. Внутри что-то звенит.");
 		var(weight,6.3);
+		var(countSlots,22);
 		var(isLockedSaloon,true);
 		/*func(canPickup)
 		{
@@ -1028,18 +1459,59 @@ endclass
 		{
 			objParams_1(_usr);
 		};*/
-		getter_func(canUseMainAction,isTypeOf(getVar(_usr,basicRole),RTorgSaloon) && super());
-		getter_func(getMainActionName,"Вскрыть");
+		getter_func(canUseMainAction,(!getSelf(isLockedSaloon) || isTypeOf(getVar(_usr,basicRole),RTorgSaloon)) && super());
+		getter_func(getMainActionName,ifcheck(getSelf(isLockedSaloon),"Вскрыть","Открыть"));
+		func(openSuitcase)
+		{
+			objParams();
+			if !getSelf(isLockedSaloon) exitWith {};
+
+			setSelf(isLockedSaloon,false);
+			setSelf(canUseContainer,true);
+			setSelf(desc,"Вскрытый чемодан. Внутри лежат звяки.");
+			callSelfParams(initMoney,randInt(190,220));
+		};
 		func(onMainAction)
 		{
 			objParams_1(_usr);
+			if !getSelf(isLockedSaloon) exitWith {
+				callSuper(Container,onMainAction);
+			};
+			if !isTypeOf(getVar(_usr,basicRole),RTorgSaloon) exitWith {};
+
 			if (callSelf(getModelPosition) distance2d [3426.21,3714.96,27.6805] >= 5) then {
 				callFuncParams(_usr,mindSay,"Чтобы вскрыть этот замок надо тащить чемодан ко мне в магазин. Все необходимые инструменты для вскрытия там есть!");
 			} else {
 				callFuncParams(_usr,mindSay,"Я с лёгкостью вскрываю замок!");
-				setSelf(isLockedSaloon,false);
+				callSelf(openSuitcase);
 			};
-			
+		};
+		func(onInteractWith)
+		{
+			objParams_2(_with,_usr);
+			if (getSelf(isLockedSaloon) && {isTypeOf(_with,Lockpick) || isTypeOf(_with,Crowbar)}) exitWith {
+				if !isTypeOf(getVar(_usr,basicRole),RBrigadirSaloon) exitWith {
+					private _m = pick["Я не понимаю, как вскрыть этот замок.","Не знаю как открывать его.","Не получается открыть.","Не получилось, соскакивает.","Не могу разобраться как.","Не выходит вскрыть."];
+					callFuncParams(_usr,mindSay,_m);
+				};
+
+				callFuncParams(_usr,meSay,"начинает вскрывать замок на чемодане");
+				callFuncParams(_usr,startProgress,this arg "target.onSuitcaseBreaking" arg 10 arg INTERACT_PROGRESS_TYPE_FULL arg _with);
+			};
+
+			callSuper(Container,onInteractWith);
+		};
+		func(onSuitcaseBreaking)
+		{
+			objParams_2(_usr,_tool);
+			if !getSelf(isLockedSaloon) exitWith {};
+			if !isTypeOf(getVar(_usr,basicRole),RBrigadirSaloon) exitWith {};
+			if isNullReference(_tool) exitWith {};
+			if !(isTypeOf(_tool,Lockpick) || isTypeOf(_tool,Crowbar)) exitWith {};
+			if not_equals(callFunc(_usr,getItemInActiveHandRedirect),_tool) exitWith {};
+
+			callSelf(openSuitcase);
+			callFuncParams(_usr,meSay,"вскрывает чемодан");
 		};
 		var(timerCount,0); //timer incremented
 		var(timerCountMax,15);//maxtime

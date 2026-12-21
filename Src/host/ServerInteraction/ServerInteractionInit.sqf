@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -339,6 +339,7 @@ si_addThrowTask = {
 	call {
 		if (_throwMode == SI_TM_THROW) exitWith {
 			_tempObj setVariable ["_sysRef",_gobj];
+			callFuncParams(_gobj,onBeforeThrow,_refThis);
 
 			_tempObj setVariable ["_dmgData",callFuncParams(_gobj,thGetDamageData,_refThis)];
 			_tempObj setVariable ["_isContacted",false];

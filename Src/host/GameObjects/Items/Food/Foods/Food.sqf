@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -46,6 +46,12 @@ class(IFoodItem) extends(Item)
 	func(onAssimilate)
 	{
 		objParams_1(_usr);
+	};
+
+	//Called after a mob actually consumes a bite of this item.
+	func(onConsumed)
+	{
+		objParams_1(_consumer);
 	};
 
 	var(reagents,[]newReagents); //какие реагенты добавятся при укусе

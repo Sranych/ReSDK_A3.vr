@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -180,6 +180,10 @@ func(addItem)
 		setVar(_item,slot,-1);
 	};
 
+	if callFunc(_item,processInventoryTransitions) then {
+		callFuncParams(_item,onMovedToContainer,this arg _oldLoc);
+	};
+
 	callSelf(onContainerContentUpdate);
 
 	callSelf(onWeightChanged);
@@ -282,6 +286,16 @@ func(onContainerClose)
 
 };
 
+// Закрывает контейнер для всех, кто его открыл
+func(closeContainerForAll)
+{
+	objParams();
+	{
+		callSelfParams(onContainerClose,_x);
+		callFuncParams(_x,sendInfo,"onChangeLocContainer");
+	} foreach array_copy(getSelf(openedBy));
+	setSelf(openedBy,[]);
+};
 
 func(onContainerContentUpdate)
 {
@@ -383,7 +397,7 @@ func(createItemInContainer)
 	_chance = clamp(_chance,0,100);
 
 	if (_count == 1) then {
-		if !prob(_chance) exitWith {nullPtr};
+		if !prob_new(_chance) exitWith {nullPtr};
 		private _o = [_type,this] call createItemInContainer;
 		if !isNullObject(_o) then {
 			{
@@ -421,7 +435,7 @@ func(createItemInContainer)
 		private _listObj = [];
 		for "_i" from 1 to _count do {
 			
-			if !prob(_chance) then {continue};
+			if !prob_new(_chance) then {continue};
 
 			_o = [_type,this] call createItemInContainer;
 			if !isNullObject(_o) then {
@@ -465,6 +479,8 @@ func(createItemInContainer)
 func(onAddItemInContainer)
 {
 	objParams_1(_item);
+
+	callFuncParams(_item,updateGermsAt,this);
 };
 
 
@@ -554,4 +570,4 @@ func(applyDamage)
 		callFuncParams(_x,applyDamage,_dmgToContent arg _type arg _worldPos arg DAMAGE_TYPE_CRUSHING);
 	true;
 	} count _content;
-};	
+};

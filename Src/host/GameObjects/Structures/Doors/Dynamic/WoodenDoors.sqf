@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -22,6 +22,16 @@ class(WoodenDoor) extends(DoorDynamic)
 	var(stBreakBonus,0);
 endclass
 
+class(WoodenSmallGate) extends(WoodenDoor)
+	var(model,"land_woodenwall_03_s_gate_f");
+	getter_func(animateData,[["door_1_rot" arg 0.95 arg 1.3]]);
+endclass
+
+editor_attribute("EditorGenerated")
+class(WoodenSmallGate2) extends(WoodenSmallGate)
+	var(model,"ca\structures\wall\wall_gate_wood1.p3d");
+endclass
+
 editor_attribute("EditorGenerated")
 class(WoodenGridDoor) extends(WoodenDoor)
 	var(model,"Land_GameProofFence_01_l_gate_F");
@@ -42,4 +52,9 @@ class(WoodenDoubleDoor) extends(DoorDynamic)
 	var(serializedAnim,[-1 arg -1 arg -1 arg -1 arg -1 arg -1]);
 	getter_func(isWoodenDoor,true);
 	getter_func(canBreakDoor,true);
+endclass
+
+class(WoodenDoubleDoor2) extends(WoodenDoubleDoor)
+	var(model,"land_wall_l1_gate_ep1");
+	getter_func(animateData,[vec3("door_1_rot",1.4,1.0) arg vec3("door_2_rot",1.4,1.0)]);
 endclass

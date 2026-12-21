@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -14,8 +14,9 @@
 #define MC_CAT_CONTAINERS 7
 #define MC_CAT_MONEY 8
 #define MC_CAT_ENEGRY 9
+#define MC_CAT_SPECIAL 10
 
-#define MC_CATSYS_LAST_INDEX MC_CAT_ENEGRY
+#define MC_CATSYS_LAST_INDEX MC_CAT_SPECIAL
 
 #define MC_MODE_MAINMENU 0
 #define MC_MODE_SELECTCAT 1

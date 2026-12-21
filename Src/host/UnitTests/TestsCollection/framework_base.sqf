@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -18,6 +18,20 @@ TEST(BaseTest2)
 	private _val = 1;
 	ASSERT_EQ(_val,1);
 	ASSERT_NE(_val,0);
+}
+
+TEST(MultilineIfcheckArrays)
+{
+	{
+		_x params ["_condition","_expected"];
+		private _result = ifcheck(
+			_condition,
+			[1 arg 2 arg 3],
+			[4 arg 5 arg 6 arg 7]
+		);
+		ASSERT(!isNullVar(_result));
+		ASSERT_EQ(_result,_expected);
+	} foreach [[true,[1,2,3]],[false,[4,5,6,7]]];
 }
 
 //!check work error

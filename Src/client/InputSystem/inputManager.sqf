@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -140,7 +140,7 @@ onGameKeyInputs = {
 	};
 
 	// next all debuger inputs
-#ifdef DEBUG
+#ifdef EDITOR
 
 	if (_key == KEY_U) exitWith {
 		call proxEd_openEditor;

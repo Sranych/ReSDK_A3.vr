@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -28,6 +28,25 @@ class(SmallStone) extends(Debris)
 	var(model,"relicta_models2\debris\s_stone_debris4\s_stone_debris4.p3d");
 	var(weight,gramm(156));
 	var(size,ITEM_SIZE_SMALL);
+endclass
+
+//Кирпичи
+class(RedBrick) extends(Debris)
+	var(name,"Красный кирпич");
+	var(desc,"Увесистый");
+	var(model,"a3\props_f_orange\civilian\constructions\brick_01_f.p3d");
+	var(material,"MatStone");
+	var(weight,gramm(2384));
+	var(size,ITEM_SIZE_MEDIUM);
+endclass
+
+class(GrayBrick) extends(RedBrick)
+	var(name,"Серый кирпич");
+	var(desc,"Крупный и с дырками");
+	var(model,"sterben_top\am_items\props\wastes\camplog\brick.p3d");
+	var(weight,gramm(2584));
+	var(material,"MatBeton");
+	var(size,ITEM_SIZE_MEDIUM);
 endclass
 
 class(Coal) extends(Debris)

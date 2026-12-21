@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -214,6 +214,7 @@ endclass
 class(HumansShuffleEvent) extends(InfluenceEventAllMaps)
 	var(name,"Поменяться местами");
 	var(desc,"Все люди в сознании меняются местами");
+	getterconst_func(canPlay,false);
 
 	func(onActivate)
 	{

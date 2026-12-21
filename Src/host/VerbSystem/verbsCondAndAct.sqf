@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -221,6 +221,17 @@ VERB(mainact)
 			_t = callFunc(src,getMainActionName);
 		};
 		if (_t!="")then{setName(_t)};
+ENDVERB
+
+VERB(replacegrenadepin)
+	cond
+		skipCond(!isTypeOf(usr,Mob));
+		skipCond(!equals(getVar(src,loc),usr));
+		skipCond(!callFunc(src,canReplacePin));
+	act
+		if (equals(getVar(src,loc),usr) && callFunc(src,canReplacePin)) then {
+			callFuncParams(src,replacePin,usr);
+		};
 ENDVERB
 
 VERB(wpnopnmode)

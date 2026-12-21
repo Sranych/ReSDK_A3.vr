@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -30,6 +30,7 @@ class(GMHunt) extends(GMBase)
 		//данные режима
 	//имя загружаемой карты
 	getterconst_func(getMapName,"Okopovo");
+	getterconst_func(getLocationDisplayName,"Где-то в пещерах");
 	//имя лобби звука
 	getterconst_func(getLobbySoundName,"lobby\First_Steps.ogg");
 	//дефолтный бэкграунд

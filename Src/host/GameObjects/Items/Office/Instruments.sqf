@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -7,6 +7,15 @@
 #include <..\..\..\oop.hpp>
 #include <..\..\..\text.hpp>
 #include <..\..\GameConstants.hpp>
+
+class(Holotape) extends(Item)
+	var(name,"Кассета");
+	var(desc,"Небольшая кассета с магнитной лентой.");
+	var(model,"sterben_top\am_items\misc\electronics\holotape\am_holotape.p3d");
+	var(material,"MatSynt");
+	var(size,ITEM_SIZE_TINY);
+	var(weight,gramm(80));
+endclass
 
 class(Calculator) extends(Item)
 	var(name,"Счёты");

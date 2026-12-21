@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -28,6 +28,8 @@
 #include "SendCommand.sqf"
 
 #include "EscapeMenu.sqf"
+
+#include "EscapeMenu_inputsNative.sqf"
 
 #include "VersionViewer.sqf"
 
@@ -224,10 +226,15 @@ cd_onPrepareClient = {
 
 				rpcCall("onChangeEyeState",[_vision arg "load"]);
 
+				call vs_connectToVoiceSystem;
+
 				stopThisUpdate();
 
 				#ifdef SP_MODE
-				[call sp_getActor] call sp_gc_onPlayerAssigned;
+				if (!sp_gc_isPlayerInitialized) then {
+					sp_gc_isPlayerInitialized = true;
+					[call sp_getActor] call sp_gc_onPlayerAssigned;
+				};
 				#endif
 			} else {
 				if (_atlPos distance (getPosATL player) > 1) then {

@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -385,6 +385,7 @@ class(HatBandanaOpen2) extends(HatBandanaOpen1)
 	var(armaClass,"jessupbandana");
 endclass
 
+//у него меш чуть поломан
 class(BandagedHelmet) extends(HeadgearBase)
 	var(name,"Бинты");
 	var(armaClass,"jgraham_helmet");

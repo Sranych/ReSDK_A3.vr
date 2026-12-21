@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -449,7 +449,9 @@ class(StrongCitizensAspect) extends(DirtpitGameAspect)
 endclass
 
 //Все стальные двери украдены и переплавлены
-class(StealedDoorsAspect) extends(BaseGameAspect)
+// Отключено глобально: аспект остаётся зарегистрированным для совместимости,
+// но не попадает в выбор аспектов ни в одном игровом режиме.
+proto_class(StealedDoorsAspect) extends(BaseGameAspect)
 	var(name,"Без стальных дверей");
 	var(desc,"Двери уничтожаются");
 	var(descRoleplay,"Некоторые стальные двери бессовестно украли.");
@@ -582,7 +584,7 @@ class(DirtpitIsRealAspect) extends(DirtpitGameAspect)
 		if !isTypeOf(getVar(_mob,basicRole),IRStationRole) exitwith {};
 		
 		{
-			setVar(_x,germs,GERM_COUNT_MAX);
+			callFuncParams(_x,setGerms,GERM_COUNT_MAX);
 		} foreach (values getVar(_mob,bodyParts));
 	};
 

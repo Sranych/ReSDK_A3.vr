@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -53,3 +53,24 @@ addNGO("a3\structures_f_exp\infrastructure\roads\sewercover_03_f.p3d",vec3(0,0,-
 addNGODecal("ml\ml_object_new\model_05\matras_2.p3d",vec3(0,0,-0.05),0.4,"geopolsm");
 //чайничек
 addNGO("ml_shabut\furniture\teabaggin.p3d",vec3(0,0,0),0.018);
+//Банка молока
+addNGO("sterben_top\am_items_2\misc\food\milkbottle.p3d",vec3(0,0,-0.04),0.01);
+//Гриб ламповая голова
+addNGO("ml_shabut\exoduss\gribabas1.p3d",vec3(0,0,0),0.01);
+//Гриб светлик
+addNGO("ml_shabut\exoduss\gribabas2.p3d",vec3(0,0,0),0.01);
+//Серый кирпич
+addNGO("sterben_top\am_items\props\wastes\camplog\brick.p3d",vec3(0,0,0),0.015);
+//Бутылки
+addNGO("ml\ml_object_new\model_14_10\bottlehz.p3d",vec3(0,0,-0.05),0.008);
+addNGO("ml\ml_object_new\model_14_10\bottlevine.p3d",vec3(0,0,-0.05),0.008);
+addNGO("ml\ml_object_new\model_14_10\bottlepoison.p3d",vec3(0,0,-0.03),0.008);
+addNGO("ml\ml_object_new\model_14_10\ratpoison.p3d",vec3(0,0,-0.03),0.008);
+addNGO("sterben_top\am_items\misc\food\scotch\tequila.p3d",vec3(0,0,-0.04),0.009);
+addNGO("sterben_top\am_items\misc\food\scotch\scotch.p3d",vec3(0,0,-0.04),0.009);
+addNGO("sterben_top\am_items\misc\food\whiskeybottle01\whiskeybottle01.p3d",vec3(0,0,-0.01),0.009);
+addNGO("sterben_top\am_items_2\misc\food\beerbottle\beerbottle.p3d",vec3(0,0,-0.03),0.009);
+addNGO("sterben_top\am_items\misc\food\scotch_new\am_scotch_new.p3d",vec3(0,0,-0.03),0.009);
+addNGO("sterben_top\am_items\misc\food\scotch_old\am_scotch_old.p3d",vec3(0,0,-0.03),0.009);
+addNGO("sterben_top\am_items\misc\food\wine\am_wine.p3d",vec3(0,0,-0.03),0.009);
+addNGO("sterben_top\am_items\misc\food\moonshinejug\moonshinejug.p3d",vec3(0,0,-0.05),0.018);

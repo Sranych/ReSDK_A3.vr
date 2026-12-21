@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -67,6 +67,15 @@ class(RBarmenSaloon) extends(BasicRoleSaloon)
 		private _cloth = ["VestAndTie",_mob,INV_CLOTH] call createItemInInventory;
 		private _keyOwn = ["bar" arg "barsuper" arg "barowner"];
 		regKeyInUniform(_cloth,_keyOwn,"Ключ от Дыры");
+	};
+
+	func(onAssigned)
+	{
+		objParams_2(_mob,_usr);
+		super();
+		if isTypeOf(getVar(gm_currentMode,task),Saloon_Task_RoofV2) then {
+			setVar(getVar(gm_currentMode,task),barmenMob,_mob);
+		};
 	};
 endclass
 
@@ -147,15 +156,25 @@ endclass
 
 class(RCitizenSaloon) extends(BasicRoleSaloon)
 	var(name,"Работяга");
-	var(desc,"Утро всегда тяжёлое... Но день-то будет нормальный! Надо выпить!");
+	var(desc,"Начальник сказал, в эту смену надо работать. Надо на ломню идти въёбывать. Начало всегда тяжёлое... Но смена-то будет нормальной!");
 	var(reputationNeed,rolerep(0,5,0));
 	var(count,4 + 3 + 5);
 	var(canStealMoneyBank,true);
 	getter_func(getInitialDir,callFuncParams(gm_currentMode,handleRandomDir,357));
 	getter_func(getInitialPos,callFuncParams(gm_currentMode,handleRandomPos,vec3(3441.08,3591.36,18.3334)));
 		
-	//Новые точки спавна работяг	
-	getter_func(spawnLocation,	__skipIfOldGM	"rpos:RCitizenSaloon");
+	// Первые два работяги появляются на ломне, остальные — на обычных точках.
+	var(lomnyaSpawnsLeft,2);
+	func(spawnLocation)
+	{
+		objParams();
+		__skipIfOldGM
+		if (getSelf(lomnyaSpawnsLeft) > 0) exitWith {
+			modSelf(lomnyaSpawnsLeft,-1);
+			"pos:RCitizenLomnya"
+		};
+		"rpos:RCitizenSaloon"
+	};
 
 	getter_func(canTakeInLobby,true);
 	getter_func(canVisibleAfterStart,true);
@@ -177,24 +196,13 @@ class(RCitizenSaloon) extends(BasicRoleSaloon)
 		objParams_1(_mob);
 		private _cloth = ["CitizenCloth" + str randInt(1,22),_mob,INV_CLOTH] call createItemInInventory;
 		callFuncParams(_cloth,initMoney,randInt(5,10));
-		
-		if prob(70) then {
-			[
-			pick["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],
-			_mob,INV_HEAD
-			] call createItemInInventory;
-		};
-		if prob(40) then {
-			private _pistol = ["PistolPBM",_mob,INV_BELT] call createItemInInventory;
-			callFuncParams(_pistol,createMagazine,"MagazinePBMLoaded");
-			["MagazinePBMLoaded",_cloth] call createItemInContainer;
-			private _ammo = ["AmmoPBM",_cloth] call createItemInContainer;
-			callFuncParams(_ammo,initCount,randInt(2,20));
-		} else {
-			private _weapon = [pick["Crowbar","WorkingAxe"],_mob,INV_BELT] call createItemInInventory;
-			private _wname = pick["Рабочий инструмент","Прибор","Работяжья приблуда"];
-			setVar(_weapon,name,_wname);
-		};
+		[pick["HatUshanka","HatUshanka1","HatUshanka2"],_mob,INV_HEAD] call createItemInInventory;
+
+		private _toolType = pick["Crowbar","WorkingAxe","Shovel","Pickaxe","Sledgehammer1","Hammer"];
+		private _toolSlot = ifcheck(_toolType == "Shovel",INV_BACK,INV_BELT);
+		private _tool = [_toolType,_mob,_toolSlot] call createItemInInventory;
+		private _toolName = pick["Рабочий инструмент","Прибор","Работяжья приблуда"];
+		setVar(_tool,name,_toolName);
 	};
 endclass
 
@@ -239,7 +247,7 @@ class(RAssasinSaloon) extends(BasicRoleSaloon)
 		setVar(_l,name,"""Коронный""");
 		_l = ["ShortSword",_mob,INV_BACK] call createItemInInventory;
 		setVar(_l,name,"""Похоронный""");
-		private _b = ["SmallBackpack",_mob,INV_BACKPACK] call createItemInInventory;
+		private _b = ["LeatherBackpackBrown",_mob,INV_BACKPACK] call createItemInInventory;
 		for "_i" from 1 to 5 do {
 			["Lockpick",_arm] call createItemInContainer;
 		};
@@ -336,13 +344,40 @@ class(RDoctorSaloon) extends(BasicRoleSaloon)
 		private _cloth = ["DoctorCloth",_mob,INV_CLOTH] call createItemInInventory;
 		setVar(_cloth,name,"Лекарские одеяния");
 		["Rag",_cloth] call createItemInContainer;
-		["HatGrayOldUshanka",_mob,INV_HEAD] call createItemInInventory;
+		["HatUshankaUp",_mob,INV_HEAD] call createItemInInventory;
 		private _keyOwn = ["RDoctorSaloonKey"];
 		regKeyInUniform(_cloth,_keyOwn,"Лекарский ключ");
 		private _shot = ["Revolver",_mob,INV_BELT] call createItemInInventory; // Оружие на слоте пояса
 		callFuncParams(_shot,createAmmoInMagazine,"AmmoRevolver"); // Вызов метода, создающий патроны в "магазине" дробовика
 		_ammo = ["AmmoRevolver",_cloth] call createItemInContainer; // Патроны в инвентаре
 		callFuncParams(_ammo,initCount,randInt(4,10));
+	};
+endclass
+
+class(RBrigadirSaloon) extends(BasicRoleSaloon)
+	var(name,"Начальник ломни");
+	var(desc,"Бывший бригадир"+comma+" превративший заброшенный завод Злачника в Ломню"+comma+"
+ныне единственный"+comma+" кто остался из бывшего руководства предприятия. 
+Только на Ломне есть стабильная работа в Злачнике для работяг.
+Поддерживай дисциплину"+comma+" не подводи работяг - обеспечь их работой и плати вовремя.");
+	var(count,1);
+	var(reputationNeed,rolerep(1,5,6));
+	getter_func(spawnLocation,"pos:RBrigadirSaloon");
+
+	getter_func(getSkills,vec4(randInt(12,13),randInt(8,10),randInt(7,9),randInt(11,13)));
+	func(getOtherSkills) {[
+		skillrand(engineering,4,8) arg
+		skillrand(repair,4,8) arg
+		skillrand(baton,1,4) arg
+		skillrand(fight,1,3)
+	]};
+
+	func(getEquipment)
+	{
+		objParams_1(_mob);
+		private _cloth = ["BrigadirCloth",_mob,INV_CLOTH] call createItemInInventory;
+		regKeyInUniform(_cloth,["LomnyaKey"],"Ключ от ломни");
+		callFuncParams(_cloth,initMoney,randInt(5,8));
 	};
 endclass
 
@@ -378,7 +413,7 @@ class(RTrampSaloon) extends(BasicRoleSaloon)
 		callFuncParams(_cloth,initMoney,randInt(2,8));
 		if prob(60) then {
 			[
-			pick["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],
+			pick["HatUshankaUp2","HatUshanka","WorkerCap","WorkerCap2","HatUshankaUp"],
 			_mob,INV_HEAD
 			] call createItemInInventory;
 		};
@@ -388,13 +423,15 @@ class(RTrampSaloon) extends(BasicRoleSaloon)
 			_mob,INV_FACE
 			] call createItemInInventory;
 		};
-		if prob(50) then {
+		private _firearmRoll = randInt(1,100);
+		if (_firearmRoll <= 25) then {
 			private _pistol = ["PistolPBM",_mob,INV_BELT] call createItemInInventory;
 			callFuncParams(_pistol,createMagazine,"MagazinePBMLoaded");
 			["MagazinePBMLoaded",_cloth] call createItemInContainer;
 			private _ammo = ["AmmoPBM",_cloth] call createItemInContainer;
 			callFuncParams(_ammo,initCount,randInt(2,20));
-		} else {
+		};
+		if (_firearmRoll > 25 && {_firearmRoll <= 50}) then {
 			private _pistol = ["Revolver",_mob,INV_BELT] call createItemInInventory;
 			private _ammo = ["AmmoRevolver",_cloth] call createItemInContainer;
 			callFuncParams(_ammo,initCount,randInt(2,20));
@@ -455,8 +492,11 @@ class(RBanditMainSaloon) extends(BasicRoleSaloon)
 	{
 		objParams_2(_mob,_usr);
 		super();
-		private _mes = format["<t size='1.4' color='#FF7400' font='RobotoCondensed'>%1</t>",callFunc(getVar(gm_currentMode,task),getDesc)];
+		private _mes = format["<t size='1.4' color='#FF7400' font='Ringbear'>%1</t>",callFunc(getVar(gm_currentMode,task),getDesc)];
 		callFuncParams(_mob,addFirstJoinMessage,_mes);
+		if isTypeOf(getVar(gm_currentMode,task),Saloon_Task_RoofV2) then {
+			setVar(getVar(gm_currentMode,task),banditMainMob,_mob);
+		};
 		modVar(gm_currentMode,countAliveBandits, + 1);
 		
 		getVar(gm_currentMode,allAliveBandits) pushBack _mob;
@@ -586,7 +626,7 @@ class(RBanditMiniSaloon) extends(BasicRoleSaloon)
 		
 		if prob(40) then {
 			[
-			pick["HatOldUshanka","HatUshanka","WorkerCap","WorkerCoolCap","HatGrayOldUshanka"],
+			pick["HatUshankaUp2","HatUshanka","WorkerCap","WorkerCap2","HatUshankaUp"],
 			_mob,INV_HEAD
 			] call createItemInInventory;
 		};
@@ -685,15 +725,37 @@ class(RSBSComannderSaloon) extends(BasicRoleSaloon)
 	{
 		objParams_2(_mob,_usr);
 		super();
-		private _mes = "<t size='1.4' color='#F60018' font='RobotoCondensed'>Поступил вызов - бар Дыра. Собрать бойцов, снарядить их и выдвинуться на место.</t>";
+		private _mes = "<t size='1.4' color='#F60018' font='Ringbear'>Поступил вызов - бар Дыра. Собрать бойцов, снарядить их и выдвинуться на место.</t>";
 		callFuncParams(_mob,addFirstJoinMessage,_mes);
 		setVar(gm_currentMode,isSBSCommandirSpawned,true);
+
+		private _task = getVar(gm_currentMode,task);
+		if (isTypeOf(_task,Saloon_Task_RoofV2) && {!getVar(_task,militiaBriefSent)}) then {
+			private _roofMes = format[
+				"<t color='#F6D365'>В последние смены группировка 'Рука' и барник из 'Дыры' всё реже платят крышу за собственные проделки. У одних несчётное количество преступлений, на которые мы до этой смены закрывали глаза, у другого алкоголь непонятно откуда, да и ещё и продаёт он его направо и налево всем забулдыгам по звяку за бутылку... Сам, что ли, гонит? Надо бы проверить наши схроны на наличие звяков. Должно быть по %1 звяков. Схрон Пахана: %2 Схрон Барника: %3. Тот, кто положит больше - останется безнаказанным до следующей смены, а вот с должников надо бы спросить. Да ещё и вызов поступил. Проверим схроны и сходим разберёмся?</t>",
+				getVar(_task,debtValue),
+				getVar(_task,banditMainClueText),
+				getVar(_task,barmenClueText)
+			];
+			callFuncParams(_mob,addFirstJoinMessage,_roofMes);
+			setVar(_task,militiaBriefSent,true);
+		};
 		
 		{
 			delete(_x);
 		} foreach getVar(gm_currentMode,protectedWalls);
 	};
 	
+	func(onDead)
+	{
+		objParams_2(_mob,_usr);
+		super();
+		private _task = getVar(gm_currentMode,task);
+		if isTypeOf(_task,Saloon_Task_RoofV2) then {
+			callFuncParams(_task,requestFinish,-1);
+		};
+	};
+
 	getter_func(canTakeInLobby,false);
 	getter_func(canVisibleAfterStart,getVar(gm_currentMode,deadMobs) > 0); //если есть хотя-бы 1 смерть
 
@@ -754,7 +816,18 @@ class(RSBSRookieSaloon) extends(BasicRoleSaloon)
 		["CombatHat",_mob,INV_HEAD] call createItemInInventory;
 		["ShortSword",_mob,INV_BELT] call createItemInInventory;
 	};
-	
+
+	func(onAssigned)
+	{
+		objParams_2(_mob,_usr);
+		super();
+		private _task = getVar(gm_currentMode,task);
+		if isTypeOf(_task,Saloon_Task_RoofV2) then {
+			private _mes = "<t color='#F6D365'>Поступил вызов - произошло убийство в баре 'Дыра'. Надо бы разобраться. В прошлую смену начальник ополчения говорил о какой-то крыше. Мол, пахан из 'Руки' и барник что-то кому-то задолжали. Надо бы у него спросить, что за дела в первую очередь.</t>";
+			callFuncParams(_mob,addFirstJoinMessage,_mes);
+		};
+	};
+
 	getter_func(canTakeInLobby,false);
 	getter_func(canVisibleAfterStart,getVar(gm_currentMode,isSBSCommandirSpawned));
 

@@ -11,7 +11,7 @@ Replaced value:
 ```sqf
 'qdel_isdeleted'
 ```
-File: [host\GameObjects\GameConstants.hpp at line 23](../../../Src/host/GameObjects/GameConstants.hpp#L23)
+File: [host\GameObjects\GameConstants.hpp at line 24](../../../Src/host/GameObjects/GameConstants.hpp#L24)
 ## QDEL(object)
 
 Type: constant
@@ -23,7 +23,7 @@ Replaced value:
 ```sqf
 (object) setVariable [__QDEL_VARNAME,true]
 ```
-File: [host\GameObjects\GameConstants.hpp at line 24](../../../Src/host/GameObjects/GameConstants.hpp#L24)
+File: [host\GameObjects\GameConstants.hpp at line 25](../../../Src/host/GameObjects/GameConstants.hpp#L25)
 ## QDELING(object)
 
 Type: constant
@@ -35,7 +35,7 @@ Replaced value:
 ```sqf
 !ISNIL{object getVariable __QDEL_VARNAME}
 ```
-File: [host\GameObjects\GameConstants.hpp at line 25](../../../Src/host/GameObjects/GameConstants.hpp#L25)
+File: [host\GameObjects\GameConstants.hpp at line 26](../../../Src/host/GameObjects/GameConstants.hpp#L26)
 ## ITEM_SIZE_TINY
 
 Type: constant
@@ -47,7 +47,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\GameConstants.hpp at line 40](../../../Src/host/GameObjects/GameConstants.hpp#L40)
+File: [host\GameObjects\GameConstants.hpp at line 41](../../../Src/host/GameObjects/GameConstants.hpp#L41)
 ## ITEM_SIZE_SMALL
 
 Type: constant
@@ -59,7 +59,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\GameConstants.hpp at line 41](../../../Src/host/GameObjects/GameConstants.hpp#L41)
+File: [host\GameObjects\GameConstants.hpp at line 42](../../../Src/host/GameObjects/GameConstants.hpp#L42)
 ## ITEM_SIZE_MEDIUM
 
 Type: constant
@@ -71,7 +71,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\GameConstants.hpp at line 42](../../../Src/host/GameObjects/GameConstants.hpp#L42)
+File: [host\GameObjects\GameConstants.hpp at line 43](../../../Src/host/GameObjects/GameConstants.hpp#L43)
 ## ITEM_SIZE_LARGE
 
 Type: constant
@@ -83,7 +83,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\GameConstants.hpp at line 43](../../../Src/host/GameObjects/GameConstants.hpp#L43)
+File: [host\GameObjects\GameConstants.hpp at line 44](../../../Src/host/GameObjects/GameConstants.hpp#L44)
 ## ITEM_SIZE_BIG
 
 Type: constant
@@ -95,7 +95,7 @@ Replaced value:
 ```sqf
 5
 ```
-File: [host\GameObjects\GameConstants.hpp at line 44](../../../Src/host/GameObjects/GameConstants.hpp#L44)
+File: [host\GameObjects\GameConstants.hpp at line 45](../../../Src/host/GameObjects/GameConstants.hpp#L45)
 ## ITEM_SIZE_HUGE
 
 Type: constant
@@ -107,7 +107,7 @@ Replaced value:
 ```sqf
 6
 ```
-File: [host\GameObjects\GameConstants.hpp at line 45](../../../Src/host/GameObjects/GameConstants.hpp#L45)
+File: [host\GameObjects\GameConstants.hpp at line 46](../../../Src/host/GameObjects/GameConstants.hpp#L46)
 ## BASE_STORAGE_COST(size_type)
 
 Type: constant
@@ -119,7 +119,7 @@ Replaced value:
 ```sqf
 round (2^(size_type-1))
 ```
-File: [host\GameObjects\GameConstants.hpp at line 48](../../../Src/host/GameObjects/GameConstants.hpp#L48)
+File: [host\GameObjects\GameConstants.hpp at line 49](../../../Src/host/GameObjects/GameConstants.hpp#L49)
 ## BASE_STORAGE_CAPACITY(size_type)
 
 Type: constant
@@ -131,7 +131,7 @@ Replaced value:
 ```sqf
 round (7*(size_type-1))
 ```
-File: [host\GameObjects\GameConstants.hpp at line 51](../../../Src/host/GameObjects/GameConstants.hpp#L51)
+File: [host\GameObjects\GameConstants.hpp at line 52](../../../Src/host/GameObjects/GameConstants.hpp#L52)
 ## DEFAULT_CLOTH_STORAGE
 
 Type: constant
@@ -143,7 +143,7 @@ Replaced value:
 ```sqf
 BASE_STORAGE_CAPACITY(1.8571429)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 54](../../../Src/host/GameObjects/GameConstants.hpp#L54)
+File: [host\GameObjects\GameConstants.hpp at line 55](../../../Src/host/GameObjects/GameConstants.hpp#L55)
 ## DEFAULT_ITEMBAG_STORAGE
 
 Type: constant
@@ -155,7 +155,7 @@ Replaced value:
 ```sqf
 BASE_STORAGE_CAPACITY(3)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 55](../../../Src/host/GameObjects/GameConstants.hpp#L55)
+File: [host\GameObjects\GameConstants.hpp at line 56](../../../Src/host/GameObjects/GameConstants.hpp#L56)
 ## DEFAULT_BACKPACK_STORAGE
 
 Type: constant
@@ -167,7 +167,7 @@ Replaced value:
 ```sqf
 BASE_STORAGE_CAPACITY(4)	
 ```
-File: [host\GameObjects\GameConstants.hpp at line 56](../../../Src/host/GameObjects/GameConstants.hpp#L56)
+File: [host\GameObjects\GameConstants.hpp at line 57](../../../Src/host/GameObjects/GameConstants.hpp#L57)
 ## DEFAULT_BOX_STORAGE
 
 Type: constant
@@ -179,7 +179,7 @@ Replaced value:
 ```sqf
 BASE_STORAGE_CAPACITY(6)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 57](../../../Src/host/GameObjects/GameConstants.hpp#L57)
+File: [host\GameObjects\GameConstants.hpp at line 58](../../../Src/host/GameObjects/GameConstants.hpp#L58)
 ## DEFAULT_LARGEBOX_STORAGE
 
 Type: constant
@@ -191,7 +191,7 @@ Replaced value:
 ```sqf
 BASE_STORAGE_CAPACITY(7)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 58](../../../Src/host/GameObjects/GameConstants.hpp#L58)
+File: [host\GameObjects\GameConstants.hpp at line 59](../../../Src/host/GameObjects/GameConstants.hpp#L59)
 ## DEFAULT_TICK_DELAY
 
 Type: constant
@@ -203,7 +203,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\GameConstants.hpp at line 87](../../../Src/host/GameObjects/GameConstants.hpp#L87)
+File: [host\GameObjects\GameConstants.hpp at line 88](../../../Src/host/GameObjects/GameConstants.hpp#L88)
 ## invicon(icon)
 
 Type: constant
@@ -215,7 +215,7 @@ Replaced value:
 ```sqf
 #icon
 ```
-File: [host\GameObjects\GameConstants.hpp at line 89](../../../Src/host/GameObjects/GameConstants.hpp#L89)
+File: [host\GameObjects\GameConstants.hpp at line 90](../../../Src/host/GameObjects/GameConstants.hpp#L90)
 ## gramm(amount)
 
 Type: constant
@@ -227,7 +227,7 @@ Replaced value:
 ```sqf
 amount / 1000
 ```
-File: [host\GameObjects\GameConstants.hpp at line 92](../../../Src/host/GameObjects/GameConstants.hpp#L92)
+File: [host\GameObjects\GameConstants.hpp at line 93](../../../Src/host/GameObjects/GameConstants.hpp#L93)
 ## kgToGramm(VL)
 
 Type: constant
@@ -239,7 +239,7 @@ Replaced value:
 ```sqf
 VL * 1000
 ```
-File: [host\GameObjects\GameConstants.hpp at line 95](../../../Src/host/GameObjects/GameConstants.hpp#L95)
+File: [host\GameObjects\GameConstants.hpp at line 96](../../../Src/host/GameObjects/GameConstants.hpp#L96)
 ## kgToLb(val)
 
 Type: constant
@@ -251,7 +251,7 @@ Replaced value:
 ```sqf
 ((val)*2)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 98](../../../Src/host/GameObjects/GameConstants.hpp#L98)
+File: [host\GameObjects\GameConstants.hpp at line 99](../../../Src/host/GameObjects/GameConstants.hpp#L99)
 ## inchToMeters(val)
 
 Type: constant
@@ -263,7 +263,7 @@ Replaced value:
 ```sqf
 ((val)/39.37)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 101](../../../Src/host/GameObjects/GameConstants.hpp#L101)
+File: [host\GameObjects\GameConstants.hpp at line 102](../../../Src/host/GameObjects/GameConstants.hpp#L102)
 ## metersToFeet(val)
 
 Type: constant
@@ -275,7 +275,7 @@ Replaced value:
 ```sqf
 ((val)*3.289)
 ```
-File: [host\GameObjects\GameConstants.hpp at line 103](../../../Src/host/GameObjects/GameConstants.hpp#L103)
+File: [host\GameObjects\GameConstants.hpp at line 104](../../../Src/host/GameObjects/GameConstants.hpp#L104)
 ## DISTANCE_WORLDSAY
 
 Type: constant
@@ -287,7 +287,7 @@ Replaced value:
 ```sqf
 15
 ```
-File: [host\GameObjects\GameConstants.hpp at line 105](../../../Src/host/GameObjects/GameConstants.hpp#L105)
+File: [host\GameObjects\GameConstants.hpp at line 106](../../../Src/host/GameObjects/GameConstants.hpp#L106)
 ## sideToIndex(_side)
 
 Type: constant
@@ -299,7 +299,7 @@ Replaced value:
 ```sqf
 (abs ceil ((_side)*.1))
 ```
-File: [host\GameObjects\GameConstants.hpp at line 108](../../../Src/host/GameObjects/GameConstants.hpp#L108)
+File: [host\GameObjects\GameConstants.hpp at line 109](../../../Src/host/GameObjects/GameConstants.hpp#L109)
 ## SIDE_LEFT
 
 Type: constant
@@ -311,7 +311,7 @@ Replaced value:
 ```sqf
 -1
 ```
-File: [host\GameObjects\GameConstants.hpp at line 109](../../../Src/host/GameObjects/GameConstants.hpp#L109)
+File: [host\GameObjects\GameConstants.hpp at line 110](../../../Src/host/GameObjects/GameConstants.hpp#L110)
 ## SIDE_RIGHT
 
 Type: constant
@@ -323,7 +323,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\GameConstants.hpp at line 110](../../../Src/host/GameObjects/GameConstants.hpp#L110)
+File: [host\GameObjects\GameConstants.hpp at line 111](../../../Src/host/GameObjects/GameConstants.hpp#L111)
 ## NODE_SIDE_LIST_ALL
 
 Type: constant
@@ -335,7 +335,223 @@ Replaced value:
 ```sqf
 ['Левая сторона:SIDE_LEFT','Правая сторона:SIDE_RIGHT']
 ```
-File: [host\GameObjects\GameConstants.hpp at line 111](../../../Src/host/GameObjects/GameConstants.hpp#L111)
+File: [host\GameObjects\GameConstants.hpp at line 112](../../../Src/host/GameObjects/GameConstants.hpp#L112)
+## CAUT_SKILL_REFERENCE
+
+Type: constant
+
+Description: Референсный уровень навыка (без модификатора при этом значении)
+
+
+Replaced value:
+```sqf
+10
+```
+File: [host\GameObjects\GameConstants.hpp at line 119](../../../Src/host/GameObjects/GameConstants.hpp#L119)
+## CAUT_DEATH_BASE_SELF
+
+Type: constant
+
+Description: Базовый шанс смерти
+
+
+Replaced value:
+```sqf
+0.10
+```
+File: [host\GameObjects\GameConstants.hpp at line 122](../../../Src/host/GameObjects/GameConstants.hpp#L122)
+## CAUT_DEATH_BASE_OTHER
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+0.04
+```
+File: [host\GameObjects\GameConstants.hpp at line 123](../../../Src/host/GameObjects/GameConstants.hpp#L123)
+## CAUT_DEATH_ESCALATION
+
+Type: constant
+
+Description: Эскалация шанса смерти за каждое предыдущее успешное прижигание
+
+
+Replaced value:
+```sqf
+0.04
+```
+File: [host\GameObjects\GameConstants.hpp at line 125](../../../Src/host/GameObjects/GameConstants.hpp#L125)
+## CAUT_DEATH_CAP
+
+Type: constant
+
+Description: Потолок шанса смерти
+
+
+Replaced value:
+```sqf
+0.60
+```
+File: [host\GameObjects\GameConstants.hpp at line 127](../../../Src/host/GameObjects/GameConstants.hpp#L127)
+## CAUT_SKILL_DEATH_REDUCTION
+
+Type: constant
+
+Description: Снижение шанса смерти за каждый пункт навыка выше референса
+
+
+Replaced value:
+```sqf
+0.015
+```
+File: [host\GameObjects\GameConstants.hpp at line 129](../../../Src/host/GameObjects/GameConstants.hpp#L129)
+## CAUT_SKILL_DEATH_INCREASE
+
+Type: constant
+
+Description: Увеличение шанса смерти за каждый пункт навыка ниже референса
+
+
+Replaced value:
+```sqf
+0.02
+```
+File: [host\GameObjects\GameConstants.hpp at line 131](../../../Src/host/GameObjects/GameConstants.hpp#L131)
+## CAUT_SEV_DEATH_MINOR
+
+Type: constant
+
+Description: Модификатор шанса смерти от тяжести раны (лёгкая/обычная/тяжёлая)
+
+
+Replaced value:
+```sqf
+0.0
+```
+File: [host\GameObjects\GameConstants.hpp at line 134](../../../Src/host/GameObjects/GameConstants.hpp#L134)
+## CAUT_SEV_DEATH_NORMAL
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+0.02
+```
+File: [host\GameObjects\GameConstants.hpp at line 135](../../../Src/host/GameObjects/GameConstants.hpp#L135)
+## CAUT_SEV_DEATH_SEVERE
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+0.05
+```
+File: [host\GameObjects\GameConstants.hpp at line 136](../../../Src/host/GameObjects/GameConstants.hpp#L136)
+## CAUT_FAIL_BASE
+
+Type: constant
+
+Description: Лучший случай (высокий навык): ~4%, худший случай (низкий навык): ~18%
+
+
+Replaced value:
+```sqf
+0.10
+```
+File: [host\GameObjects\GameConstants.hpp at line 140](../../../Src/host/GameObjects/GameConstants.hpp#L140)
+## CAUT_FAIL_SKILL_REDUCTION
+
+Type: constant
+
+Description: Снижение шанса провала за пункт навыка выше референса
+
+
+Replaced value:
+```sqf
+0.015
+```
+File: [host\GameObjects\GameConstants.hpp at line 142](../../../Src/host/GameObjects/GameConstants.hpp#L142)
+## CAUT_FAIL_SKILL_INCREASE
+
+Type: constant
+
+Description: Увеличение шанса провала за пункт навыка ниже референса
+
+
+Replaced value:
+```sqf
+0.02
+```
+File: [host\GameObjects\GameConstants.hpp at line 144](../../../Src/host/GameObjects/GameConstants.hpp#L144)
+## CAUT_FAIL_MIN
+
+Type: constant
+
+Description: Абсолютные границы
+
+
+Replaced value:
+```sqf
+0.04
+```
+File: [host\GameObjects\GameConstants.hpp at line 146](../../../Src/host/GameObjects/GameConstants.hpp#L146)
+## CAUT_FAIL_MAX
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+0.18
+```
+File: [host\GameObjects\GameConstants.hpp at line 147](../../../Src/host/GameObjects/GameConstants.hpp#L147)
+## CAUT_PAIN_LEVELS
+
+Type: constant
+
+Description: Уровней боли при прижигании
+
+
+Replaced value:
+```sqf
+2
+```
+File: [host\GameObjects\GameConstants.hpp at line 150](../../../Src/host/GameObjects/GameConstants.hpp#L150)
+## CAUT_VAR_SUCCESSES
+
+Type: constant
+
+Description: Переменная на цели — счётчик успешных прижиганий
+
+
+Replaced value:
+```sqf
+"__cautSuccesses"
+```
+File: [host\GameObjects\GameConstants.hpp at line 153](../../../Src/host/GameObjects/GameConstants.hpp#L153)
+## CAUT_GET_HEALING_SKILL(actor)
+
+Type: constant
+
+Description: Получить уровень навыка первой помощи актора
+- Param: actor
+
+Replaced value:
+```sqf
+callFunc(actor,gethealing)
+```
+File: [host\GameObjects\GameConstants.hpp at line 156](../../../Src/host/GameObjects/GameConstants.hpp#L156)
 # GameObject.sqf
 
 ## PIC_PREP
@@ -964,6 +1180,18 @@ Replaced value:
 linearConversion [0,GERM_COUNT_MAX,val,1,0.5,true]
 ```
 File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 15](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L15)
+## GERM_CONV_VALUE_TO_VISIBILITY_DECAL(val)
+
+Type: constant
+
+Description: 
+- Param: val
+
+Replaced value:
+```sqf
+linearConversion [0,GERM_COUNT_MAX,val,0,1,true]
+```
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 16](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L16)
 ## GERM_COUNT_INFECTION
 
 Type: constant
@@ -975,7 +1203,7 @@ Replaced value:
 ```sqf
 25
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 18](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L18)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 19](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L19)
 ## GERM_MIN_WOUND_SIZE
 
 Type: constant
@@ -987,7 +1215,7 @@ Replaced value:
 ```sqf
 WOUND_SIZE_MINOR
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 20](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L20)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 21](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L21)
 ## INFECTION_MAX_LEVEL
 
 Type: constant
@@ -999,7 +1227,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 22](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L22)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 23](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L23)
 ## INFECTION_MIN_LEVEL
 
 Type: constant
@@ -1011,7 +1239,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 23](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L23)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 24](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L24)
 ## INFECTION_LEVEL_TOSMELL
 
 Type: constant
@@ -1023,7 +1251,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 25](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L25)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 26](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L26)
 ## INFECTION_LEVEL_TO_CAN_HEAL
 
 Type: constant
@@ -1035,7 +1263,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 28](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L28)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 29](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L29)
 ## INFECTION_LIST_DELAY_NEXTLEVEL
 
 Type: constant
@@ -1047,7 +1275,7 @@ Replaced value:
 ```sqf
 [0, 60*5, 60*6, 60*10, 60*15]
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 30](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L30)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 31](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L31)
 ## INFECTION_LIST_DELAY_NEXTLEVEL
 
 Type: constant
@@ -1061,7 +1289,7 @@ Replaced value:
 ```sqf
 [0, 30, 30, 30, 60]
 ```
-File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 33](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L33)
+File: [host\GameObjects\ConstantAndDefines\Cleanable.h at line 34](../../../Src/host/GameObjects/ConstantAndDefines/Cleanable.h#L34)
 # item_clothing.h
 
 ## HEAD
@@ -2222,14 +2450,110 @@ File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 74](../../../Src/host/
 
 Type: constant
 
-Description: 1.8h for non-activity
+Description: ~2.06h to zero without food or stamina restoration (-10% from the original rate)
 
 
 Replaced value:
 ```sqf
-0.015
+0.0135
 ```
 File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 79](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L79)
+## HUNGER_MAX
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+160
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 81](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L81)
+## HUNGER_SATED_THRESHOLD
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+100
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 82](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L82)
+## HUNGER_OVEREAT_THRESHOLD
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+120
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 83](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L83)
+## HUNGER_SEVERE_OVEREAT_THRESHOLD
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+140
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 84](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L84)
+## HUNGER_OVEREAT_PER_TICK_LESS
+
+Type: constant
+
+Description: Together with the passive loss, reduces 140 hunger to 120 in ~4 minutes.
+
+
+Replaced value:
+```sqf
+0.0715
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 86](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L86)
+## HUNGER_SEVERE_OVEREAT_PER_TICK_LESS
+
+Type: constant
+
+Description: Added after the passive loss to make the total rate twice as high above 140.
+
+
+Replaced value:
+```sqf
+(HUNGER_PER_TICK_LESS + HUNGER_OVEREAT_PER_TICK_LESS * 2)
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 88](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L88)
+## HUNGER_OVEREAT_VOMIT_MIN
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+45
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 89](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L89)
+## HUNGER_OVEREAT_VOMIT_MAX
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+75
+```
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 90](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L90)
 ## THIRST_PER_TICK_LESS
 
 Type: constant
@@ -2241,19 +2565,19 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 82](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L82)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 93](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L93)
 ## HUNGER_STAMINA_LESS
 
 Type: constant
 
-Description: for non-encum: ~50min regen, for full encum: 16 min
+Description: Calibrated for ~2.5 average meals over 2h at medium encumbrance
 
 
 Replaced value:
 ```sqf
-0.034
+0.023
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 86](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L86)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 97](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L97)
 ## HUNGER_UNC_TIME
 
 Type: constant
@@ -2265,7 +2589,7 @@ Replaced value:
 ```sqf
 randInt(10,60 * 3)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 88](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L88)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 99](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L99)
 ## THIRST_UNC_TIME
 
 Type: constant
@@ -2277,7 +2601,7 @@ Replaced value:
 ```sqf
 randInt(10,60 * 2)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 89](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L89)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 100](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L100)
 ## PAIN_LEVEL_MAX
 
 Type: constant
@@ -2289,7 +2613,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 93](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L93)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 104](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L104)
 ## PAIN_LEVEL_MIN
 
 Type: constant
@@ -2301,7 +2625,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 94](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L94)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 105](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L105)
 ## PAIN_LEVEL_NO
 
 Type: constant
@@ -2313,7 +2637,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 95](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L95)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 106](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L106)
 ## PAIN_LEVEL_TO_TEXT(val)
 
 Type: constant
@@ -2325,7 +2649,7 @@ Replaced value:
 ```sqf
 (["","слабая боль","боль","сильная боль","ужасная боль"] select val)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 97](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L97)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 108](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L108)
 ## PAIN_LIST_RESTORE_TIME
 
 Type: constant
@@ -2337,7 +2661,7 @@ Replaced value:
 ```sqf
 [0,120,240,360,1800]
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 101](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L101)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 112](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L112)
 ## PAIN_LEVEL_GET_RESTORE_TIME(lvl)
 
 Type: constant
@@ -2349,7 +2673,7 @@ Replaced value:
 ```sqf
 (PAIN_LIST_RESTORE_TIME select lvl)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 102](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L102)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 113](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L113)
 ## PAIN_MAX_AMOUNT
 
 Type: constant
@@ -2361,7 +2685,7 @@ Replaced value:
 ```sqf
 2520
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 105](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L105)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 116](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L116)
 ## PAIN_DEFAULT_RESTORE
 
 Type: constant
@@ -2373,7 +2697,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 108](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L108)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 119](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L119)
 ## PAIN_SLEEP_RESTORE
 
 Type: constant
@@ -2385,7 +2709,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 111](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L111)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 122](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L122)
 ## ORGAN_HEAL_TIMEOUT
 
 Type: constant
@@ -2397,7 +2721,7 @@ Replaced value:
 ```sqf
 100
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 116](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L116)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 127](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L127)
 ## ORGAN_REGEN_TIME_PRE_SECOND
 
 Type: constant
@@ -2409,7 +2733,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 118](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L118)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 129](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L129)
 ## ORGAN_MEDICAL_REGEN_TIME_PER_SECOND
 
 Type: constant
@@ -2421,7 +2745,7 @@ Replaced value:
 ```sqf
 10
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 120](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L120)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 131](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L131)
 ## BODY_PART_REGEN_DELAY
 
 Type: constant
@@ -2433,7 +2757,7 @@ Replaced value:
 ```sqf
 60
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 125](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L125)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 136](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L136)
 ## BODY_PART_HUNGER_REGEN_LOWLEVEL
 
 Type: constant
@@ -2445,7 +2769,7 @@ Replaced value:
 ```sqf
 40
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 128](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L128)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 139](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L139)
 ## APPEARANCE_UPDATE_DNA
 
 Type: constant
@@ -2457,7 +2781,7 @@ Replaced value:
 ```sqf
 0x1
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 132](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L132)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 143](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L143)
 ## APPEARANCE_RACE
 
 Type: constant
@@ -2469,7 +2793,7 @@ Replaced value:
 ```sqf
 (0x2|APPEARANCE_UPDATE_DNA)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 133](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L133)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 144](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L144)
 ## APPEARANCE_GENDER
 
 Type: constant
@@ -2481,7 +2805,7 @@ Replaced value:
 ```sqf
 (0x4|APPEARANCE_UPDATE_DNA)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 134](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L134)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 145](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L145)
 ## APPEARANCE_SKIN
 
 Type: constant
@@ -2493,7 +2817,7 @@ Replaced value:
 ```sqf
 0x8
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 135](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L135)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 146](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L146)
 ## APPEARANCE_HAIR
 
 Type: constant
@@ -2505,7 +2829,7 @@ Replaced value:
 ```sqf
 0x10
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 136](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L136)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 147](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L147)
 ## APPEARANCE_HAIR_COLOR
 
 Type: constant
@@ -2517,7 +2841,7 @@ Replaced value:
 ```sqf
 0x20
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 137](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L137)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 148](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L148)
 ## APPEARANCE_FACIAL_HAIR
 
 Type: constant
@@ -2529,7 +2853,7 @@ Replaced value:
 ```sqf
 0x40
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 138](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L138)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 149](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L149)
 ## APPEARANCE_FACIAL_HAIR_COLOR
 
 Type: constant
@@ -2541,7 +2865,7 @@ Replaced value:
 ```sqf
 0x80
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 139](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L139)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 150](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L150)
 ## APPEARANCE_EYE_COLOR
 
 Type: constant
@@ -2553,7 +2877,7 @@ Replaced value:
 ```sqf
 0x100
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 140](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L140)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 151](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L151)
 ## APPEARANCE_ALL_HAIR
 
 Type: constant
@@ -2565,7 +2889,7 @@ Replaced value:
 ```sqf
 (APPEARANCE_HAIR|APPEARANCE_HAIR_COLOR|APPEARANCE_FACIAL_HAIR|APPEARANCE_FACIAL_HAIR_COLOR)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 141](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L141)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 152](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L152)
 ## APPEARANCE_ALL
 
 Type: constant
@@ -2577,7 +2901,7 @@ Replaced value:
 ```sqf
 0xFFFF
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 141](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L141)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 152](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L152)
 ## DEFAULT_SLOW_COOLDOWN
 
 Type: constant
@@ -2589,7 +2913,7 @@ Replaced value:
 ```sqf
 16 //The default cooldown for slow actions.*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 146](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L146)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 157](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L157)
 ## DEFAULT_ATTACK_COOLDOWN
 
 Type: constant
@@ -2601,7 +2925,7 @@ Replaced value:
 ```sqf
 8 //Default timeout for aggressive actions*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 147](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L147)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 158](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L158)
 ## DEFAULT_QUICK_COOLDOWN
 
 Type: constant
@@ -2613,7 +2937,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 148](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L148)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 159](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L159)
 ## GLUT_TINY
 
 Type: constant
@@ -2625,7 +2949,7 @@ Replaced value:
 ```sqf
 1       /* Eat anything tiny and smaller*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 151](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L151)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 162](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L162)
 ## GLUT_SMALLER
 
 Type: constant
@@ -2637,7 +2961,7 @@ Replaced value:
 ```sqf
 2    /* Eat anything smaller than we are*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 152](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L152)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 163](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L163)
 ## GLUT_ANYTHING
 
 Type: constant
@@ -2649,7 +2973,7 @@ Replaced value:
 ```sqf
 4   /* Eat anything, ever*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 153](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L153)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 164](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L164)
 ## GLUT_ITEM_TINY
 
 Type: constant
@@ -2661,7 +2985,7 @@ Replaced value:
 ```sqf
 8         /* Eat items with a w_class of small or smaller*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 155](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L155)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 166](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L166)
 ## GLUT_ITEM_NORMAL
 
 Type: constant
@@ -2673,7 +2997,7 @@ Replaced value:
 ```sqf
 16      /* Eat items with a w_class of normal or smaller*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 156](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L156)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 167](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L167)
 ## GLUT_ITEM_ANYTHING
 
 Type: constant
@@ -2685,7 +3009,7 @@ Replaced value:
 ```sqf
 32    /* Eat any item*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 157](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L157)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 168](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L168)
 ## GLUT_PROJECTILE_VOMIT
 
 Type: constant
@@ -2697,7 +3021,7 @@ Replaced value:
 ```sqf
 64 /* When vomitting, does it fly out?*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 158](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L158)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 169](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L169)
 ## DEVOUR_SLOW
 
 Type: constant
@@ -2709,7 +3033,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 161](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L161)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 172](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L172)
 ## DEVOUR_FAST
 
 Type: constant
@@ -2721,7 +3045,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 162](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L162)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 173](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L173)
 ## INCAPACITATION_NONE
 
 Type: constant
@@ -2733,7 +3057,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 165](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L165)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 176](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L176)
 ## INCAPACITATION_STUNNED
 
 Type: constant
@@ -2745,7 +3069,7 @@ Replaced value:
 ```sqf
 1 /*оглушение*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 166](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L166)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 177](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L177)
 ## INCAPACITATION_KNOCKDOWN
 
 Type: constant
@@ -2757,7 +3081,7 @@ Replaced value:
 ```sqf
 2 /*нокдаун. Падение вниз. Короткое время бездействия*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 167](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L167)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 178](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L178)
 ## INCAPACITATION_LYING
 
 Type: constant
@@ -2769,7 +3093,7 @@ Replaced value:
 ```sqf
 4 /*лежит. либо персонаж лёг на кровать, либо просто лежит в анимке*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 168](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L168)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 179](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L179)
 ## INCAPACITATION_RESTRAINED
 
 Type: constant
@@ -2781,7 +3105,7 @@ Replaced value:
 ```sqf
 8 /*держится кем-то*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 169](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L169)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 180](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L180)
 ## INCAPACITATION_ALL
 
 Type: constant
@@ -2793,7 +3117,7 @@ Replaced value:
 ```sqf
 (INCAPACITATION_STUNNED + INCAPACITATION_KNOCKDOWN + INCAPACITATION_LYING + INCAPACITATION_RESTRAINED)
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 171](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L171)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 182](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L182)
 ## NUTRITION_LEVEL_FAT
 
 Type: constant
@@ -2805,7 +3129,7 @@ Replaced value:
 ```sqf
 550
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 175](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L175)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 186](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L186)
 ## NUTRITION_LEVEL_FULL
 
 Type: constant
@@ -2817,7 +3141,7 @@ Replaced value:
 ```sqf
 500
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 176](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L176)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 187](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L187)
 ## NUTRITION_LEVEL_WELL_FED
 
 Type: constant
@@ -2829,7 +3153,7 @@ Replaced value:
 ```sqf
 450
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 177](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L177)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 188](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L188)
 ## NUTRITION_LEVEL_FED
 
 Type: constant
@@ -2841,7 +3165,7 @@ Replaced value:
 ```sqf
 350
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 178](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L178)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 189](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L189)
 ## NUTRITION_LEVEL_HUNGRY
 
 Type: constant
@@ -2853,7 +3177,7 @@ Replaced value:
 ```sqf
 250
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 179](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L179)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 190](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L190)
 ## NUTRITION_LEVEL_STARVING
 
 Type: constant
@@ -2865,7 +3189,7 @@ Replaced value:
 ```sqf
 150
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 180](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L180)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 191](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L191)
 ## THIRST_LEVEL_MAX
 
 Type: constant
@@ -2877,7 +3201,7 @@ Replaced value:
 ```sqf
 800
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 183](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L183)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 194](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L194)
 ## THIRST_LEVEL_FILLED
 
 Type: constant
@@ -2889,7 +3213,7 @@ Replaced value:
 ```sqf
 600
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 184](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L184)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 195](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L195)
 ## THIRST_LEVEL_MEDIUM
 
 Type: constant
@@ -2901,7 +3225,7 @@ Replaced value:
 ```sqf
 300
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 185](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L185)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 196](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L196)
 ## THIRST_LEVEL_THIRSTY
 
 Type: constant
@@ -2913,7 +3237,7 @@ Replaced value:
 ```sqf
 200
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 186](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L186)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 197](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L197)
 ## THIRST_LEVEL_DEHYDRATED
 
 Type: constant
@@ -2925,7 +3249,7 @@ Replaced value:
 ```sqf
 50
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 187](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L187)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 198](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L198)
 ## THIRST_FACTOR
 
 Type: constant
@@ -2937,7 +3261,7 @@ Replaced value:
 ```sqf
 0.5
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 188](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L188)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 199](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L199)
 ## STARVATION_MIN
 
 Type: constant
@@ -2949,7 +3273,7 @@ Replaced value:
 ```sqf
 60 /*If you have less nutrition than this value, the hunger indicator starts flashing - THIS ISN'T USED!*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 190](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L190)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 201](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L201)
 ## STARVATION_NOTICE
 
 Type: constant
@@ -2961,7 +3285,7 @@ Replaced value:
 ```sqf
 45 /*If you have more nutrition than this value, you get an occasional message reminding you that you're going to starve soon*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 191](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L191)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 202](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L202)
 ## STARVATION_WEAKNESS
 
 Type: constant
@@ -2973,7 +3297,7 @@ Replaced value:
 ```sqf
 20 /*Otherwise, if you have more nutrition than this value, you occasionally become weak and receive minor damage*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 192](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L192)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 203](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L203)
 ## STARVATION_NEARDEATH
 
 Type: constant
@@ -2985,7 +3309,7 @@ Replaced value:
 ```sqf
 5 /*Otherwise, if you have more nutrition than this value, you have seizures and occasionally receive damage*/
 ```
-File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 193](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L193)
+File: [host\GameObjects\ConstantAndDefines\Mobs.h at line 204](../../../Src/host/GameObjects/ConstantAndDefines/Mobs.h#L204)
 # ObjectsHP.h
 
 ## OBJECT_TYPE_COMPLEX
@@ -3229,7 +3553,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Items\Item.sqf at line 14](../../../Src/host/GameObjects/Items/Item.sqf#L14)
+File: [host\GameObjects\Items\Item.sqf at line 15](../../../Src/host/GameObjects/Items/Item.sqf#L15)
 ## copyProp(name)
 
 Type: constant
@@ -3241,7 +3565,7 @@ Replaced value:
 ```sqf
 setSelf(name,getVar(_item,name))
 ```
-File: [host\GameObjects\Items\Item.sqf at line 868](../../../Src/host/GameObjects/Items/Item.sqf#L868)
+File: [host\GameObjects\Items\Item.sqf at line 943](../../../Src/host/GameObjects/Items/Item.sqf#L943)
 ## methodReference(name__,parm,refparam)
 
 Type: constant
@@ -3255,7 +3579,7 @@ Replaced value:
 ```sqf
 func(name__) {parm; callFuncParams(getSelf(object),name__,refparam)}
 ```
-File: [host\GameObjects\Items\Item.sqf at line 1305](../../../Src/host/GameObjects/Items/Item.sqf#L1305)
+File: [host\GameObjects\Items\Item.sqf at line 1380](../../../Src/host/GameObjects/Items/Item.sqf#L1380)
 ## generateItemSize
 
 Type: function
@@ -3265,7 +3589,7 @@ Description:
 - Param: _bmax
 - Param: _radius
 
-File: [host\GameObjects\Items\Item.sqf at line 183](../../../Src/host/GameObjects/Items/Item.sqf#L183)
+File: [host\GameObjects\Items\Item.sqf at line 190](../../../Src/host/GameObjects/Items/Item.sqf#L190)
 ## generateItemInfoList
 
 Type: function
@@ -3276,7 +3600,7 @@ Description:
 - Param: _file (optional, default "unknown_file")
 - Param: _line (optional, default 0)
 
-File: [host\GameObjects\Items\Item.sqf at line 209](../../../Src/host/GameObjects/Items/Item.sqf#L209)
+File: [host\GameObjects\Items\Item.sqf at line 216](../../../Src/host/GameObjects/Items/Item.sqf#L216)
 # Item_HandAnim.hpp
 
 ## ANIM_INDEX_HANDED
@@ -3882,7 +4206,7 @@ Replaced value:
 ```sqf
 ;
 ```
-File: [host\GameObjects\Items\Clothes\cloth.sqf at line 197](../../../Src/host/GameObjects/Items/Clothes/cloth.sqf#L197)
+File: [host\GameObjects\Items\Clothes\cloth.sqf at line 224](../../../Src/host/GameObjects/Items/Clothes/cloth.sqf#L224)
 # port_models.sqf
 
 ## REPLACE_REQUIRED
@@ -3897,6 +4221,36 @@ Replaced value:
 FalloutPort
 ```
 File: [host\GameObjects\Items\Clothes\port_models.sqf at line 6](../../../Src/host/GameObjects/Items/Clothes/port_models.sqf#L6)
+# Natural.sqf
+
+## caut_classifyBleedingSeverity
+
+Type: function
+
+Description: Работает с картой WOUND_TYPE_BLEEDING объекта BodyPart.
+- Param: _partObj
+- Param: _targ
+- Param: _bp
+
+File: [host\GameObjects\Items\Lighting\Natural.sqf at line 253](../../../Src/host/GameObjects/Items/Lighting/Natural.sqf#L253)
+## caut_severityDeathBonus
+
+Type: function
+
+Description: --- хелпер: тяжесть → бонус к шансу смерти ------------------------------
+- Param: _sev
+
+File: [host\GameObjects\Items\Lighting\Natural.sqf at line 265](../../../Src/host/GameObjects/Items/Lighting/Natural.sqf#L265)
+## caut_clearBleedingOnPart
+
+Type: function
+
+Description: --- хелпер: убрать все кровоточащие раны с части тела --------------------
+- Param: _partObj
+- Param: _targ
+- Param: _bp
+
+File: [host\GameObjects\Items\Lighting\Natural.sqf at line 273](../../../Src/host/GameObjects/Items/Lighting/Natural.sqf#L273)
 # Books.sqf
 
 ## __CONST_WRITABLE_ITEM_CONTENT_MAX_LEN__
@@ -3925,6 +4279,161 @@ Replaced value:
 _y get #func
 ```
 File: [host\GameObjects\Items\Office\Books.sqf at line 449](../../../Src/host/GameObjects/Items/Office/Books.sqf#L449)
+# Grenades.sqf
+
+## GRENADE_STATE_SAFE
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+0
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 11](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L11)
+## GRENADE_STATE_PIN_PULLED
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+1
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 12](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L12)
+## GRENADE_STATE_FUSE
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+2
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 13](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L13)
+## GRENADE_STATE_DUD
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+3
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 14](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L14)
+## GRENADE_STATE_DETONATED
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+4
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 15](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L15)
+## GRENADE_CONTEXT_ORIGIN
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"origin"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 17](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L17)
+## GRENADE_CONTEXT_SOURCE_VISUAL
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"sourceVisual"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 18](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L18)
+## GRENADE_CONTEXT_MOBS
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"mobs"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 19](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L19)
+## GRENADE_SHRAPNEL_QUEUE
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"impactQueue"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 21](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L21)
+## GRENADE_SHRAPNEL_OBJECTS
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"objectImpacts"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 22](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L22)
+## GRENADE_SHRAPNEL_DUST
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+"dustImpacts"
+```
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 23](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L23)
+## grenade_processShrapnelImpact
+
+Type: function
+
+Description: not, so confirmed impacts are consumed in small batches on later frames.
+- Param: _target
+- Param: _hitPos
+- Param: _damage
+- Param: _usr
+- Param: _distance
+
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 27](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L27)
+## grenade_processShrapnelQueue
+
+Type: function
+
+Description: 
+- Param: _queue
+- Param: _batchSize
+
+File: [host\GameObjects\Items\RangedWeapons\Grenades.sqf at line 41](../../../Src/host/GameObjects/Items/RangedWeapons/Grenades.sqf#L41)
 # BasicMob.sqf
 
 ## emulate_mp_in_sp
@@ -3950,7 +4459,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 309](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L309)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 320](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L320)
 ## INTERACT_DIST_DEFAULT
 
 Type: constant
@@ -3962,7 +4471,7 @@ Replaced value:
 ```sqf
 1.1
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 340](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L340)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 351](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L351)
 ## __animget_impl__()
 
 Type: constant
@@ -3974,7 +4483,7 @@ Replaced value:
 ```sqf
 (getSelf(owner) call anim_getUnitAnim)
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 872](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L872)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 894](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L894)
 ## __data_light_slot__
 
 Type: constant
@@ -3986,7 +4495,7 @@ Replaced value:
 ```sqf
 [[INV_BACKPACK,null], [INV_ARMOR,null], [INV_HEAD,null], [INV_BACK,null],[INV_CLOTH,null],[INV_FACE,null],[INV_HAND_R,null],[INV_HAND_L,null],[INV_BELT,null]]
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 982](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L982)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 1004](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L1004)
 ## debug_internal_getinteractiontarget_spheres
 
 Type: Variable
@@ -4000,7 +4509,7 @@ Initial value:
 ```sqf
 []
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 311](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L311)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 322](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L322)
 ## mob_static_savectx_signatures
 
 Type: Variable
@@ -4012,7 +4521,7 @@ Initial value:
 ```sqf
 createhashMap
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 1922](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L1922)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 1944](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L1944)
 ## mob_static_assign_signatures
 
 Type: Variable
@@ -4024,7 +4533,7 @@ Initial value:
 ```sqf
 createhashMap
 ```
-File: [host\GameObjects\Mobs\BasicMob.sqf at line 1923](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L1923)
+File: [host\GameObjects\Mobs\BasicMob.sqf at line 1945](../../../Src/host/GameObjects/Mobs/BasicMob.sqf#L1945)
 # Mob.sqf
 
 ## __performace_attacklog
@@ -4038,7 +4547,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 25](../../../Src/host/GameObjects/Mobs/Mob.sqf#L25)
+File: [host\GameObjects\Mobs\Mob.sqf at line 26](../../../Src/host/GameObjects/Mobs/Mob.sqf#L26)
 ## _perf_print()
 
 Type: constant
@@ -4052,7 +4561,7 @@ Replaced value:
 ```sqf
 logformat("[PERF::ATTACK]: - %1 sec ========================",tickTime - __log_perf);
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 28](../../../Src/host/GameObjects/Mobs/Mob.sqf#L28)
+File: [host\GameObjects\Mobs\Mob.sqf at line 29](../../../Src/host/GameObjects/Mobs/Mob.sqf#L29)
 ## __perf_print()
 
 Type: constant
@@ -4066,7 +4575,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 30](../../../Src/host/GameObjects/Mobs/Mob.sqf#L30)
+File: [host\GameObjects\Mobs\Mob.sqf at line 31](../../../Src/host/GameObjects/Mobs/Mob.sqf#L31)
 ## logmob(funcname,text)
 
 Type: constant
@@ -4079,7 +4588,7 @@ Replaced value:
 ```sqf
 (["<server> mob::" + #funcname + "    ",text,"#0111"] call stdoutPrint)
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 33](../../../Src/host/GameObjects/Mobs/Mob.sqf#L33)
+File: [host\GameObjects\Mobs\Mob.sqf at line 34](../../../Src/host/GameObjects/Mobs/Mob.sqf#L34)
 ## rp_log(text,fmt)
 
 Type: constant
@@ -4092,7 +4601,7 @@ Replaced value:
 ```sqf
 (["<server::Roleplay> ",text,fmt,"#0111"] call stdoutPrint)
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 34](../../../Src/host/GameObjects/Mobs/Mob.sqf#L34)
+File: [host\GameObjects\Mobs\Mob.sqf at line 35](../../../Src/host/GameObjects/Mobs/Mob.sqf#L35)
 ## DELAY_SHOCK
 
 Type: constant
@@ -4104,7 +4613,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 45](../../../Src/host/GameObjects/Mobs/Mob.sqf#L45)
+File: [host\GameObjects\Mobs\Mob.sqf at line 46](../../../Src/host/GameObjects/Mobs/Mob.sqf#L46)
 ## MOD_DELAY_ATTACK
 
 Type: constant
@@ -4116,7 +4625,7 @@ Replaced value:
 ```sqf
 10
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 47](../../../Src/host/GameObjects/Mobs/Mob.sqf#L47)
+File: [host\GameObjects\Mobs\Mob.sqf at line 48](../../../Src/host/GameObjects/Mobs/Mob.sqf#L48)
 ## _s(name)
 
 Type: constant
@@ -4128,7 +4637,7 @@ Replaced value:
 ```sqf
 getSelf(name)
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 293](../../../Src/host/GameObjects/Mobs/Mob.sqf#L293)
+File: [host\GameObjects\Mobs\Mob.sqf at line 294](../../../Src/host/GameObjects/Mobs/Mob.sqf#L294)
 ## PIC_PREP
 
 Type: constant
@@ -4140,7 +4649,7 @@ Replaced value:
 ```sqf
 <img size='0.8' image='%2'/>
 ```
-File: [host\GameObjects\Mobs\Mob.sqf at line 370](../../../Src/host/GameObjects/Mobs/Mob.sqf#L370)
+File: [host\GameObjects\Mobs\Mob.sqf at line 373](../../../Src/host/GameObjects/Mobs/Mob.sqf#L373)
 # MobGhost.sqf
 
 ## hasBP(idx)
@@ -4307,7 +4816,7 @@ Replaced value:
 ```sqf
 _d = D6 <= 3; [p1,p2] select _d
 ```
-File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 794](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L794)
+File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 797](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L797)
 ## debuginfo(mes)
 
 Type: constant
@@ -4321,7 +4830,7 @@ Replaced value:
 ```sqf
 breakpoint("("+getSelf(name)+")::EVENT::("+_mode+") " + mes)
 ```
-File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1059](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1059)
+File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1062](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1062)
 ## debuginfo(mes)
 
 Type: constant
@@ -4335,7 +4844,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1061](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1061)
+File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1064](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1064)
 ## __isZoneIn(zones,modif)
 
 Type: constant
@@ -4348,7 +4857,7 @@ Replaced value:
 ```sqf
 if (_attTargetZone in [zones]) exitWith {MOD(_mod,modif)}
 ```
-File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1464](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1464)
+File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 1479](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L1479)
 ## go_static_internal_map_redirzones
 
 Type: Variable
@@ -4360,7 +4869,7 @@ Initial value:
 ```sqf
 createHashMapFromArray[...
 ```
-File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 824](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L824)
+File: [host\GameObjects\Mobs\Mob_Combat.sqf at line 827](../../../Src/host/GameObjects/Mobs/Mob_Combat.sqf#L827)
 # Mob_combat_attdam_enum.hpp
 
 ## COMBAT_ATTDAM_ATTACK
@@ -4529,7 +5038,7 @@ _o_upd_impl_internal = { \
 	setSelf(varName,_var); \
 }; rpcAdd('content',_o_upd_impl_internal)
 ```
-File: [host\GameObjects\Mobs\Mob_Events.sqf at line 535](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L535)
+File: [host\GameObjects\Mobs\Mob_Events.sqf at line 541](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L541)
 ## __onUpdateImplMethod(content,varName)
 
 Type: constant
@@ -4547,7 +5056,7 @@ _o_upd_impl_internal = { \
 	callSelfParams(varName,_var); \
 }; rpcAdd('content',_o_upd_impl_internal)
 ```
-File: [host\GameObjects\Mobs\Mob_Events.sqf at line 542](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L542)
+File: [host\GameObjects\Mobs\Mob_Events.sqf at line 548](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L548)
 ## __onUpdateImplMethodNoParams(content,varName)
 
 Type: constant
@@ -4565,7 +5074,7 @@ _o_upd_impl_internal = { \
 	callSelf(varName); \
 }; rpcAdd('content',_o_upd_impl_internal)
 ```
-File: [host\GameObjects\Mobs\Mob_Events.sqf at line 549](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L549)
+File: [host\GameObjects\Mobs\Mob_Events.sqf at line 555](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L555)
 ## repl_doLocal
 
 Type: function
@@ -4575,7 +5084,7 @@ Description: replicator common
 - Param: _method
 - Param: _ctx
 
-File: [host\GameObjects\Mobs\Mob_Events.sqf at line 728](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L728)
+File: [host\GameObjects\Mobs\Mob_Events.sqf at line 734](../../../Src/host/GameObjects/Mobs/Mob_Events.sqf#L734)
 # Mob_Interact.sqf
 
 ## callScriptedEvent(action__)
@@ -4637,7 +5146,7 @@ Replaced value:
 ```sqf
 'v'
 ```
-File: [host\GameObjects\Mobs\Mob_Interact.sqf at line 1428](../../../Src/host/GameObjects/Mobs/Mob_Interact.sqf#L1428)
+File: [host\GameObjects\Mobs\Mob_Interact.sqf at line 1429](../../../Src/host/GameObjects/Mobs/Mob_Interact.sqf#L1429)
 # Mob_Inventory.sqf
 
 ## __switchVars(prevname,nextname)
@@ -4652,7 +5161,7 @@ Replaced value:
 ```sqf
 _oth = getSelf(prevname); setSelf(prevname,getSelf(nextname)); setSelf(nextname,_oth)
 ```
-File: [host\GameObjects\Mobs\Mob_Inventory.sqf at line 185](../../../Src/host/GameObjects/Mobs/Mob_Inventory.sqf#L185)
+File: [host\GameObjects\Mobs\Mob_Inventory.sqf at line 206](../../../Src/host/GameObjects/Mobs/Mob_Inventory.sqf#L206)
 # Mob_Life.sqf
 
 ## checktime_nextcall
@@ -4666,7 +5175,7 @@ Replaced value:
 ```sqf
 randInt(3,4)
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 834](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L834)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 837](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L837)
 ## hasBP(idx)
 
 Type: constant
@@ -4678,7 +5187,7 @@ Replaced value:
 ```sqf
 !isNullObject(_bpArray getOrDefault [idx arg nullPtr])
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 863](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L863)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 866](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L866)
 ## AMOUNT_REGEN_STAMINA
 
 Type: constant
@@ -4690,7 +5199,7 @@ Replaced value:
 ```sqf
 3.3
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1005](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1005)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1008](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1008)
 ## AMOUNT_LESS_STAMINA
 
 Type: constant
@@ -4702,7 +5211,7 @@ Replaced value:
 ```sqf
 0.5
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1006](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1006)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1009](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1009)
 ## UNC_TO_STAMINALOSS_MIN
 
 Type: constant
@@ -4714,7 +5223,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1281](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1281)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1330](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1330)
 ## UNC_TO_STAMINALOSS_MAX
 
 Type: constant
@@ -4726,7 +5235,7 @@ Replaced value:
 ```sqf
 10
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1282](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1282)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1331](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1331)
 ## __dmgAndHp
 
 Type: constant
@@ -4738,7 +5247,7 @@ Replaced value:
 ```sqf
 _dmg arg _hp
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1322](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1322)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1371](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1371)
 ## log_performance
 
 Type: constant
@@ -4750,7 +5259,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1323](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1323)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1372](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1372)
 ## lifelog(mes,fmt)
 
 Type: constant
@@ -4763,7 +5272,7 @@ Replaced value:
 ```sqf
 (["[LOG::LIFE]",(mes),fmt,"#1011"] call stdoutPrint)
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1325](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1325)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1374](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1374)
 ## std_check_dam(low,up)
 
 Type: constant
@@ -4776,7 +5285,7 @@ Replaced value:
 ```sqf
 if (_dmg >= (low) && _dmg < (up)) exitWith
 ```
-File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1407](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1407)
+File: [host\GameObjects\Mobs\Mob_Life.sqf at line 1456](../../../Src/host/GameObjects/Mobs/Mob_Life.sqf#L1456)
 # Mob_Skills.sqf
 
 ## skill_def
@@ -5235,7 +5744,7 @@ Replaced value:
 ```sqf
 !callFunc(_bodyPartObj,isBoneBroken)
 ```
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 214](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L214)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 216](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L216)
 ## woundSystem_onWoundProcess
 
 Type: function
@@ -5251,7 +5760,7 @@ Type: function
 Description: бросок на оглушение и нокдаун
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 178](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L178)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 180](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L180)
 ## woundSystem_breakDelegate
 
 Type: function
@@ -5259,7 +5768,7 @@ Type: function
 Description: перелом
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 212](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L212)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 214](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L214)
 ## woundSystem_limbDestroyDelegate
 
 Type: function
@@ -5267,7 +5776,7 @@ Type: function
 Description: потеря конечности
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 266](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L266)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 268](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L268)
 ## woundSystem_limbLossDelegate
 
 Type: function
@@ -5275,7 +5784,7 @@ Type: function
 Description: отрубание конечности
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 280](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L280)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 282](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L282)
 ## woundSystem_teethLossDelegate
 
 Type: function
@@ -5283,7 +5792,7 @@ Type: function
 Description: потеря зуба
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 294](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L294)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 296](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L296)
 ## woundSystem_eyeLossDelegate
 
 Type: function
@@ -5291,7 +5800,7 @@ Type: function
 Description: 
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 305](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L305)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 307](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L307)
 ## woundSystem_impalingDelegate
 
 Type: function
@@ -5299,7 +5808,15 @@ Type: function
 Description: 
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 317](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L317)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 319](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L319)
+## woundSystem_blastTraumaDelegate
+
+Type: function
+
+Description: Severity supplies the GURPS-style HT penalty; failure ruptures a valid organ.
+
+
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 361](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L361)
 ## woundSystem_arteryDelegate
 
 Type: function
@@ -5307,7 +5824,7 @@ Type: function
 Description: Открытие артерии
 
 
-File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 358](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L358)
+File: [host\GameObjects\Mobs\Mob_WoundSystem.sqf at line 396](../../../Src/host/GameObjects/Mobs/Mob_WoundSystem.sqf#L396)
 # MerchantConsole.hpp
 
 ## MC_CAT_CLOTH
@@ -5430,6 +5947,18 @@ Replaced value:
 9
 ```
 File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 16](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L16)
+## MC_CAT_SPECIAL
+
+Type: constant
+
+Description: 
+
+
+Replaced value:
+```sqf
+10
+```
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 17](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L17)
 ## MC_CATSYS_LAST_INDEX
 
 Type: constant
@@ -5439,9 +5968,9 @@ Description:
 
 Replaced value:
 ```sqf
-MC_CAT_ENEGRY
+MC_CAT_SPECIAL
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 18](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L18)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 19](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L19)
 ## MC_MODE_MAINMENU
 
 Type: constant
@@ -5453,7 +5982,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 20](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L20)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 21](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L21)
 ## MC_MODE_SELECTCAT
 
 Type: constant
@@ -5465,7 +5994,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 21](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L21)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 22](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L22)
 ## MC_MODE_CHANGEMON
 
 Type: constant
@@ -5477,7 +6006,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 22](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L22)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 23](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L23)
 ## MC_MODE_GETSTATUS
 
 Type: constant
@@ -5489,7 +6018,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 23](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L23)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 24](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L24)
 ## MC_MODE_DISABLED
 
 Type: constant
@@ -5501,7 +6030,7 @@ Replaced value:
 ```sqf
 6
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 24](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L24)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 25](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L25)
 ## MC_MODE_CATLIST
 
 Type: constant
@@ -5513,7 +6042,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 26](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L26)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 27](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L27)
 ## MC_MODE_PRINT
 
 Type: constant
@@ -5525,7 +6054,7 @@ Replaced value:
 ```sqf
 5
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 28](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L28)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 29](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L29)
 ## MC_MAIN_TOTRADE
 
 Type: constant
@@ -5537,7 +6066,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 30](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L30)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 31](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L31)
 ## MC_MAIN_PRINT
 
 Type: constant
@@ -5549,7 +6078,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 31](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L31)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 32](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L32)
 ## MC_MAIN_CHANGEMON
 
 Type: constant
@@ -5561,7 +6090,7 @@ Replaced value:
 ```sqf
 2
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 32](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L32)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 33](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L33)
 ## MC_MAIN_GETSTATUS
 
 Type: constant
@@ -5573,7 +6102,7 @@ Replaced value:
 ```sqf
 3
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 33](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L33)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 34](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L34)
 ## MC_MAIN_SWITCHMODE
 
 Type: constant
@@ -5585,7 +6114,7 @@ Replaced value:
 ```sqf
 4
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 34](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L34)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 35](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L35)
 ## MC_CATLIST_DEC
 
 Type: constant
@@ -5597,7 +6126,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 37](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L37)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 38](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L38)
 ## MC_CATLIST_INC
 
 Type: constant
@@ -5609,7 +6138,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 38](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L38)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 39](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L39)
 ## MC_PRINT_DO
 
 Type: constant
@@ -5621,7 +6150,7 @@ Replaced value:
 ```sqf
 0
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 41](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L41)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 42](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L42)
 ## MC_PRINT_CLEAR
 
 Type: constant
@@ -5633,7 +6162,7 @@ Replaced value:
 ```sqf
 1
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 42](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L42)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 43](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L43)
 ## MC_GENERIC_BACK
 
 Type: constant
@@ -5645,7 +6174,7 @@ Replaced value:
 ```sqf
 -100
 ```
-File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 45](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L45)
+File: [host\GameObjects\Structures\Containers\MerchantConsole.hpp at line 46](../../../Src/host/GameObjects/Structures/Containers/MerchantConsole.hpp#L46)
 # Tech.sqf
 
 ## item_data(typename,lowprice,maxprice,ctg,countslow,countsmax)

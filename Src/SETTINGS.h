@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -8,6 +8,7 @@
 #if __has_include("client\client_debug.h")
 	#include <client\client_debug.h>
 #endif
+
 
 //определение констант для работы RBuilder
 #if __has_include("..\preload\rbuilder.h")
@@ -30,7 +31,8 @@
 
 //uncomment for enable singleplayer
 //#define SP_MODE
-#define SP_DEBUG
+//#define SP_PROD
+//#define SP_DEBUG
 
 #ifdef SP_MODE
 	#define SP_MODE_OR_EDITOR
@@ -57,6 +59,9 @@
 // Общий флаг отладки
 #define DEBUG
 
+// Отладочная геометрия гранат: зоны взрыва и трассы осколков
+// #define DEBUG_GRENADES
+
 //разрешить трейс сообщения. Автоматически выключается при активном RELEASE
 #define __TRACE__ENABLED
 
@@ -76,6 +81,9 @@
 
 //флаг указывает что доступ на сервер только у тех кто в вайтлисте
 //#define TEST_WHITELISTED
+
+//Require Discord role Approved for users without registered game account.
+#define ENABLE_APPROVED_ACCESS_CHECK
 //============================================================================
 
 
@@ -95,9 +103,9 @@
 #define SERVER_PASSWORD server_password
 
 #ifndef EDITOR
-	#ifndef SP_MODE
-		#define __FORCE_DISABLE_LOCAL_PATHES__
-	#endif
+	#define __FORCE_DISABLE_LOCAL_PATHES__
+	//по умолчанию в прод.сп скриптовый эскейп включен всегда
+	#undef DISABLE_SCRIPTED_ESCAPE_MENU
 #endif
 
 #ifdef __FORCE_DISABLE_LOCAL_PATHES__
@@ -105,6 +113,13 @@
 	#undef USE_LOCAL_PATHES
 #endif
 
+//in RBUILDER mode force disable local pathes
+#ifdef RBUILDER
+	#undef USE_LOCAL_PATHES
+#endif
+
+//новая аудиосистема
+#define ENABLE_NEW_AUDIO_SYSTEM
 
 //Пути до разных сегментов
 #ifdef USE_LOCAL_PATHES
@@ -114,7 +129,11 @@
 	#define PATH_SOUND(sound) (getMissionPath (PATH_SOUND_FOLDER + sound))
 	#define PATH_PICTURE(pic) (PATH_PICTURE_FOLDER + pic)
 #else
-	#define PATH_SOUND_FOLDER "rel_gamecontent\sounds\"
+	#ifdef ENABLE_NEW_AUDIO_SYSTEM
+		#define PATH_SOUND_FOLDER "rel_gamecontent.pbo\sounds\"
+	#else
+		#define PATH_SOUND_FOLDER "rel_gamecontent\sounds\"
+	#endif
 	#define PATH_PICTURE_FOLDER "rel_gamecontent\data\"
 	
 	//#define PATH_PICTURE_FOLDER "rel_gamecontent\ui\"
@@ -188,6 +207,17 @@
 	#undef PRIVATELAUNCH
 #endif
 
+//прод.запуск сп режима
+#ifdef SP_PROD
+	#undef DEBUG
+	#define RELEASE
+#else
+	#ifdef SP_MODE
+		#undef RELEASE
+		#define DEBUG
+	#endif
+#endif
+
 // -preprocDefine=CMD__MACRONAME
 //redirected preproc
 #ifdef CMD__DEBUG
@@ -216,6 +246,10 @@
 //выключение войса - работает только в режиме DEBUG
 #ifdef CMD__DISABLETEAMSPEAK
 	#define DISABLETEAMSPEAK
+#endif
+//отключение проверки подписей dll
+#ifdef CMD__SERVERDISABLEDLLCHECK
+	#define SERVERDISABLEDLLCHECK
 #endif
 
 #ifdef RELEASE
@@ -248,11 +282,4 @@
 #else
 	#define USEEVERYDAYRUN_doValidation() 
 	#define USEEVERYDAYRUN_THREAD_UPDATE() 
-#endif
-
-
-#ifdef SP_MODE
-	#undef EDITOR
-	#define DEBUG
-	#undef RELEASE
 #endif

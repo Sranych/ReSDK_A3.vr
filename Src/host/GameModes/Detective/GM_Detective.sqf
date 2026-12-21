@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -12,6 +12,7 @@ class(GMDetective) extends(GMBase)
 	var(desc,"Детективное приключение в роскошном поместье.");
 	var(descExtended,"В поместье близ Калеково этой ночью произошло убийство родственника помещика. На место прибыл дознаватель из Калеково для расследования. Выход из поместья перекрыт. Убийца не скроется...");
 
+	getterconst_func(getLocationDisplayName,"Поместье ''Хвостово''");
 	getterconst_func(getMapName,"Detective");
 	getterconst_func(getLobbySoundName,"lobby\Floor_6_Please.ogg");
 	getterconst_func(getLobbyBackground,PATH_PICTURE("lobby\lobbyrats.paa"));

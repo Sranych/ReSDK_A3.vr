@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -52,9 +52,9 @@ esc_internal_handleSettings = {
 	addOpenerAndActivator(_openerEv); 
 	addCloseEventToSetting(_closerEv);
 	if (_closerEv == ces_video) then {
+		nextFrame({[true] call pp_reload}); // todo check on prod - work or not?. this will reload pp on opening graphic options
 		(findDisplay _closerEv) displayAddEventHandler ["Unload",{
 			(findDisplay 49) closeDisplay 0;
-			//fix #599
 			[true] call pp_reload;
 		}];
 	};
@@ -157,7 +157,11 @@ esc_confirmExit = {
 	private _back = [_d,BACKGROUND,WIDGET_FULLSIZE,_ctgIn] call createWidget;
 	_back setBackgroundColor [ESC_MENU_BACKGROUND_COLOR_T3,ESC_MENU_BACKGROUND_COLOR_T3,ESC_MENU_BACKGROUND_COLOR_T3,0.85];
 	_txt = [_d,TEXT,[0,0,100,30],_ctgIn] call createWidget;
+	#ifdef SP_MODE
+	[_txt,"<t align='center' size='0.8'>Вы уверены? Вы сможете начать заново с любой из пройденных вами глав.</t>"] call widgetSetText;
+	#else
 	[_txt,"<t align='center' size='0.8'>Вы уверены? Ваш персонаж останется в мире и с ним может произойти всё что угодно.</t>"] call widgetSetText;
+	#endif
 
 	_accept = [_d,BUTTON,[5,35,40,60],_ctgIn] call createWidget;
 	_back = [_d,BUTTON,[55,35,40,60],_ctgIn] call createWidget;
@@ -262,6 +266,19 @@ esc_settings_names = [
 decl(int)
 esc_settings_curIndex = -1;
 
+decl(bool(int))
+esc_settings_beginLoadSection = {
+	params ["_newIndex"];
+	if (esc_settings_curIndex == _newIndex) exitWith {false};
+
+	if (esc_settings_curIndex == 2) then {
+		call esc_settings_game_onLeaveSection;
+	};
+
+	esc_settings_curIndex = _newIndex;
+	true
+};
+
 decl(float)
 cd_settingsVersion = 1.0;
 
@@ -324,6 +341,7 @@ esc_settings_open = {
 	esc_settings_widgets = [_ctg,_ctgIn,_accept,_abort];
 
 	esc_settings_curIndex = -1;
+	cd_voipSessionPrepared = false;
 	call esc_settings_loader_keyboard;
 };
 
@@ -352,6 +370,7 @@ esc_settings_close = {
 	};
 	
 	_isSaved call esc_settings_game_unloading;
+	cd_voipSessionPrepared = false;
 };
 
 decl(void())

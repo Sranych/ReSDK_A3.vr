@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -268,4 +268,57 @@ addCommandWithDescription("endgame",ACCESS_ADMIN,"Позволяет закон�
 	private _t = "Введите текст конца раунда. Обратите внимание, что такой конец раунда не позволит получить людям награды за выполнение задач";
 	callFuncParams(thisClient,ShowMessageBox,"Input" arg [_t arg gm_customTextResult arg "Конец раунда"] arg _h);
 
+};
+
+cmd_ai_internal_nextSpawnPos = null;
+
+addCommandWithDescription("ai_setspawnpoint",ACCESS_ADMIN,"Установить следующую точку спавна АИ")
+{
+	checkIfMobExists();
+	private _posAtl = callSelf(getPos);
+	cmd_ai_internal_nextSpawnPos = _posAtl;
+	callFuncParams(thisClient,localSay,"Точка спавна установлена: " + (str _posAtl) arg "system");
+};
+
+addCommandWithDescription("ai_spawn",ACCESS_ADMIN,"Спавнит АИ в следующей точке спавна")
+{
+	if isNull(cmd_ai_internal_nextSpawnPos) exitWith {
+		callFuncParams(thisClient,localSay,"Нет установленной точки спавна" arg "system");
+	};
+
+	private _mob = [cmd_ai_internal_nextSpawnPos] call ai_createMob;
+	if isNullReference(_mob) exitWith {
+		callFuncParams(thisClient,localSay,"Не удалось создать АИ" arg "system");
+	};
+
+	callFuncParams(thisClient,localSay,"АИ создан" arg "system");
+};
+
+addCommandWithDescription("saloontask",ACCESS_ADMIN,"Установить задачу для Злачника до старта раунда. Аргумент - имя задачи: portfel, docs, kill, roof. Без аргумента - сброс (случайная задача). Работает до запуска режима.")
+{
+	private _taskMap = createHashMapFromArray [
+		["portfel", "Saloon_Task_PortfelV2"],
+		["docs",    "Saloon_Task_DocsV2"],
+		["kill",    "Saloon_Task_KillV2"],
+		["roof",    "Saloon_Task_RoofV2"]
+	];
+
+	if (args == "") then {
+		gm_saloon_forcedTask = "";
+		callFuncParams(thisClient,localSay,"Принудительная задача сброшена - будет выбрана случайная" arg "log");
+	} else {
+		private _taskClass = _taskMap getOrDefault [toLower args, ""];
+		if (_taskClass == "") then {
+			private _errMsg = format["Неизвестная задача '%1'. Доступные: portfel, docs, kill, roof", args];
+			callFuncParams(thisClient,localSay,_errMsg arg "error");
+		} else {
+			gm_saloon_forcedTask = _taskClass;
+			private _okMsg = format["Задача установлена: %1", _taskClass];
+			callFuncParams(thisClient,localSay,_okMsg arg "log");
+		};
+	};
+
+	private _ft = format["%1 set saloontask to '%2'",getVar(thisClient,name),args];
+	["ADMIN_GAME: "+_ft] call adminLog;
+	["ADMIN_GAME: "+_ft] call disc_adminlog_provider;
 };

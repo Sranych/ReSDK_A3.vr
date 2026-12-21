@@ -1,10 +1,11 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
 #include "..\..\engine.hpp"
 #include "..\..\oop.hpp"
+#include "..\..\text.hpp"
 #include <..\GameConstants.hpp>
 #include "..\..\PointerSystem\pointers.hpp"
 #include "..\..\ServerRpc\serverRpc.hpp"
@@ -42,6 +43,8 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 	var(loc,objNull); //локация объекта. Данное поле по соглашению публично только для чтения. Установка значения ТОЛЬКО через setLoc()
 	editor_attribute("InternalImpl")
 	var(slot,-1); //если loc==mob тогда slot айди слота инвентаря
+	//проверяет находится ли предмет в слотах брони или одежды
+	getter_func(isInSlot,array_exists(INV_LIST_TORSO + INV_LIST_FACE,getSelf(slot)));
 
 	getterconst_func(isRadio,false);
 
@@ -136,6 +139,8 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 		};
 		#endif
 		
+		if ("\" in getSelf(icon)) exitWith {};
+		
 		//если в пути модели есть \ - убираем
 		if ((_m select [0,1]) == "\") then {
 			_m = _m select [1,count _m];
@@ -157,7 +162,7 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 	func(syncIcon)
 	{
 		objParams();
-		//copypaste... bruh...
+		
 		private _m = getSelf(model);
 		//сначала проверяем если это конфиг модель то получаем путь до модели
 		if (!(".p3d" in _m) && !("\" in _m)) then {
@@ -171,6 +176,8 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 			appExit(APPEXIT_REASON_COMPILATIOEXCEPTION);
 		};
 		#endif
+
+		if ("\" in getSelf(icon)) exitWith {};
 		
 		//если в пути модели есть \ - убираем
 		if ((_m select [0,1]) == "\") then {
@@ -403,6 +410,27 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 		//setSelf(__debug_onchangeloc,getSelf(loc));
 		//setSelf(__debug_lastslot,getSelf(slot));
 	};
+
+	// Narrow lifecycle hooks for items whose state depends on an explicit
+	// inventory transition. Ordinary items deliberately do nothing here.
+	getterconst_func(processInventoryTransitions,false);
+
+	func(onInventorySlotChanged)
+	{
+		objParams_4(_usr,_oldLoc,_oldSlot,_newSlot);
+	};
+
+	func(onMovedToContainer)
+	{
+		objParams_2(_container,_oldLoc);
+	};
+
+	func(onBeforeThrow)
+	{
+		objParams_1(_usr);
+	};
+
+	getterconst_func(getThrowSkillModifier,0);
 
 	//TODO найти все прямые установки и заменить на установку через метод
 	//подстроки для поиска:
@@ -711,8 +739,8 @@ class(Item) extends(IDestructible) attribute(GenerateWeaponModule)
 		// отдается только половина от микробов источника
 		private _newMe = clamp(_germsMe + floor(_germHis * 0.25),0,GERM_COUNT_MAX);
 		private _newHim = clamp(_germHis + floor(_germsMe * 0.15),0,GERM_COUNT_MAX);
-		setSelf(germs,_newMe);
-		setVar(_p,germs,_newHim);
+		callSelfParams(setGerms,_newMe);
+		callFuncParams(_p,setGerms,_newHim);
 	};
 
 	//examine3d
@@ -793,7 +821,14 @@ class(ItemRadio) extends(Item)
 	getterconst_func(isRadio,true);
 	var(radioIsEnabled,true);
 
-	var(radioSettings,[10 arg "someencoding" arg -10 arg 5 arg null arg 300 arg 0]);
+	func(getDescFor)
+	{
+		objParams_1(_usr);
+		super() + sbr + ifcheck(getSelf(radioIsEnabled),"Лампочка горит","Лампочка не горит");
+	};
+
+	var(radioSettings,[10 arg "radio_enc_def" arg 1 arg 5 arg null arg 150]);
+	var(radioType,RADIO_TYPE_WALKIETALKIE);
 
 	func(InitModel)
 	{
@@ -843,6 +878,46 @@ class(ItemRadio) extends(Item)
 
 		_vObj
 	};
+
+	func(onMainAction)
+	{
+		objParams_1(_usr);
+		callSelfParams(radioItemSetMode,!getSelf(radioIsEnabled));
+	};
+	getter_func(getMainActionName,ifcheck(getSelf(radioIsEnabled),"Выключить","Включить"));
+
+	func(radioItemSetMode)
+	{
+		objParams_1(_mode);
+		private _isEnabled = getSelf(radioIsEnabled);
+		if (_isEnabled == _mode) exitWith {false;};
+		setSelf(radioIsEnabled,_mode);
+		
+		private _vObj = getSelf(loc); //mesh or mob
+		if callSelf(isInWorld) then {
+		
+			if (!_mode) then {
+				//_vObj setVariable ["radio",null];
+				//_vObj setvariable ["flags",0.1];
+				[_vObj,false] call noe_updateObjectRadio;
+			} else {
+				_vObj setVariable ["radio",callSelf(getRadioData)];
+				[_vObj,true] call noe_updateObjectRadio;
+			};
+			
+			[_vObj,CHUNK_TYPE_ITEM,true] call noe_replicateObject;
+		} else {
+			private _slot = getSelf(slot);
+			if (_slot >= 0) then {
+				callFuncParams(_vObj,syncSmdSlot,_slot);
+			};
+		};
+
+		callSelfParams(playSound, "electronics\click" arg getRandomPitch arg 3);
+
+		true;
+	};
+
 
 	#include "..\Interfaces\IRadio.Interface"
 
@@ -1485,6 +1560,20 @@ class(SystemMessageBoxND) extends(SystemInternalND)
 				_ev__ = getSelf(event_inputHandler);
 				private this = _usr;
 				call _ev__;
+			}],
+
+			["RoundStartScreen",
+			{
+				getSelf(bufferedCtx)
+			},{
+				//no input action
+			}],
+
+			["UnsleepInfoScreen",
+			{
+				getSelf(bufferedCtx)
+			},{
+				//no input action
 			}]
 		]
 	};
@@ -1496,7 +1585,7 @@ class(SystemMessageBoxND) extends(SystemInternalND)
 		objParams_1(_usr);
 		super();
 		if (getSelf(ndName) in ["Input","MessageBox","Alert","Text","Listbox",
-		"VoteRep"]) then {
+		"VoteRep","RoundStartScreen","UnsleepInfoScreen"]) then {
 			private __thisNDisplay = this;
 			this = _usr;
 			call getVar(__thisNDisplay,event_onClose);

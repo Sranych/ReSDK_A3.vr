@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -11,3 +11,6 @@
 
 //время на инициализацию (доп 30 секунд на предзагрузку и накладные расходы выполнения)
 #define TIME_TO_INIT_CLIENT 60*3 + 30
+
+//time for access validation of clients without account
+#define TIME_TO_VALIDATE_CLIENT 15

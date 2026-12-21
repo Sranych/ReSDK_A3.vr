@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -689,7 +689,7 @@ struct(AtmosAreaGas) base(AtmosAreaBase)
 	def(canSpreadTo)
 	{
 		params ["_side"];
-		if (self getv(volume)<=0.2) exitWith {false};
+		if (self getv(volume)<=0.2) exitWith {false}; //! может вызывать ошибку из-за отсутсвия ret_def()
 		callbase(canSpreadTo)
 	}
 

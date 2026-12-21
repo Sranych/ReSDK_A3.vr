@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -232,6 +232,16 @@ class(ScriptedGamemode) extends(GMBase)
 		defval:Minimap
 	" node_met
 	getterconst_func(getMapName,"Minimap");
+
+	"
+		name:Название локации на русском
+		namelib:Получить название локации для отображения
+		desc:Отвечает за название локации, отображаемое в начале раунда. Если это пустая строка, то название локации будет Сеть.
+		type:const
+		return:string:Название локации
+		defval:Сеть
+	" node_met
+	getterconst_func(getLocationDisplayName,"Сеть");
 
 	"
 		name:Лобби-тема

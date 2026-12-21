@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -34,8 +34,10 @@ class(GMPrey) extends(GMBase)
 
 	getterconst_func(getReqPlayersMin,3);
 	getterconst_func(getReqPlayersMax,20);
+	getterconst_func(getLocationDisplayName,"Где-то в пещерах");
 	var(duration,60 * 60); //1 hr
 	getter_func(isVoteSystemEnabled,false);
+	getterconst_func(isVotable,false);
 	getterconst_func(getMapName,""); //dymaic creation
 	getterconst_func(getLobbySoundName,"lobby\Endless_Deep.ogg");
 	//getterconst_func(getLobbyBackground,PATH_PICTURE("lobby\lobbyrats.paa"));
@@ -153,6 +155,13 @@ class(GMPreyMobEater) extends(Mob)
 	var(__listactions,[]);
 	var(voiceType,"eater");
 	getter_func(isFailCombat,false);
+
+	getter_func(getRetchSounds,generate_list(1,5,{"monster\eater\scream" + (str _this)})); //подавиться
+	getter_func(getPainSounds,generate_list(1,5,{"monster\eater\attack" + (str _this)})); //боль
+	getter_func(getMoanSounds,generate_list(1,5,{"monster\eater\idle" + (str _this)})); //слабая боль
+	getter_func(getScreamSounds,generate_list(1,5,{"monster\eater\scream" + (str _this)})); //крикушки
+	getter_func(getTortureScreamSounds,generate_list(1,5,{"monster\eater\scream" + (str _this)}));
+
 	
 	["eater","roar","onEaterRoar"] call ie_actions_regNew;
 	["eater","sniff","onEaterSniff"] call ie_actions_regNew;

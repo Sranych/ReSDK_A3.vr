@@ -1,5 +1,5 @@
 // ======================================================
-// Copyright (c) 2017-2025 the ReSDK_A3 project
+// Copyright (c) 2017-2026 the ReSDK_A3 project
 // sdk.relicta.ru
 // ======================================================
 
@@ -53,6 +53,8 @@ cd_onUnconsciousEvent = {
 				call inventory_unloadVerbMenu;
 			};
 		};
+
+		[] call vs_releaseAllVoipButtons;
 		
 	} else {
 		if ([player] call smd_isCombatModeEnabled) then {
