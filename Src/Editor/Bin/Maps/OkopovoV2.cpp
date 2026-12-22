@@ -5,21 +5,21 @@ class EditorData
 	angleGridStep=0.08726646;
 	scaleGridStep=100;
 	autoGroupingDist=10;
-	toggles=106;
+	toggles=110;
 	class ItemIDProvider
 	{
-		nextID=4970;
+		nextID=6286;
 	};
 	class LayerIndexProvider
 	{
-		nextID=601;
+		nextID=673;
 	};
 	class Camera
 	{
-		pos[]={3882.0073,53.139706,4150.4321};
-		dir[]={-0.36843109,-0.70285016,0.60869473};
-		up[]={-0.36399314,0.71120751,0.60136449};
-		aside[]={0.85552311,1.5516707e-07,0.51782656};
+		pos[]={4124.0322,71.098274,3898.2534};
+		dir[]={-0.2306193,-0.60624236,-0.76127136};
+		up[]={-0.17583522,0.79484355,-0.58043778};
+		aside[]={-0.9570328,-2.362387e-06,0.28994492};
 	};
 };
 binarizationWanted=0;
@@ -102,13 +102,25 @@ addons[]=
 	"chto_to",
 	"A3_Structures_F_Enoch_Industrial_Pipes",
 	"CUP_Misc_e_Config",
-	"CUP_CAStructures_E_Ind_IndPipes"
+	"CUP_CAStructures_E_Ind_IndPipes",
+	"A3_Structures_F_EPA_Civ_Camping",
+	"A3_Rocks_F_Exp_Cliff",
+	"A3_Structures_F_Civ_Camping",
+	"A3_Structures_F_Argo_Military_Bunkers",
+	"A3_Structures_F_Enoch_Walls_Net",
+	"A3_Structures_F_Furniture",
+	"A3_Structures_F_Civ_Lamps",
+	"AtmObjects",
+	"pechka",
+	"metro_life_lines",
+	"A3_Structures_F_Bootcamp_VR_Helpers",
+	"A3_Structures_F_Exp_Commercial_Market"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=42;
+		items=49;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -364,6 +376,49 @@ class AddonsMetaData
 			className="CUP_CAStructures_E_Ind_IndPipes";
 			name="CUP_CAStructures_E_Ind_IndPipes";
 		};
+		class Item42
+		{
+			className="A3_Structures_F_EPA";
+			name="Arma 3 Survive Episode - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item43
+		{
+			className="A3_Rocks_F_Exp";
+			name="Arma 3 Apex - Rocks and Stones";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item44
+		{
+			className="AtmObjects";
+			name="AtmObjects";
+		};
+		class Item45
+		{
+			className="pechka";
+			name="pechka";
+		};
+		class Item46
+		{
+			className="metro_life_lines";
+			name="metro_life_lines";
+		};
+		class Item47
+		{
+			className="A3_Structures_F_Bootcamp";
+			name="Arma 3 Bootcamp Update - Buildings and Structures";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item48
+		{
+			className="A3_Structures_F_Exp_Commercial";
+			name="Arma 3 Apex - Commercial Buildings";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
 	};
 };
 dlcs[]=
@@ -465,7 +520,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=14;
+		items=31;
 		class Item0
 		{
 			dataType="Group";
@@ -612,7 +667,7 @@ class Mission
 			dataType="Object";
 			class PositionInfo
 			{
-				position[]={14.007344,5.0390105,8100.002};
+				position[]={14.014667,5.0390115,8100.0044};
 			};
 			side="Empty";
 			flags=4;
@@ -622,7 +677,7 @@ class Mission
 			};
 			id=2205;
 			type="Land_Orange_01_F";
-			atlOffset=-0.0021882057;
+			atlOffset=-0.002187252;
 		};
 		class Item3
 		{
@@ -635,10 +690,9 @@ class Mission
 				{
 					dataType="Layer";
 					name="Пол";
-					state=1;
 					class Entities
 					{
-						items=105;
+						items=235;
 						class Item0
 						{
 							dataType="Object";
@@ -2390,9 +2444,2187 @@ class Mission
 							type="block_strongstone";
 							atlOffset=0.024646759;
 						};
+						class Item105
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3710};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5747;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item106
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3710};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5748;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item107
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3710};
+								angles[]={0,1.5708002,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5749;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item108
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,8.0547428,3710};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5750;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item109
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3710};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5751;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item110
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4120,9.5547428,3710};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5762;
+							type="block_dirt";
+							atlOffset=1.363327;
+						};
+						class Item111
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070,9.5547428,3710};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5763;
+							type="block_dirt";
+							atlOffset=1.4415722;
+						};
+						class Item112
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,8.0547428,3750};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5784;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item113
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3750};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5785;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item114
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5786;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item115
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5787;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item116
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3750};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5791;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item117
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3750};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5792;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item118
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3750};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5793;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item119
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4120,9.5547428,3750};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5794;
+							type="block_dirt";
+							atlOffset=1.363327;
+						};
+						class Item120
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5795;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item121
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3765};
+								angles[]={0,3.1415927,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5796;
+							type="block_dirt";
+							atlOffset=1.4131126;
+						};
+						class Item122
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5797;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item123
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3765};
+								angles[]={0,3.1415927,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5798;
+							type="block_dirt";
+							atlOffset=1.4131126;
+						};
+						class Item124
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070,9.5547428,3750};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5799;
+							type="block_dirt";
+							atlOffset=1.4415722;
+						};
+						class Item125
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,9.5547428,3765};
+								angles[]={0,3.1415927,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5800;
+							type="block_dirt";
+							atlOffset=1.4131126;
+						};
+						class Item126
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5801;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item127
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5802;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item128
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4059.5,9.5547428,3753.5};
+								angles[]={0,0.78539807,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5803;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item129
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4110,9.5547428,3765};
+								angles[]={0,3.1415927,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5804;
+							type="block_dirt";
+							atlOffset=1.4043751;
+						};
+						class Item130
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3770};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5806;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item131
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,8.0547428,3770};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5807;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item132
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,9.5547428,3775};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5808;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item133
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3775};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5809;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item134
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3775};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5810;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item135
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,9.5547428,3775};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5811;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item136
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,9.5547428,3775};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5812;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item137
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4120,9.5547428,3770};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5813;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item138
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3775};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5814;
+							type="block_dirt";
+							atlOffset=1.4131126;
+						};
+						class Item139
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3780.5};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5815;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item140
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,10.554743,3795};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5816;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item141
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,10.554743,3795};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5817;
+							type="block_dirt";
+							atlOffset=0.90328503;
+						};
+						class Item142
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,10.554743,3795};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5818;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item143
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,10.554743,3795};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5819;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item144
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,9.5547428,3795};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5820;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item145
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,10.554743,3795};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5821;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item146
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3790.5};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5822;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item147
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,9.5547428,3815};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5823;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item148
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3815};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5824;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item149
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3815};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5825;
+							type="block_dirt";
+							atlOffset=1.4131165;
+						};
+						class Item150
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,9.5547428,3815};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5826;
+							type="block_dirt";
+							atlOffset=1.4131165;
+						};
+						class Item151
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,9.5547428,3815};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5827;
+							type="block_dirt";
+							atlOffset=1.4134855;
+						};
+						class Item152
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3815};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5828;
+							type="block_dirt";
+							atlOffset=3.0450649;
+						};
+						class Item153
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3810};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5829;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item154
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3880};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5900;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item155
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3880.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5901;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item156
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085.001,9.5547428,3879.999};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5902;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item157
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3879.9995};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5903;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item158
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.0005,8.0547428,3880.0005};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5904;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item159
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.999,9.5547428,3880};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5905;
+							type="block_dirt";
+							atlOffset=1.3703241;
+						};
+						class Item160
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4120,9.5547428,3880};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5906;
+							type="block_dirt";
+							atlOffset=1.4414358;
+						};
+						class Item161
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3840};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5907;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item162
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,9.5547428,3840};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5908;
+							type="block_dirt";
+							atlOffset=2.1710863;
+						};
+						class Item163
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4114.9995,8.0547428,3830.0002};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							flags=4;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5909;
+							type="block_dirt";
+							atlOffset=0.080420494;
+						};
+						class Item164
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.9995,8.0547428,3830.0017};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5910;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item165
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,9.5547428,3840.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5912;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item166
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,9.5547428,3840.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5913;
+							type="block_dirt";
+							atlOffset=2.5230732;
+						};
+						class Item167
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4060,9.5547428,3840};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5914;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item168
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3830.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5915;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item169
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3825.001};
+								angles[]={0,1.5708033,-0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5916;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item170
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085.0005,8.0547428,3830.0015};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5917;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item171
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4104.9995,9.5547428,3825.0017};
+								angles[]={0,1.5708032,-0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5918;
+							type="block_dirt";
+							atlOffset=1.4124699;
+						};
+						class Item172
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,8.0547428,3840};
+								angles[]={0,3.1416008,-0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5919;
+							type="block_dirt";
+							atlOffset=1.0996008;
+						};
+						class Item173
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,9.5547428,3825};
+								angles[]={0,2.5629997e-06,-0};
+							};
+							side="Empty";
+							flags=4;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5920;
+							type="block_dirt";
+							atlOffset=0.15332031;
+						};
+						class Item174
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,8.0547428,3830};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5921;
+							type="block_dirt";
+							atlOffset=0.88057899;
+						};
+						class Item175
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3830};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5922;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item176
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,8.0547428,3830.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5923;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item177
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,8.0547428,3820};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5924;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item178
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,8.0547428,3820.001};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5925;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item179
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080,9.5547428,3825};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5926;
+							type="block_dirt";
+							atlOffset=1.3512821;
+						};
+						class Item180
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3820};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=5927;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item181
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6069;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item182
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6070;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item183
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6071;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item184
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6072;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item185
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6073;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item186
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6074;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item187
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,7.0547428,3740};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6075;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item188
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,10.554743,3785};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6105;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item189
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,10.554743,3785};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6106;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item190
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,10.554743,3785};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6107;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item191
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,10.554743,3785};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6108;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item192
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,9.5547428,3785};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6109;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item193
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,10.554743,3785};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6110;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item194
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,10.554743,3805};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6112;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item195
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,10.554743,3805};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6113;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item196
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,10.554743,3805};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6114;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item197
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,10.554743,3805};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6115;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item198
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,9.5547428,3805};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6116;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item199
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,10.554743,3805};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6117;
+							type="block_dirt";
+							atlOffset=11;
+						};
+						class Item200
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3800};
+								angles[]={0,1.5707963,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6118;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item201
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6121;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item202
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6122;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item203
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6123;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item204
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6124;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item205
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6125;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item206
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6126;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item207
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,7.0547428,3730};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6127;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item208
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4130,9.5547428,3840};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6128;
+							type="block_dirt";
+							atlOffset=1.4416904;
+						};
+						class Item209
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4130,9.5547428,3830.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6129;
+							type="block_dirt";
+							atlOffset=1.4264908;
+						};
+						class Item210
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4135,8.0547428,3820.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6130;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item211
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4135,8.0547428,3810.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							flags=4;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6131;
+							type="block_dirt";
+							atlOffset=0.053515434;
+						};
+						class Item212
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4135,9.5547428,3800.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6132;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item213
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4145,9.5547428,3820.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6133;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item214
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4145,9.5547428,3810.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6134;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item215
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4145,9.5547428,3800.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6135;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item216
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4140.5,9.5547428,3830.5};
+								angles[]={0,4.7123909,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6136;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item217
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4065,8.0547428,3760};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6144;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
+						class Item218
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6166;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item219
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6167;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item220
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6168;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item221
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6169;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item222
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4135,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6170;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item223
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6171;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item224
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,7.0547428,3850};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6172;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item225
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6173;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item226
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6174;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item227
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6175;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item228
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6176;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item229
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4135,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6177;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item230
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6178;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item231
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075,7.0547428,3860};
+								angles[]={0,7.2345138e-06,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6179;
+							type="block_dirt";
+							atlOffset=7.5;
+						};
+						class Item232
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,9.5547428,3840};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6214;
+							type="block_dirt";
+							atlOffset=10;
+						};
+						class Item233
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070,9.5547428,3840};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6216;
+							type="block_dirt";
+							atlOffset=1.363327;
+						};
+						class Item234
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,8.0547428,3820};
+								angles[]={0,3.1415992,0};
+							};
+							side="Empty";
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+							};
+							id=6252;
+							type="block_dirt";
+							atlOffset=8.5;
+						};
 					};
 					id=2663;
-					atlOffset=36;
+					atlOffset=0.18897915;
 				};
 				class Item1
 				{
@@ -2576,7 +4808,7 @@ class Mission
 							};
 							id=3810;
 							type="SMG_Germozatvor1";
-							atlOffset=0.49414063;
+							atlOffset=0.49414062;
 						};
 						class Item10
 						{
@@ -4776,16 +7008,15 @@ class Mission
 				};
 			};
 			id=2662;
-			atlOffset=4.9270782;
+			atlOffset=32.277966;
 		};
 		class Item4
 		{
 			dataType="Layer";
 			name="Структуры";
-			state=1;
 			class Entities
 			{
-				items=145;
+				items=148;
 				class Item0
 				{
 					dataType="Object";
@@ -7169,9 +9400,60 @@ class Mission
 					type="Land_u_House_Small_01_V1_dam_F";
 					atlOffset=1;
 				};
+				class Item145
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4095.375,15.861731,3743.5};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxbunker_01_big_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=6103;
+					type="Land_PillboxBunker_01_big_F";
+					atlOffset=2.4046392;
+				};
+				class Item146
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4095.75,19.974125,3832.5};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\ruins\houseruin_big_03_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=6283;
+					type="Land_HouseRuin_Big_03_F";
+					atlOffset=0.030984879;
+				};
+				class Item147
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4113.625,13.02494,3819.75};
+						angles[]={0,4.7123923,-0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\ruins\houseruin_small_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=6285;
+					type="Land_HouseRuin_Small_01_half_F";
+					atlOffset=0.2498188;
+				};
 			};
 			id=4094;
-			atlOffset=1.0215902;
+			atlOffset=7.1419744;
 		};
 		class Item5
 		{
@@ -7428,7 +9710,7 @@ class Mission
 			name="Фортификации";
 			class Entities
 			{
-				items=14;
+				items=16;
 				class Item0
 				{
 					dataType="Object";
@@ -7471,7 +9753,7 @@ class Mission
 					name="Траншеии";
 					class Entities
 					{
-						items=45;
+						items=188;
 						class Item0
 						{
 							dataType="Object";
@@ -8282,9 +10564,2583 @@ class Mission
 							type="Land_Trench_01_forest_F";
 							atlOffset=1.2399635;
 						};
+						class Item45
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.75,13.643319,3706.375};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5682;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item46
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.75,13.643319,3710};
+								angles[]={6.2831821,4.7124009,6.1086578};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5685;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item47
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.75,13.643319,3713.5};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5686;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item48
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.125,13.643319,3713.625};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5764;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88545895;
+						};
+						class Item49
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.125,13.643319,3710.0002};
+								angles[]={1.3476061e-06,1.5708119,0.17453292};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5765;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91060448;
+						};
+						class Item50
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.125,13.643319,3706.5};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5766;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90814209;
+						};
+						class Item51
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.2505,13.643319,3883.626};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5928;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item52
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.25,13.643319,3880};
+								angles[]={1.3476061e-06,1.570812,0.17452568};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5929;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item53
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.251,13.643319,3876.5};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5930;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item54
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.875,13.643319,3876.3745};
+								angles[]={6.2831826,4.7124066,6.1086659};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5931;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88545418;
+						};
+						class Item55
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.876,13.643319,3879.9995};
+								angles[]={6.2831831,4.7124076,6.1086664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5932;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91059589;
+						};
+						class Item56
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.875,13.643319,3883.501};
+								angles[]={6.2831826,4.7124066,6.1086659};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5933;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90813828;
+						};
+						class Item57
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.875,13.643319,3746.5};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5939;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item58
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.875,13.643319,3750.125};
+								angles[]={6.2831821,4.7124009,6.1086578};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5940;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item59
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.875,13.643319,3753.625};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5941;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item60
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.75,13.643319,3706.25};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5942;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89702034;
+						};
+						class Item61
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.75,13.643319,3709.875};
+								angles[]={6.2831821,4.7124009,6.1086578};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5943;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89225006;
+						};
+						class Item62
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.75,13.643319,3713.375};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5944;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89640617;
+						};
+						class Item63
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.875,13.643319,3746.375};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5945;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89601517;
+						};
+						class Item64
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.875,13.643319,3750};
+								angles[]={6.2831821,4.7124009,6.1086578};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5946;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89122391;
+						};
+						class Item65
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.875,13.643319,3753.5};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5947;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89624786;
+						};
+						class Item66
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.25,13.643319,3753.5};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5951;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88703537;
+						};
+						class Item67
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.25,13.643319,3750};
+								angles[]={0,1.5708117,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5952;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91131592;
+						};
+						class Item68
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.25,13.643319,3746.4998};
+								angles[]={0,1.5708113,0.17453292};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5953;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90726662;
+						};
+						class Item69
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109,13.643319,3713.625};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5954;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item70
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109,13.643319,3710.0002};
+								angles[]={1.3476061e-06,1.570812,0.17452568};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5955;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item71
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109,13.643319,3706.5};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5956;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item72
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.25,13.643319,3753.625};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5957;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item73
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.125,13.643319,3750};
+								angles[]={1.3476061e-06,1.570812,0.17452568};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5958;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item74
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.125,13.643319,3746.4998};
+								angles[]={8.3315166e-07,1.5708113,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5959;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item75
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4101.625,13.643319,3754.125};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5960;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item76
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105.25,13.643319,3754.125};
+								angles[]={6.1086621,1.5780328e-05,3.372319e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5961;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item77
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4108.75,13.643319,3754.125};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5962;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item78
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4091.625,13.643319,3754.375};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5963;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.1388178;
+						};
+						class Item79
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095.2495,13.643319,3754.2502};
+								angles[]={6.1086621,1.5780328e-05,3.372319e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5964;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.2039852;
+						};
+						class Item80
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4098.7505,13.643319,3754.25};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5965;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item81
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4081.5,13.643319,3754.5};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5969;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0981455;
+						};
+						class Item82
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085.1245,13.643319,3754.3752};
+								angles[]={6.1086621,1.5780328e-05,3.372319e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5970;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.1564846;
+						};
+						class Item83
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4088.6255,13.643319,3754.375};
+								angles[]={6.1086617,1.4811754e-05,3.4132972e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5971;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0811367;
+						};
+						class Item84
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4114.1255,13.518319,3764.8752};
+								angles[]={8.2369479e-07,1.5708116,0.1745262};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5978;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.75178719;
+						};
+						class Item85
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4114.125,13.518319,3761.25};
+								angles[]={1.3476061e-06,1.5708122,0.17452568};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5979;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.77693367;
+						};
+						class Item86
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4117.5,13.518319,3765.625};
+								angles[]={0.17452613,3.1416075,6.2831845};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5980;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item87
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4113.499,13.518319,3760.7502};
+								angles[]={0.17452613,3.1416075,6.2831845};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5981;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.77685165;
+						};
+						class Item88
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4109.875,13.518319,3760.7502};
+								angles[]={0.1745256,3.1416078,6.2831841};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5982;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.73841667;
+						};
+						class Item89
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4106.375,13.518319,3760.75};
+								angles[]={0.17452613,3.1416075,6.2831845};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=5983;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.76171303;
+						};
+						class Item90
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3769.5};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6002;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item91
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3773.125};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6004;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item92
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3776.75};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6005;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item93
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3780.375};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6006;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item94
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3784.125};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6007;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item95
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3787.75};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6008;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item96
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3791.375};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6009;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item97
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4049,6.0183191,3795};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6010;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.875;
+						};
+						class Item98
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073.125,13.643319,3760.8745};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6011;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89887047;
+						};
+						class Item99
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4076.7495,13.643319,3760.8745};
+								angles[]={0.17453258,3.141609,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6012;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88404274;
+						};
+						class Item100
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.3745,13.643319,3760.875};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6013;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90299797;
+						};
+						class Item101
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4084,13.643319,3760.8745};
+								angles[]={0.17453258,3.141609,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6014;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90383148;
+						};
+						class Item102
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4087.75,13.643319,3760.8745};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6015;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.87744331;
+						};
+						class Item103
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4091.375,13.643319,3760.8743};
+								angles[]={0.17453258,3.141609,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6016;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88894939;
+						};
+						class Item104
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095,13.643319,3760.8745};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6017;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90950203;
+						};
+						class Item105
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4098.625,13.643319,3760.875};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6018;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.87166786;
+						};
+						class Item106
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4071.375,13.643319,3760.875};
+								angles[]={0.17453258,3.1416092,1.7806888e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6020;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88894463;
+						};
+						class Item107
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073.75,13.643319,3754.125};
+								angles[]={6.108655,1.5191734e-05,2.5611371e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6021;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.87986374;
+						};
+						class Item108
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.375,13.643319,3754.125};
+								angles[]={6.108654,0,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6022;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89855385;
+						};
+						class Item109
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4066.75,13.643319,3754.125};
+								angles[]={6.108654,0,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6023;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item110
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4081.25,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6076;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item111
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4084.75,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6079;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0790806;
+						};
+						class Item112
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4040.875,6.1433191,3743.5};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6080;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2;
+						};
+						class Item113
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4044.5,6.1433191,3743.5};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6081;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2;
+						};
+						class Item114
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4088.375,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6082;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0534744;
+						};
+						class Item115
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4091.875,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6083;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0284529;
+						};
+						class Item116
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4095.5,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6084;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0785923;
+						};
+						class Item117
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4099,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6085;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.1266994;
+						};
+						class Item118
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4101.625,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6089;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0149536;
+						};
+						class Item119
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105.25,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6090;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0843678;
+						};
+						class Item120
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4108.75,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6091;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.1308002;
+						};
+						class Item121
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4063.125,13.518319,3745.875};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6092;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item122
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4066.625,13.518319,3745.875};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6093;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item123
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.25,13.518319,3745.875};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6094;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.70982075;
+						};
+						class Item124
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073.75,13.518319,3745.875};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6095;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.78642273;
+						};
+						class Item125
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4077.5,11.893319,3743.875};
+								angles[]={5.9341264,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=5;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6096;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.16975021;
+						};
+						class Item126
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4102.5,13.143319,3768.375};
+								angles[]={5.9341264,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6098;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.41266441;
+						};
+						class Item127
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4121.125,13.518319,3765.625};
+								angles[]={0.17452613,3.1416075,6.2831845};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6120;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item128
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4116.25,13.518319,3745.75};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6137;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.76904297;
+						};
+						class Item129
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4119.75,13.518319,3745.625};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6141;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.76530838;
+						};
+						class Item130
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4123.375,13.518319,3745.625};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6142;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.9636974;
+						};
+						class Item131
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4126.875,13.518319,3745.625};
+								angles[]={0.087266453,3.1415927,0};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6143;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.9698648;
+						};
+						class Item132
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4063,13.643319,3756};
+								angles[]={6.1591463,0.77774423,0.12309682};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6146;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91654491;
+						};
+						class Item133
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4060.5,13.643319,3758.5};
+								angles[]={6.1591463,0.77774423,0.12309682};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6147;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91753292;
+						};
+						class Item134
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.625,13.643319,3768.625};
+								angles[]={3.7175046e-06,4.71241,6.1086555};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6151;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0944157;
+						};
+						class Item135
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.6255,13.643319,3764.9998};
+								angles[]={5.1057764e-06,4.71241,6.108655};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6152;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90845108;
+						};
+						class Item136
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4070.6255,13.643319,3761.3745};
+								angles[]={3.7175046e-06,4.71241,6.1086555};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6153;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89565086;
+						};
+						class Item137
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4116.375,13.643319,3754.125};
+								angles[]={6.1086621,1.4349818e-05,2.8973445e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6156;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89474583;
+						};
+						class Item138
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4120,13.643319,3754.1252};
+								angles[]={6.1086621,1.4826655e-05,2.8973445e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6157;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.85734558;
+						};
+						class Item139
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4123.501,13.643319,3754.125};
+								angles[]={6.1086621,1.4349818e-05,2.8973445e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6158;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item140
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4099.125,13.643319,3768.5};
+								angles[]={0,1.5708113,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6160;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item141
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4099.125,13.643319,3765};
+								angles[]={0,1.5708117,0.17453291};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6161;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91030693;
+						};
+						class Item142
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4099.125,13.643319,3761.4998};
+								angles[]={0,1.5708113,0.17453292};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6162;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.86736012;
+						};
+						class Item143
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105.75,13.643319,3761.25};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6163;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91114807;
+						};
+						class Item144
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105.75,13.643319,3764.875};
+								angles[]={6.2831821,4.7124009,6.1086578};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6164;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88599968;
+						};
+						class Item145
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4105.75,13.643319,3768.375};
+								angles[]={6.2831821,4.7124004,6.1086574};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6165;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.8946743;
+						};
+						class Item146
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4118.625,13.518319,3844.2498};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6180;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.63180351;
+						};
+						class Item147
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4115.125,13.518319,3844.25};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6181;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.6803179;
+						};
+						class Item148
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4111.5,13.518319,3844.2507};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6182;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.1679058;
+						};
+						class Item149
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4099.875,13.518319,3844.2493};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6184;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.82487869;
+						};
+						class Item150
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4096.25,13.518319,3844.25};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=5;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6185;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.19905281;
+						};
+						class Item151
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4083.75,13.643319,3829.3755};
+								angles[]={6.1086607,2.2932887e-05,6.2831841};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6204;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88773727;
+						};
+						class Item152
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4079.999,13.643319,3829.376};
+								angles[]={6.1086607,2.2888184e-05,6.2831812};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6205;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.86266136;
+						};
+						class Item153
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4076.3735,13.643319,3829.3757};
+								angles[]={6.1086607,2.2932887e-05,6.2831841};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6206;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90343475;
+						};
+						class Item154
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125.7505,13.643319,3843.6252};
+								angles[]={3.993639e-06,4.7124147,6.1086655};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6208;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90740013;
+						};
+						class Item155
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125.75,13.643319,3840};
+								angles[]={1.2501991e-06,4.7124147,6.1086645};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6209;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.91131401;
+						};
+						class Item156
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125.7495,13.643319,3836.2488};
+								angles[]={3.993639e-06,4.7124147,6.1086655};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6210;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88529396;
+						};
+						class Item157
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4125.7495,13.643319,3832.623};
+								angles[]={1.2501991e-06,4.7124147,6.1086645};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6211;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90617657;
+						};
+						class Item158
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4122.5,11.768319,3846.375};
+								angles[]={0.3490836,3.0681491e-05,6.2831821};
+							};
+							side="Empty";
+							flags=5;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6212;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.0451231;
+						};
+						class Item159
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4088.5,13.518319,3844.25};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6219;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.5368938;
+						};
+						class Item160
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4085,13.518319,3844.2502};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6220;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0900517;
+						};
+						class Item161
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4081.375,13.518319,3844.251};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6221;
+							type="Land_Trench_01_forest_F";
+							atlOffset=2.0511322;
+						};
+						class Item162
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073.5,13.518319,3844.25};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6222;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.76729202;
+						};
+						class Item163
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4069.875,13.518319,3844.2507};
+								angles[]={6.1959252,6.467104e-06,6.2831836};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6223;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.79495811;
+						};
+						class Item164
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.75,13.643319,3843.875};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6224;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item165
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.7493,13.643319,3840.1245};
+								angles[]={3.9785077e-06,4.7124143,6.108665};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6225;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item166
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4080.7493,13.643319,3836.4985};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6226;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item167
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.25,13.643319,3836.375};
+								angles[]={6.2831826,1.5708249,0.17451866};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6230;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89467239;
+						};
+						class Item168
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.2507,13.643319,3840.1245};
+								angles[]={6.2831807,1.5708249,0.17451939};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6231;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89225578;
+						};
+						class Item169
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4074.251,13.643319,3843.7507};
+								angles[]={6.2831826,1.5708249,0.17451866};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6232;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89702892;
+						};
+						class Item170
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075.75,13.643319,3828.875};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6241;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90349579;
+						};
+						class Item171
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075.7493,13.643319,3825.1245};
+								angles[]={3.9785077e-06,4.7124143,6.108665};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6242;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.87748146;
+						};
+						class Item172
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4075.7493,13.643319,3821.4985};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6243;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.90841198;
+						};
+						class Item173
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073,13.643319,3819.125};
+								angles[]={6.1086607,2.2888184e-05,6.2831812};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6245;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.88239002;
+						};
+						class Item174
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4071.2485,13.643319,3819.1252};
+								angles[]={6.1086607,2.2932887e-05,6.2831841};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6246;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.87083626;
+						};
+						class Item175
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4119.375,13.643319,3821.375};
+								angles[]={6.2831826,1.5708249,0.17451866};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6247;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0943441;
+						};
+						class Item176
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4119.376,13.643319,3825.1245};
+								angles[]={6.2831807,1.5708249,0.17451939};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6248;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89007759;
+						};
+						class Item177
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4119.375,13.643319,3828.375};
+								angles[]={6.2831826,1.5708249,0.17451866};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6249;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.82441139;
+						};
+						class Item178
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4118.75,13.643319,3829.125};
+								angles[]={6.1086607,2.2888184e-05,6.2831812};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6250;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.31393337;
+						};
+						class Item179
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4090.625,13.643319,3829};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6257;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item180
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4090.6243,13.643319,3825.2495};
+								angles[]={3.9785077e-06,4.7124143,6.108665};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6258;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item181
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4090.6243,13.643319,3821.6235};
+								angles[]={1.2142632e-06,4.7124143,6.108664};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6259;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item182
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4081.25,13.518319,3835.75};
+								angles[]={0.17451866,3.1416214,3.4542754e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6260;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.375;
+						};
+						class Item183
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4084.9998,13.518319,3835.7493};
+								angles[]={0.17451933,3.1416221,5.4258853e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6261;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0892487;
+						};
+						class Item184
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4088.6262,13.518319,3835.7488};
+								angles[]={0.17451866,3.1416214,3.4542754e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6262;
+							type="Land_Trench_01_forest_F";
+							atlOffset=1.0505829;
+						};
+						class Item185
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4066.25,13.643319,3835.875};
+								angles[]={0.17451866,3.1416214,3.4542754e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6272;
+							type="Land_Trench_01_forest_F";
+							atlOffset=9.5;
+						};
+						class Item186
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4069.9998,13.643319,3835.8743};
+								angles[]={0.17451933,3.1416221,5.4258853e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6273;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.85734558;
+						};
+						class Item187
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4073.6262,13.643319,3835.8738};
+								angles[]={0.17451866,3.1416214,3.4542754e-06};
+							};
+							side="Empty";
+							flags=1;
+							class Attributes
+							{
+								init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+							};
+							id=6274;
+							type="Land_Trench_01_forest_F";
+							atlOffset=0.89473152;
+						};
 					};
 					id=4316;
-					atlOffset=1.1831894;
+					atlOffset=8.4320841;
 				};
 				class Item3
 				{
@@ -8483,14 +13339,51 @@ class Mission
 					type="Land_SandbagBarricade_01_half_F";
 					atlOffset=0.027614594;
 				};
+				class Item14
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4121.25,15.898425,3763.5};
+						angles[]={0,1.5707963,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\bunkers\bunker_02_light_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=6102;
+					type="Land_Bunker_02_light_left_F";
+					atlOffset=0.87125111;
+				};
+				class Item15
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4156.5,16.398426,3813};
+						angles[]={0,4.7123909,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\bunkers\bunker_02_light_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=6104;
+					type="Land_Bunker_02_light_left_F";
+					atlOffset=10.000001;
+				};
 			};
 			id=4200;
-			atlOffset=0.22714615;
+			atlOffset=5.1219368;
 		};
 		class Item7
 		{
 			dataType="Layer";
 			name="Декор";
+			state=1;
 			class Entities
 			{
 				items=2;
@@ -9446,7 +14339,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={3849.99,42.013103,4166.0313};
+								position[]={3849.99,42.013103,4166.0312};
 								angles[]={6.0533605,5.5542836,0.26509675};
 							};
 							side="Empty";
@@ -10318,7 +15211,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={3842.1563,38.483826,4163.6221};
+								position[]={3842.1562,38.483826,4163.6221};
 								angles[]={0,1.0471975,0};
 							};
 							side="Empty";
@@ -13088,6 +17981,10362 @@ class Mission
 			id=4965;
 			type="Land_Plank_01_8m_F";
 			atlOffset=0.31562805;
+		};
+		class Item14
+		{
+			dataType="Layer";
+			name="Spawn points";
+			id=5307;
+			atlOffset=-5;
+		};
+		class Item15
+		{
+			dataType="Layer";
+			name="Референс";
+			class Entities
+			{
+				items=563;
+				class Item0
+				{
+					dataType="Group";
+					side="West";
+					class Entities
+					{
+						items=1;
+						class Item0
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4355.5,28.843929,3954.55};
+								angles[]={0,3.3126612,0};
+							};
+							side="West";
+							flags=3;
+							class Attributes
+							{
+							};
+							id=5418;
+							type="B_Soldier_GL_F";
+							atlOffset=0.99695015;
+						};
+					};
+					class Attributes
+					{
+					};
+					id=5417;
+					atlOffset=0.99695015;
+				};
+				class Item1
+				{
+					dataType="Group";
+					side="West";
+					class Entities
+					{
+						items=1;
+						class Item0
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4359.2988,30.186237,3807.3516};
+								angles[]={0,3.3126612,0};
+							};
+							side="West";
+							flags=7;
+							class Attributes
+							{
+							};
+							id=5532;
+							type="B_Soldier_GL_F";
+							atlOffset=0.039075851;
+						};
+					};
+					class Attributes
+					{
+					};
+					id=5531;
+					atlOffset=0.039075851;
+				};
+				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4372.6113,32.397873,3916.6292};
+						angles[]={0,3.1776929,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5255;
+					type="Land_BasaltWall_01_d_left_F";
+					atlOffset=2.4934711;
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4365.8574,30.876152,3924.2268};
+						angles[]={0,3.1776929,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5261;
+					type="Land_BasaltWall_01_d_left_F";
+					atlOffset=0.9582119;
+				};
+				class Item4
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.354,32.269241,3915.843};
+						angles[]={0,6.2695522,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5262;
+					type="Land_BasaltWall_01_d_left_F";
+					atlOffset=2.4232941;
+				};
+				class Item5
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.3867,33.027908,3881.3362};
+						angles[]={0.12732001,6.2638469,6.282455};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5466;
+					type="Land_BasaltWall_01_d_left_F";
+					atlOffset=2.3306675;
+				};
+				class Item6
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.7559,32.249542,3917.1428};
+						angles[]={0,3.1878672,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5254;
+					type="Land_BasaltWall_01_d_right_F";
+					atlOffset=2.3029213;
+				};
+				class Item7
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.0215,32.343971,3916.1213};
+						angles[]={0,3.1982186,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5253;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=2.4231758;
+				};
+				class Item8
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.958,31.996574,3921.0803};
+						angles[]={0,1.6002513,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5263;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=2.047945;
+				};
+				class Item9
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.498,32.62455,3923.4319};
+						angles[]={0,4.7231088,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5264;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=2.5017548;
+				};
+				class Item10
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.5928,32.489807,3929.4436};
+						angles[]={0,3.1597099,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5265;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=26.533228;
+				};
+				class Item11
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.3345,32.460697,3929.4539};
+						angles[]={0,0.033255581,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5266;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=2.620676;
+				};
+				class Item12
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4342.9517,32.552345,3924.1624};
+						angles[]={0,4.7231088,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5267;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=26.595766;
+				};
+				class Item13
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.0186,32.571266,3916.1311};
+						angles[]={0,4.7231088,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5268;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=4.2124691;
+				};
+				class Item14
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4340.7002,33.430222,3845.8662};
+						angles[]={0,4.825098,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5454;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=8.436203;
+				};
+				class Item15
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.3711,33.513943,3853.7219};
+						angles[]={0,4.7815032,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5456;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=9.7352409;
+				};
+				class Item16
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.8267,33.698853,3861.5767};
+						angles[]={0,4.7744861,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5457;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=27.742271;
+				};
+				class Item17
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4342.4941,33.72258,3869.6074};
+						angles[]={0,4.8265295,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5458;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=2.9195061;
+				};
+				class Item18
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.8047,33.422974,3876.3362};
+						angles[]={0,4.3871183,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5459;
+					type="Land_BasaltWall_01_8m_F";
+					atlOffset=3.8398895;
+				};
+				class Item19
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.248,27.316696,3800.2026};
+						angles[]={6.2750659,4.8634863,0.0037299085};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5100;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=21.030972;
+				};
+				class Item20
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.7432,27.364395,3792.7939};
+						angles[]={6.2750659,4.8634863,0.0037299085};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5101;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=0.10560036;
+				};
+				class Item21
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.3311,27.228504,3791.4978};
+						angles[]={0.0081746811,1.7088467,6.2795691};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5166;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=20.94278;
+				};
+				class Item22
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.2266,27.170765,3799.2217};
+						angles[]={0.0081746811,1.7088467,6.2795691};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5168;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=20.88504;
+				};
+				class Item23
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.3516,30.075687,3914.218};
+						angles[]={6.2799602,3.2322023,6.274847};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5269;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.789963;
+				};
+				class Item24
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.9746,29.964214,3912.249};
+						angles[]={6.2799602,3.2322023,6.274847};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5270;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.67849;
+				};
+				class Item25
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.3691,30.19548,3914.6528};
+						angles[]={6.2799602,3.2322023,6.274847};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5272;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.909756;
+				};
+				class Item26
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.897,30.14324,3912.936};
+						angles[]={0.0085981498,1.5722343,6.280715};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5277;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.857515;
+				};
+				class Item27
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.5068,30.164604,3911.198};
+						angles[]={0.0084103011,1.640433,6.2801366};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5278;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=0.15574074;
+				};
+				class Item28
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.2412,30.272915,3917.2805};
+						angles[]={0.0030157897,0.064451165,0.0084216185};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5287;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.98719;
+				};
+				class Item29
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.7607,30.194527,3914.8015};
+						angles[]={6.2747564,4.7689753,0.0029452308};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5290;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.908802;
+				};
+				class Item30
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.2041,30.235878,3920.6365};
+						angles[]={0.00048875029,6.0583425,0.0088968081};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5411;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.950153;
+				};
+				class Item31
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.5762,30.003803,3952.9949};
+						angles[]={6.2817717,5.8439608,0.0087972172};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5414;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.718079;
+				};
+				class Item32
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.8398,30.09865,3952.1179};
+						angles[]={0.0013977429,6.1607046,0.0087997299};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5415;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=23.812925;
+				};
+				class Item33
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.6987,31.44537,3905.1865};
+						angles[]={6.274488,4.6643467,0.0020406453};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5468;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=25.159645;
+				};
+				class Item34
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.6348,30.937111,3907.386};
+						angles[]={0.1137697,4.6853924,6.2828255};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5469;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=24.651386;
+				};
+				class Item35
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.0654,31.310896,3852.4365};
+						angles[]={0.0082563385,1.6856873,6.279768};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5482;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=1.3931694;
+				};
+				class Item36
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4373.0991,31.220093,3863.2734};
+						angles[]={6.2803569,3.1865852,6.274714};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5487;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=3.0410709;
+				};
+				class Item37
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.8892,31.360046,3844.6738};
+						angles[]={0.027951797,1.5160961,6.1682711};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5499;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=1.0996742;
+				};
+				class Item38
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.3682,31.22378,3848.5396};
+						angles[]={0.11113376,0.53241611,6.2427053};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5501;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=24.938055;
+				};
+				class Item39
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.6929,31.152256,3849.2048};
+						angles[]={0.11810347,0.23404056,6.2773018};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5502;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=0.35964966;
+				};
+				class Item40
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.3774,31.144054,3865.4924};
+						angles[]={0.10783747,6.0457735,0.048612177};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5505;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=1.7980461;
+				};
+				class Item41
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.6304,31.310286,3849.2056};
+						angles[]={6.2638454,1.5845586,6.161869};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5515;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=2.8167953;
+				};
+				class Item42
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.1582,31.285946,3900.6106};
+						angles[]={0.0088223396,1.1365511,0.0013910228};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5517;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=25.000221;
+				};
+				class Item43
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.6416,31.222572,3897.6489};
+						angles[]={6.2742658,4.4477692,0.00012199988};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5519;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=0.17543793;
+				};
+				class Item44
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.3965,31.260416,3898.6914};
+						angles[]={6.2747459,4.7596235,0.002855204};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5520;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=24.974691;
+				};
+				class Item45
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.0635,31.228165,3825.468};
+						angles[]={6.2809677,3.1136093,6.2745223};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5522;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=0.05311203;
+				};
+				class Item46
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.1641,27.1152,3789.843};
+						angles[]={6.2813888,3.0659833,6.2744355};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5577;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=20.829475;
+				};
+				class Item47
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.665,27.093386,3789.814};
+						angles[]={6.2798972,3.24073,6.2748837};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5578;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=20.807661;
+				};
+				class Item48
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.582,31.167507,3852.1348};
+						angles[]={0.11520812,6.2409129,0.026704391};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5610;
+					type="Land_SandbagBarricade_01_F";
+					atlOffset=1.512495;
+				};
+				class Item49
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.3164,31.158976,3809.957};
+						angles[]={6.2785029,3.2190847,0.0048612156};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5090;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=24.870749;
+				};
+				class Item50
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.9043,27.300329,3794.6809};
+						angles[]={0.0044234036,4.6970391,0.0051405006};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5099;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=21.012102;
+				};
+				class Item51
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.9746,31.197186,3825.4097};
+						angles[]={6.2782307,3.1607172,0.0045779664};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5108;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.14426041;
+				};
+				class Item52
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.1577,27.14152,3797.3894};
+						angles[]={6.2788553,1.5424029,6.2779975};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5167;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=20.853292;
+				};
+				class Item53
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.4287,27.212183,3793.4834};
+						angles[]={6.2788553,1.5424029,6.2779975};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5169;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=1.0038338;
+				};
+				class Item54
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.251,30.500725,3906.9827};
+						angles[]={6.2782307,3.1607172,0.0045779664};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5242;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.22395515;
+				};
+				class Item55
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.563,31.828079,3809.2952};
+						angles[]={6.2778411,3.0706575,0.004113317};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5243;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.42184448;
+				};
+				class Item56
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.5156,30.179604,3914.7961};
+						angles[]={6.2782307,3.1607172,0.0045779664};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5271;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=23.891376;
+				};
+				class Item57
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.7441,30.223871,3907.8918};
+						angles[]={6.2779937,3.106714,0.0043028062};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5281;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=23.935644;
+				};
+				class Item58
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.2183,30.364258,3917.2542};
+						angles[]={6.2779937,3.106714,0.0043028062};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5288;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.072088242;
+				};
+				class Item59
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.208,31.303259,3893.6711};
+						angles[]={0.005173713,6.2508688,6.2788839};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5384;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.064260483;
+				};
+				class Item60
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.0962,30.162302,3932.6287};
+						angles[]={6.2774353,2.96381,0.0035196044};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5410;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=23.874075;
+				};
+				class Item61
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.7334,30.103315,3952.4285};
+						angles[]={0.0058474801,6.0774174,6.2798324};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5413;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=23.815088;
+				};
+				class Item62
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.9434,30.088242,3952.1765};
+						angles[]={0.0044373465,0.1258665,6.2781129};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5416;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=23.800014;
+				};
+				class Item63
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.1621,31.226128,3897.1438};
+						angles[]={6.2768378,2.7562318,0.0022602349};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5518;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.29514122;
+				};
+				class Item64
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.0259,27.138512,3790.0652};
+						angles[]={0.0053402535,6.2183771,6.2790518};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5579;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=20.850285;
+				};
+				class Item65
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.042,27.315283,3785.2581};
+						angles[]={0.0047368351,0.069841705,6.2783766};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_hole_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5582;
+					type="Land_SandbagBarricade_01_hole_F";
+					atlOffset=0.020975113;
+				};
+				class Item66
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.9482,26.627209,3798.1294};
+						angles[]={6.2747974,4.782959,0.0030650441};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5098;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.12985039;
+				};
+				class Item67
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.9355,29.629816,3913.9536};
+						angles[]={6.2747974,4.782959,0.0030650441};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5291;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.13210487;
+				};
+				class Item68
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.9663,30.688164,3850.2354};
+						angles[]={6.2746043,4.7104254,0.002452312};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5481;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=2.1526756;
+				};
+				class Item69
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.9375,30.638475,3856.009};
+						angles[]={0.0084289135,1.6243263,6.2802701};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5486;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.10991287;
+				};
+				class Item70
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.875,30.763466,3865.0852};
+						angles[]={0.002423588,6.277802,0.0085883746};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5491;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.010601044;
+				};
+				class Item71
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.1367,30.880447,3841.4871};
+						angles[]={0.0028850753,0.048712116,0.0084392829};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5503;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=25.211462;
+				};
+				class Item72
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.0342,30.818962,3841.8411};
+						angles[]={6.2781024,3.4676316,6.2758579};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5504;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.90755081;
+				};
+				class Item73
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4345.1738,30.613188,3865.644};
+						angles[]={0.0042405017,0.21622416,0.0078460239};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5506;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.018817902;
+				};
+				class Item74
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.2764,30.832949,3893.6167};
+						angles[]={0.0028711245,0.04688558,0.0084483624};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5516;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.95940018;
+				};
+				class Item75
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.2119,30.772072,3899.0315};
+						angles[]={6.2742629,4.4613237,0.00025657524};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5521;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=25.103086;
+				};
+				class Item76
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.9453,30.616314,3825.8845};
+						angles[]={6.2781024,3.4676316,6.2758579};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5523;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.70367813;
+				};
+				class Item77
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.627,31.607656,3810.1978};
+						angles[]={6.1708674,2.7604699,0.13307366};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5527;
+					type="Land_SandbagBarricade_01_half_F";
+					atlOffset=0.86928368;
+				};
+				class Item78
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.9556,37.545525,3856.2183};
+						angles[]={0,0.049497537,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\ind\concretemixingplant\cmp_tower_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5455;
+					type="Land_cmp_Tower_F";
+					atlOffset=0.30514336;
+				};
+				class Item79
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.9888,30.367111,3831.7358};
+						angles[]={0.0031666353,0.082038209,0.008369578};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5206;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=24.611523;
+				};
+				class Item80
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.0303,30.615683,3831.6213};
+						angles[]={0.0029318049,0.053478442,0.008454361};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5207;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=24.860094;
+				};
+				class Item81
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.7388,30.639439,3831.2498};
+						angles[]={0.0064830449,0.53098029,0.0061708633};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5208;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.94863701;
+				};
+				class Item82
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.0205,30.903017,3887.8984};
+						angles[]={6.2819324,3.0028446,6.274333};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5247;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.37807846;
+				};
+				class Item83
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.1387,31.030058,3887.7834};
+						angles[]={6.2762957,3.7420902,6.2774906};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5248;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.043157578;
+				};
+				class Item84
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.8525,31.211205,3866.6565};
+						angles[]={0.0020235013,6.2316618,0.0086999256};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5492;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.11709404;
+				};
+				class Item85
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.0283,31.352835,3850.707};
+						angles[]={0.0086117862,1.5574698,6.2808399};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5524;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.49387169;
+				};
+				class Item86
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.4155,31.068623,3854.5828};
+						angles[]={0.37664706,0.051332258,6.2662153};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5608;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.019123077;
+				};
+				class Item87
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.4175,31.019457,3854.5095};
+						angles[]={0.29754168,0.0041357679,0.23407388};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5609;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=2.9817448;
+				};
+				class Item88
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.5781,30.764549,3896.9062};
+						angles[]={6.274755,4.7702231,0.0029666834};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5612;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.38293648;
+				};
+				class Item89
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.5742,32.934719,3896.9351};
+						angles[]={3.201308,4.6968861,0.0248331};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BetonTrapeciaSmall""]]}";
+					};
+					id=5613;
+					type="Land_Target_Concrete_Support_01_F";
+					atlOffset=0.57748032;
+				};
+				class Item90
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.3096,31.132193,3861.9128};
+						angles[]={0,1.5773894,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\ruins\houseruin_big_02_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5154;
+					type="Land_HouseRuin_Big_02_F";
+					atlOffset=21.366379;
+				};
+				class Item91
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.6006,31.09119,3806.6118};
+						angles[]={6.2807093,3.1445007,6.2746339};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5528;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.30105782;
+				};
+				class Item92
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.7695,30.536911,3902.675};
+						angles[]={0.1449219,1.6342499,0.031027405};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5533;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.29659081;
+				};
+				class Item93
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.251,30.844814,3914.4497};
+						angles[]={0,1.6342497,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5538;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.79706383;
+				};
+				class Item94
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.7505,30.046711,3910.1533};
+						angles[]={0,6.2276993,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5543;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.35021019;
+				};
+				class Item95
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.915,30.063662,3913.8625};
+						angles[]={0,3.111485,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5544;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.34527397;
+				};
+				class Item96
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.8984,30.131706,3909.2297};
+						angles[]={0,0.089846484,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v1_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5545;
+					type="Land_cargo_addon02_V1_F";
+					atlOffset=0.29306221;
+				};
+				class Item97
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.0386,31.25354,3822.1658};
+						angles[]={0.0085749617,1.5666949,6.2807565};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5525;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.60499573;
+				};
+				class Item98
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.5039,31.618156,3807.064};
+						angles[]={0.0088347103,1.422799,6.2820125};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5529;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.96535301;
+				};
+				class Item99
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.5791,30.913052,3807.8071};
+						angles[]={0.1135812,0.056959391,0.0084108673};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5530;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.18327141;
+				};
+				class Item100
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.7783,31.332314,3908.3823};
+						angles[]={6.2803221,3.1897151,6.274756};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5541;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.35752487;
+				};
+				class Item101
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.1929,30.56628,3912.7};
+						angles[]={0.0084593762,1.6069186,6.2804284};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5542;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.94542122;
+				};
+				class Item102
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.7212,30.333895,3909.4639};
+						angles[]={6.1932554,3.1791437,6.2738018};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon02_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5546;
+					type="Land_cargo_addon02_V2_F";
+					atlOffset=0.81132126;
+				};
+				class Item103
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.6709,29.922901,3876.3269};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5186;
+					type="CraterLong_02_F";
+					atlOffset=24.858671;
+				};
+				class Item104
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.8237,30.028057,3887.2683};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5187;
+					type="CraterLong_02_F";
+					atlOffset=0.20430946;
+				};
+				class Item105
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.2578,29.649679,3891.7712};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5188;
+					type="CraterLong_02_F";
+					atlOffset=24.585449;
+				};
+				class Item106
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.0684,30.085964,3877.6479};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5189;
+					type="CraterLong_02_F";
+					atlOffset=0.92019844;
+				};
+				class Item107
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.0518,30.058325,3876.5159};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5190;
+					type="CraterLong_02_F";
+					atlOffset=0.53500366;
+				};
+				class Item108
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.0498,29.869358,3821.2573};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5191;
+					type="CraterLong_02_F";
+					atlOffset=0.35499573;
+				};
+				class Item109
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.5693,29.850372,3825.7629};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5192;
+					type="CraterLong_02_F";
+					atlOffset=0.17403984;
+				};
+				class Item110
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.5796,29.835361,3819.7078};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5193;
+					type="CraterLong_02_F";
+					atlOffset=0.79575348;
+				};
+				class Item111
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.4634,29.938038,3832.9834};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5194;
+					type="CraterLong_02_F";
+					atlOffset=24.873808;
+				};
+				class Item112
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.1875,30.059677,3833.8625};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5195;
+					type="CraterLong_02_F";
+					atlOffset=0.50743103;
+				};
+				class Item113
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.5518,30.167667,3857.3804};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5196;
+					type="CraterLong_02_F";
+					atlOffset=4.4917107;
+				};
+				class Item114
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.5728,30.023102,3847.0676};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5197;
+					type="CraterLong_02_F";
+					atlOffset=24.958872;
+				};
+				class Item115
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4345.4131,29.721916,3844.8672};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5198;
+					type="CraterLong_02_F";
+					atlOffset=1.6650925;
+				};
+				class Item116
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4345.5859,29.866076,3856.9307};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5199;
+					type="CraterLong_02_F";
+					atlOffset=4.4308434;
+				};
+				class Item117
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4345.2368,30.884617,3807.8479};
+						angles[]={0.15374024,1.1339997,5.7363787};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5210;
+					type="CraterLong_02_F";
+					atlOffset=0.78717613;
+				};
+				class Item118
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.0059,27.540058,3800.1799};
+						angles[]={5.786994,2.5165575,5.9989829};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5218;
+					type="CraterLong_02_F";
+					atlOffset=1.1450596;
+				};
+				class Item119
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.2471,27.585421,3800.7634};
+						angles[]={5.8736057,3.1208777,0.33814546};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5219;
+					type="CraterLong_02_F";
+					atlOffset=1.3054256;
+				};
+				class Item120
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.106,26.300016,3798.9326};
+						angles[]={5.9470949,3.2978859,6.275918};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5220;
+					type="CraterLong_02_F";
+					atlOffset=0.10042572;
+				};
+				class Item121
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.9121,25.36965,3791.9688};
+						angles[]={0.4541015,5.3264241,0.055352334};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5221;
+					type="CraterLong_02_F";
+					atlOffset=20.30542;
+				};
+				class Item122
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.9551,30.243294,3807.2964};
+						angles[]={5.9119558,3.7923222,0.03055945};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5223;
+					type="CraterLong_02_F";
+					atlOffset=0.11163139;
+				};
+				class Item123
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.1694,29.884888,3806.3916};
+						angles[]={6.1531806,1.3261149,6.2454801};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5224;
+					type="CraterLong_02_F";
+					atlOffset=24.820658;
+				};
+				class Item124
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.1255,29.949369,3806.8499};
+						angles[]={6.0150533,1.4541984,6.2419496};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5225;
+					type="CraterLong_02_F";
+					atlOffset=24.885139;
+				};
+				class Item125
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.9028,29.894695,3808.4568};
+						angles[]={6.0891991,4.8444118,0.041088209};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5226;
+					type="CraterLong_02_F";
+					atlOffset=24.830465;
+				};
+				class Item126
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.1313,30.708349,3814.3525};
+						angles[]={0.01220453,4.5962505,0.015836328};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5227;
+					type="CraterLong_02_F";
+					atlOffset=0.5105381;
+				};
+				class Item127
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.2793,30.270554,3813.8933};
+						angles[]={0.1038744,1.4767628,0.0049538896};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5228;
+					type="CraterLong_02_F";
+					atlOffset=0.0069599152;
+				};
+				class Item128
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.9482,30.242617,3813.6121};
+						angles[]={0.10399788,1.4711429,6.2342691};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5229;
+					type="CraterLong_02_F";
+					atlOffset=0.02620697;
+				};
+				class Item129
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.3188,30.349228,3813.3765};
+						angles[]={0.022842899,5.0126967,0.010927293};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5230;
+					type="CraterLong_02_F";
+					atlOffset=0.062019348;
+				};
+				class Item130
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.332,29.724731,3820.0718};
+						angles[]={0,6.2675486,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5231;
+					type="CraterLong_02_F";
+					atlOffset=24.660501;
+				};
+				class Item131
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.6094,28.773785,3908.6111};
+						angles[]={0.041071355,4.738142,0.072634645};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5241;
+					type="CraterLong_02_F";
+					atlOffset=23.709555;
+				};
+				class Item132
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.5332,28.967266,3910.751};
+						angles[]={6.2166462,3.2988014,0.05034012};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5276;
+					type="CraterLong_02_F";
+					atlOffset=23.903036;
+				};
+				class Item133
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.8901,28.879509,3908.8965};
+						angles[]={0.062177453,4.6942692,0.028107923};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5279;
+					type="CraterLong_02_F";
+					atlOffset=23.815279;
+				};
+				class Item134
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.835,28.667416,3910.4067};
+						angles[]={0.072116204,4.1906052,0.096538924};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5292;
+					type="CraterLong_02_F";
+					atlOffset=23.603186;
+				};
+				class Item135
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.6592,29.460533,3898.0063};
+						angles[]={6.2768674,3.2072444,6.1898017};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5381;
+					type="CraterLong_02_F";
+					atlOffset=24.396303;
+				};
+				class Item136
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.126,29.949125,3923.0842};
+						angles[]={5.8085508,3.327991,0.77890146};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5392;
+					type="CraterLong_02_F";
+					atlOffset=0.94221115;
+				};
+				class Item137
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.665,30.307941,3966.635};
+						angles[]={0.00042477151,0.78360987,6.276432};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5419;
+					type="CraterLong_02_F";
+					atlOffset=1.9073486e-06;
+				};
+				class Item138
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.2378,29.026901,3941.9568};
+						angles[]={0.00091799244,4.1239939,0.0067093493};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5420;
+					type="CraterLong_02_F";
+					atlOffset=23.962671;
+				};
+				class Item139
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.0557,30.290783,3897.6985};
+						angles[]={0.0057252534,6.1221089,6.2795663};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5444;
+					type="CraterLong_02_F";
+					atlOffset=25.226553;
+				};
+				class Item140
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.0913,29.347839,3909.8762};
+						angles[]={0.25989529,5.0559492,0.027220085};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5478;
+					type="CraterLong_02_F";
+					atlOffset=0.18386841;
+				};
+				class Item141
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.1401,26.71471,3862.4407};
+						angles[]={6.2787385,1.5623348,6.27808};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5495;
+					type="CraterLong_02_F";
+					atlOffset=21.65048;
+				};
+				class Item142
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4365.2837,26.642256,3858.3535};
+						angles[]={6.277277,1.9083288,6.2798944};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5496;
+					type="CraterLong_02_F";
+					atlOffset=4.2712307;
+				};
+				class Item143
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.6519,26.989016,3845.3792};
+						angles[]={0.11100158,1.2934031,6.2534904};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5497;
+					type="CraterLong_02_F";
+					atlOffset=0.36782074;
+				};
+				class Item144
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.1938,26.160122,3791.6426};
+						angles[]={0.11487716,4.3588839,0.12111484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5554;
+					type="CraterLong_02_F";
+					atlOffset=21.095892;
+				};
+				class Item145
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4339.7451,26.01528,3800.6931};
+						angles[]={5.9860368,1.1763202,6.2107096};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5558;
+					type="CraterLong_02_F";
+					atlOffset=20.95105;
+				};
+				class Item146
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4336.1455,25.910521,3797.1721};
+						angles[]={0,1.6896415,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5559;
+					type="CraterLong_02_F";
+					atlOffset=20.846291;
+				};
+				class Item147
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.6943,25.823055,3778.0854};
+						angles[]={6.238039,3.4725566,0.17965691};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\training\craterlong_02_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5589;
+					type="CraterLong_02_F";
+					atlOffset=20.758825;
+				};
+				class Item148
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.6016,30.236073,3837.8257};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5178;
+					type="Land_ShellCrater_01_F";
+					atlOffset=25.311947;
+				};
+				class Item149
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.6592,30.205696,3827.9006};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5179;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.024259567;
+				};
+				class Item150
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.9121,30.116119,3819.0105};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5180;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.045368195;
+				};
+				class Item151
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.6055,30.188053,3819.303};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5181;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.072753906;
+				};
+				class Item152
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.3643,30.284241,3881.1353};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5182;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.001739502;
+				};
+				class Item153
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.5479,30.125925,3891.386};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5183;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.013921738;
+				};
+				class Item154
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.8311,30.206402,3892.2532};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5184;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.098516464;
+				};
+				class Item155
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4353.6616,30.006226,3885.2424};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5185;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.017599106;
+				};
+				class Item156
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4376.7246,26.065149,3793.2493};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5211;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.0070362091;
+				};
+				class Item157
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.8926,26.118183,3795.5144};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5212;
+					type="Land_ShellCrater_01_F";
+					atlOffset=21.194057;
+				};
+				class Item158
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.3721,26.277061,3792.9199};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5213;
+					type="Land_ShellCrater_01_F";
+					atlOffset=21.352936;
+				};
+				class Item159
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.2236,26.010715,3797.583};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5214;
+					type="Land_ShellCrater_01_F";
+					atlOffset=21.08659;
+				};
+				class Item160
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.1475,30.187458,3901.1255};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5300;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.010446548;
+				};
+				class Item161
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.7412,30.201273,3888.8215};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5301;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.12619591;
+				};
+				class Item162
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.2139,30.150549,3895.9978};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5302;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.02755928;
+				};
+				class Item163
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.9131,30.100395,3898.2061};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5303;
+					type="Land_ShellCrater_01_F";
+					atlOffset=25.17627;
+				};
+				class Item164
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4365.1084,30.159153,3895.4199};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",2],[""class"",""FarmGarden""]]}";
+					};
+					id=5304;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.067918777;
+				};
+				class Item165
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.1455,30.30904,3810.3193};
+						angles[]={0.0014831185,0.64304894,0.39810398};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5449;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.32267952;
+				};
+				class Item166
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.2622,30.27475,3866.7529};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5488;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.040346146;
+				};
+				class Item167
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.0547,30.24902,3865.9905};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5489;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.086561203;
+				};
+				class Item168
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.2686,30.219803,3872.9668};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""rdir"",true],[""rpos"",1],[""class"",""FarmGarden""]]}";
+					};
+					id=5494;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.22180176;
+				};
+				class Item169
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.1333,25.993893,3794.9438};
+						angles[]={6.2765183,2.2398984,6.2819963};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5557;
+					type="Land_ShellCrater_01_F";
+					atlOffset=21.069767;
+				};
+				class Item170
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4336.4072,26.182388,3792.5127};
+						angles[]={6.2765183,2.2398984,6.2819963};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5560;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.026485443;
+				};
+				class Item171
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4331.8755,26.263742,3792.615};
+						angles[]={6.278151,3.148634,0.0045268941};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FarmGarden""]]}";
+					};
+					id=5561;
+					type="Land_ShellCrater_01_F";
+					atlOffset=0.1264267;
+				};
+				class Item172
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.7295,31.028728,3908.7307};
+						angles[]={6.2804265,3.1776445,6.2746916};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxbunker_01_big_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5171;
+					type="Land_PillboxBunker_01_big_F";
+					atlOffset=1.1426277;
+				};
+				class Item173
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.3784,30.542603,3810.5596};
+						angles[]={0.0019632054,6.2237234,0.0087232618};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxbunker_01_rectangle_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5109;
+					type="Land_PillboxBunker_01_rectangle_F";
+					atlOffset=0.28225327;
+				};
+				class Item174
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.3291,31.248425,3824.1475};
+						angles[]={6.2806053,3.1569264,6.2746291};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxbunker_01_hex_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5097;
+					type="Land_PillboxBunker_01_hex_F";
+					atlOffset=0.06851387;
+				};
+				class Item175
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.1729,32.603199,3810.5713};
+						angles[]={0.0080448668,1.7420096,6.2793293};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxbunker_01_hex_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5222;
+					type="Land_PillboxBunker_01_hex_F";
+					atlOffset=0.068510056;
+				};
+				class Item176
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.9521,27.496719,3784.6582};
+						angles[]={0,0.079212442,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_epa\civ\camping\woodentable_large_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5355;
+					type="Land_WoodenTable_large_F";
+					atlOffset=0.7548542;
+				};
+				class Item177
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.4683,30.194107,3921.7356};
+						angles[]={0,1.661263,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_epa\civ\camping\woodentable_large_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5364;
+					type="Land_WoodenTable_large_F";
+					atlOffset=3.4377251;
+				};
+				class Item178
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.8657,29.165363,3954.9016};
+						angles[]={0,6.1425772,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_epa\civ\camping\woodentable_large_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5570;
+					type="Land_WoodenTable_large_F";
+					atlOffset=23.733067;
+				};
+				class Item179
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4376.501,26.321625,3779.2615};
+						angles[]={0,3.3545048,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_epa\civ\camping\woodentable_large_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5587;
+					type="Land_WoodenTable_large_F";
+					atlOffset=20.889328;
+				};
+				class Item180
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.335,29.540182,3847.1965};
+						angles[]={6.2787709,1.5568286,6.2780681};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\controltower_01_ruins_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5145;
+					type="Land_ControlTower_01_ruins_F";
+					atlOffset=21.939997;
+				};
+				class Item181
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4399.0127,36.780067,3822.5208};
+						angles[]={0.0084257554,1.6361378,6.2801709};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5146;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=25.61198;
+				};
+				class Item182
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4400.9824,37.081238,3888.666};
+						angles[]={0.0085674133,1.5854038,6.2805986};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5147;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=25.913151;
+				};
+				class Item183
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4334.1533,39.104401,3896.6799};
+						angles[]={0.58329338,1.7066592,6.2795835};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5148;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=27.936314;
+				};
+				class Item184
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4337.7124,35.421867,3823.0552};
+						angles[]={0.0087563861,1.5004219,6.2813339};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5149;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=24.25378;
+				};
+				class Item185
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4402.8179,36.423676,3915.4924};
+						angles[]={0.0085674133,1.5854038,6.2805986};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5238;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=25.255589;
+				};
+				class Item186
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.3184,36.436623,3935.9631};
+						angles[]={0.0017831454,6.2033443,0.0087676002};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5305;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=25.268536;
+				};
+				class Item187
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.5771,45.537315,3932.8606};
+						angles[]={6.1721687,5.6629896,6.148561};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5306;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=3.9072418;
+				};
+				class Item188
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4337.6025,47.390602,3861.2976};
+						angles[]={0.009282643,1.4973571,5.94485};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\rocks_f_exp\cliff\cliff_wall_long_f.p3d""]]],[""class"",""BlockStone""]]}";
+					};
+					id=5460;
+					type="Land_Cliff_wall_long_F";
+					atlOffset=36.222515;
+				};
+				class Item189
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4404.5254,33.736271,3851.4463};
+						angles[]={0,3.276587,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\infrastructure\railways\rail_bridge_40_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5437;
+					type="Land_Rail_Bridge_40_F";
+					atlOffset=32.078968;
+				};
+				class Item190
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.2524,29.600054,3825.3262};
+						angles[]={0,0.069653556,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_02_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5155;
+					type="Land_Barracks_02_ruins_F";
+					atlOffset=0.3651886;
+				};
+				class Item191
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.2773,26.545664,3857.1101};
+						angles[]={0,4.7290616,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_02_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5245;
+					type="Land_Barracks_02_ruins_F";
+					atlOffset=0.20777702;
+				};
+				class Item192
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.8477,29.471357,3833.1934};
+						angles[]={0,0.12314888,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5156;
+					type="Land_Barracks_04_ruins_F";
+					atlOffset=0.39715958;
+				};
+				class Item193
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.2358,29.650652,3872.2781};
+						angles[]={0,3.1774757,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5170;
+					type="Land_Barracks_04_ruins_F";
+					atlOffset=0.39718246;
+				};
+				class Item194
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.1069,29.364908,3817.6626};
+						angles[]={0,3.1774757,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5209;
+					type="Land_Barracks_04_ruins_F";
+					atlOffset=0.39718246;
+				};
+				class Item195
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4355.4043,29.601421,3882.488};
+						angles[]={0,0.12314888,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\barracks_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5369;
+					type="Land_Barracks_04_ruins_F";
+					atlOffset=0.39715958;
+				};
+				class Item196
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.6763,29.78764,3836.9458};
+						angles[]={0,0.084857278,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\barracks\guardhouse_02_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5158;
+					type="Land_GuardHouse_02_ruins_F";
+					atlOffset=25.231352;
+				};
+				class Item197
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.3535,39.193001,3856.8042};
+						angles[]={0.0084124869,3.1778431,0.053197637};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\civ\belltowers\belltower_02_v2_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5453;
+					type="Land_BellTower_02_V2_F";
+					atlOffset=2.1190624;
+				};
+				class Item198
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.4863,29.514727,3884.5344};
+						angles[]={0,6.0290546,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\industrial\farms\cowshed_01_b_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5157;
+					type="Land_Cowshed_01_B_ruins_F";
+					atlOffset=24.922155;
+				};
+				class Item199
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.186,30.65036,3809.4165};
+						angles[]={0.0019531252,0,0.0087210098};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""CampfireDisabled""]]}";
+					};
+					id=5593;
+					type="Land_FirePlace_F";
+					atlOffset=0.44633865;
+				};
+				class Item200
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.2925,30.253071,3904.1436};
+						angles[]={6.2804232,0,6.274693};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""CampfireDisabled""]]}";
+					};
+					id=5607;
+					type="Land_FirePlace_F";
+					atlOffset=0.016086578;
+				};
+				class Item201
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.7378,26.348309,3921.0637};
+						angles[]={0.074895188,1.6499517,0.11701313};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\cultural\basaltruins\basaltkerb_01_pile_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5256;
+					type="Land_BasaltKerb_01_pile_F";
+					atlOffset=21.181555;
+				};
+				class Item202
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.3931,27.075329,3797.2996};
+						angles[]={0,0.054708656,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_object_new\ml_object_2\l01_props\stair.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5067;
+					type="stair";
+					atlOffset=19.163549;
+				};
+				class Item203
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.4004,27.078005,3797.6599};
+						angles[]={0,0.054708656,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_object_new\ml_object_2\l01_props\stair.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5068;
+					type="stair";
+					atlOffset=19.166225;
+				};
+				class Item204
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.249,27.454033,3914.1221};
+						angles[]={0,3.1706493,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_object_new\ml_object_2\l01_props\stair.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5258;
+					type="stair";
+					atlOffset=19.542253;
+				};
+				class Item205
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.0508,30.240957,3797.6082};
+						angles[]={0,3.212425,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\bunkers\bunker_01_tall_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5069;
+					type="Land_Bunker_01_tall_F";
+					atlOffset=0.35133743;
+				};
+				class Item206
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.1885,28.132824,3784.8435};
+						angles[]={0,0.074500598,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\bunkers\bunker_01_hq_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5173;
+					type="Land_Bunker_01_HQ_F";
+					atlOffset=0.71670341;
+				};
+				class Item207
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.4736,30.760487,3923.8831};
+						angles[]={0,3.2177005,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\military\bunkers\bunker_01_hq_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5259;
+					type="Land_Bunker_01_HQ_F";
+					atlOffset=3.3402596;
+				};
+				class Item208
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.4561,29.877533,3922.5256};
+						angles[]={0,1.5091665,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon01_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5539;
+					type="Land_cargo_addon01_V2_F";
+					atlOffset=0.30503654;
+				};
+				class Item209
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.5254,29.884277,3926.2463};
+						angles[]={0,1.6357918,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon01_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5540;
+					type="Land_cargo_addon01_V2_F";
+					atlOffset=0.28419113;
+				};
+				class Item210
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.4619,30.832907,3898.9365};
+						angles[]={0,1.300161,6.0330982};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\cargo_addon01_v2_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5548;
+					type="Land_cargo_addon01_V2_F";
+					atlOffset=0.11586571;
+				};
+				class Item211
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.6191,29.027122,3917.6282};
+						angles[]={0,3.035625,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5327;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=23.334957;
+				};
+				class Item212
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.9961,29.567696,3921.0833};
+						angles[]={0,3.1212702,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5328;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=23.87553;
+				};
+				class Item213
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.1787,29.092388,3913.5061};
+						angles[]={0,3.231595,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5329;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=23.400223;
+				};
+				class Item214
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.7754,29.218132,3916.8625};
+						angles[]={0,4.6514711,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5330;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=23.525967;
+				};
+				class Item215
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4373.0176,29.527161,3911.0085};
+						angles[]={0,0.10180631,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5331;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=23.834995;
+				};
+				class Item216
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.4883,26.36821,3795.4009};
+						angles[]={0,1.600548,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5351;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=20.676044;
+				};
+				class Item217
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4373.502,30.332571,3806.6553};
+						angles[]={0,3.130878,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5352;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=24.640406;
+				};
+				class Item218
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.2539,30.290386,3806.4233};
+						angles[]={0,0.88248074,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5353;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=24.598221;
+				};
+				class Item219
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.623,31.413408,3922.1956};
+						angles[]={0,1.5036414,5.6647387};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5549;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=1.741785;
+				};
+				class Item220
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.8481,32.288071,3925.1985};
+						angles[]={0.0228891,4.6847219,0.61807096};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5550;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=2.5378857;
+				};
+				class Item221
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4337.5977,29.04369,3791.7427};
+						angles[]={0.78895199,0.17614482,6.2616615};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5551;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=2.0021534;
+				};
+				class Item222
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.9824,28.534962,3789.3335};
+						angles[]={0.7827611,0.02950752,6.2634988};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""TorchHolderCharged""]]}";
+					};
+					id=5552;
+					type="Land_NetFence_03_m_pole_F";
+					atlOffset=0.78943634;
+				};
+				class Item223
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.8301,31.361881,3865.7788};
+						angles[]={0,1.7036103,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5438;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.2004528;
+				};
+				class Item224
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.7051,30.864511,3856.0349};
+						angles[]={0,1.4482939,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5439;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.20044518;
+				};
+				class Item225
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.1836,31.897892,3846.5264};
+						angles[]={0,1.6421815,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5440;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.20045471;
+				};
+				class Item226
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.5288,30.923714,3819.7688};
+						angles[]={0,1.4353445,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5452;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.20044327;
+				};
+				class Item227
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.3804,31.569965,3907.1194};
+						angles[]={0,1.5548525,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5463;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.15235519;
+				};
+				class Item228
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.3833,31.425789,3897.4189};
+						angles[]={0,1.8092296,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5464;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.2004528;
+				};
+				class Item229
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4342.2393,31.424751,3887.6379};
+						angles[]={0,1.5548525,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5465;
+					type="Land_CastleRuins_01_wall_10m_F";
+					atlOffset=0.2004528;
+				};
+				class Item230
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.9307,35.661499,3923.1594};
+						angles[]={0,1.643856,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5257;
+					type="Land_SCF_01_shredder_F";
+					atlOffset=0.66845322;
+				};
+				class Item231
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.0615,36.407562,3929.4011};
+						angles[]={0,4.785902,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5393;
+					type="Land_SCF_01_shredder_F";
+					atlOffset=2.5511761;
+				};
+				class Item232
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.6514,35.44072,3930.3469};
+						angles[]={3.1416192,1.5978674,7.9082747e-07};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5394;
+					type="Land_SCF_01_shredder_F";
+					atlOffset=28.436104;
+				};
+				class Item233
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.1855,26.763828,3795.2363};
+						angles[]={0,3.0423036,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""LampKeroseneHolderCharged""]]}";
+					};
+					id=5349;
+					type="Land_Net_Fence_pole_F";
+					atlOffset=21.01358;
+				};
+				class Item234
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.6934,27.125122,3794.5288};
+						angles[]={0,1.7087268,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""LampKeroseneHolderCharged""]]}";
+					};
+					id=5350;
+					type="Land_Net_Fence_pole_F";
+					atlOffset=0.0081501007;
+				};
+				class Item235
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.5605,26.347736,3796.7581};
+						angles[]={0,0.089576505,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""LampKeroseneHolderCharged""]]}";
+					};
+					id=5564;
+					type="Land_Net_Fence_pole_F";
+					atlOffset=20.597488;
+				};
+				class Item236
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.7842,31.673969,3807.4434};
+						angles[]={0,3.068063,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""LampKeroseneHolderCharged""]]}";
+					};
+					id=5590;
+					type="Land_Net_Fence_pole_F";
+					atlOffset=0.86859703;
+				};
+				class Item237
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.5322,31.369068,3902.5076};
+						angles[]={6.2748461,4.7818518,0.0030537304};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\military\bunkers\bunker_02_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5467;
+					type="Land_Bunker_02_left_F";
+					atlOffset=2.380724;
+				};
+				class Item238
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.7534,31.925724,3847.2039};
+						angles[]={6.2798781,4.7700424,6.2808623};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5498;
+					type="Land_PillboxWall_01_3m_F";
+					atlOffset=1.5601311;
+				};
+				class Item239
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.0332,27.862576,3796.7056};
+						angles[]={6.2783575,1.6407264,6.2784476};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5102;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=1.6828842;
+				};
+				class Item240
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.0264,27.721684,3794.8975};
+						angles[]={0.0047733379,4.7693,0.0048035011};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5165;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=1.5356865;
+				};
+				class Item241
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4365.0186,27.847267,3786.5396};
+						angles[]={0.0048786919,4.7914243,0.0046918318};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5174;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=0.59026527;
+				};
+				class Item242
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.4648,30.005161,3917.8665};
+						angles[]={0.0049581011,0.02528535,6.2785788};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5275;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=0.92454338;
+				};
+				class Item243
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.8301,30.68264,3921.4055};
+						angles[]={0.004898557,0.037704401,6.2785163};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5289;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=1.4759464;
+				};
+				class Item244
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.1807,30.121574,3921.9705};
+						angles[]={6.2787604,1.5622649,6.2780833};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5395;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=0.35732841;
+				};
+				class Item245
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.7212,30.126225,3927.6702};
+						angles[]={6.2779098,1.744817,6.2789736};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5396;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=0.9297924;
+				};
+				class Item246
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.4883,31.942469,3848.6729};
+						angles[]={0.004898557,0.037704401,6.2785163};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5441;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=1.3284512;
+				};
+				class Item247
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.3403,31.966141,3848.4319};
+						angles[]={0.004898557,0.037704401,6.2785163};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5442;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=1.3025074;
+				};
+				class Item248
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.1641,31.621738,3800.5913};
+						angles[]={0.0049890522,0.017658968,6.2786102};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5448;
+					type="Land_PillboxWall_01_6m_F";
+					atlOffset=0.43450165;
+				};
+				class Item249
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.8096,30.48966,3841.2527};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5203;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=1.0553665;
+				};
+				class Item250
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.6196,30.212482,3840.8506};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5204;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=0.066556931;
+				};
+				class Item251
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.3633,30.210665,3851.1995};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5205;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=1.1887665;
+				};
+				class Item252
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.0625,30.320578,3862.5259};
+						angles[]={0.0023562619,6.2700276,0.0086338129};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5234;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=1.7664146;
+				};
+				class Item253
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.229,30.398083,3859.6145};
+						angles[]={0.0087865051,1.483416,6.2814841};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5235;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=2.0460701;
+				};
+				class Item254
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.7041,29.281813,3914.1699};
+						angles[]={6.2748985,4.0533009,6.2798743};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5293;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=24.003332;
+				};
+				class Item255
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.9971,29.220921,3915.7815};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5294;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=23.94244;
+				};
+				class Item256
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.4277,30.345148,3871.4607};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5370;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=0.0017871857;
+				};
+				class Item257
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.707,30.192797,3862.4978};
+						angles[]={6.275497,3.8981626,6.278626};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5371;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=7.0486317;
+				};
+				class Item258
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.2822,30.356447,3868.6753};
+						angles[]={0.0041010398,0.19680297,0.0079550687};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5372;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=0.0092029572;
+				};
+				class Item259
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.8887,29.207745,3946.0916};
+						angles[]={6.2748985,4.0533009,6.2798743};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5428;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=23.929264;
+				};
+				class Item260
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.9697,28.9055,3950.7122};
+						angles[]={6.2748985,4.0533009,6.2798743};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5429;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=23.62702;
+				};
+				class Item261
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.5996,29.32052,3925.5037};
+						angles[]={6.2748985,4.0533009,6.2798743};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5430;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=0.21582603;
+				};
+				class Item262
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.6836,30.634399,3872.4702};
+						angles[]={0.0041010398,0.19680297,0.0079550687};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5493;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=0.096151352;
+				};
+				class Item263
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.8584,26.18277,3783.1284};
+						angles[]={0.0087865051,1.483416,6.2814841};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5583;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=20.904289;
+				};
+				class Item264
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.9585,26.166109,3788.6311};
+						angles[]={0.0087865051,1.483416,6.2814841};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d""]]],[""rdir"",true],[""class"",""IStruct""]]}";
+					};
+					id=5584;
+					type="Land_Mil_WallBig_debris_F";
+					atlOffset=20.887629;
+				};
+				class Item265
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.1846,30.592382,3844.6465};
+						angles[]={6.2809,0.056707207,6.2367101};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5202;
+					type="Land_Mil_WallBig_4m_damaged_center_F";
+					atlOffset=0.084602356;
+				};
+				class Item266
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.0093,30.945696,3843.8875};
+						angles[]={0.42114577,0.1309164,0.011636187};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5436;
+					type="Land_Mil_WallBig_4m_damaged_center_F";
+					atlOffset=0.19084358;
+				};
+				class Item267
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.0381,30.457729,3864.6592};
+						angles[]={0,0.069928743,6.1501141};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5474;
+					type="Land_Mil_WallBig_4m_damaged_center_F";
+					atlOffset=4.0136681;
+				};
+				class Item268
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.1992,31.805172,3845.3025};
+						angles[]={0.003827651,0.16233137,0.0080901282};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5201;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=4.5447693;
+				};
+				class Item269
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.3799,31.835995,3864.6636};
+						angles[]={0.004932215,0.30441329,0.0074687251};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5232;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.12875175;
+				};
+				class Item270
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.2393,30.787273,3916.47};
+						angles[]={0.0030624187,0.069335118,0.008408905};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5285;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.01590538;
+				};
+				class Item271
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.9404,30.915737,3918.0486};
+						angles[]={0.0085068373,1.6060326,6.2804155};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5389;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.17856789;
+				};
+				class Item272
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.1133,32.196712,3858.9521};
+						angles[]={6.2803893,3.1806459,6.2399926};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5475;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.34369659;
+				};
+				class Item273
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.4102,32.266331,3863.1699};
+						angles[]={6.2745309,4.6890583,0.0022668927};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5484;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.40736961;
+				};
+				class Item274
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.6899,27.753855,3780.4219};
+						angles[]={6.2806764,3.1474051,6.2746181};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5581;
+					type="Land_Mil_WallBig_4m_damaged_left_F";
+					atlOffset=0.0025806427;
+				};
+				class Item275
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.6094,31.815331,3845.2512};
+						angles[]={0.0038405654,0.18166208,6.277245};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5200;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.039438248;
+				};
+				class Item276
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.8042,32.06015,3866.3296};
+						angles[]={0.0042900746,0.10388034,6.2775569};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5233;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.091056824;
+				};
+				class Item277
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.0947,30.863159,3916.7502};
+						angles[]={0.0042900746,0.10388034,6.2775569};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5286;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.062492371;
+				};
+				class Item278
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.8525,32.032299,3859.1746};
+						angles[]={6.2811337,3.0944183,6.2744803};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5434;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.015510559;
+				};
+				class Item279
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.0449,31.823898,3853.6594};
+						angles[]={6.2785077,3.17415,0.0053051701};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5473;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.048828125;
+				};
+				class Item280
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.415,31.659424,3861.2986};
+						angles[]={0.0054753427,4.7822871,0.0044803191};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5476;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=3.0835934;
+				};
+				class Item281
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.7593,31.858097,3855.2925};
+						angles[]={0.0051478227,4.6793513,0.25374368};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5483;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.75333405;
+				};
+				class Item282
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.123,32.197853,3847.6079};
+						angles[]={0.0063636261,5.0159206,0.0030859138};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5485;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.40685654;
+				};
+				class Item283
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.0029,32.274971,3843.8452};
+						angles[]={0.25909892,3.1251361,6.2773328};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5500;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.46559715;
+				};
+				class Item284
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.1787,27.758419,3785.6379};
+						angles[]={6.2799964,3.2277534,6.2748322};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5580;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=0.044883728;
+				};
+				class Item285
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.6836,27.614166,3780.6448};
+						angles[]={6.2799964,3.2277534,6.2748322};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5585;
+					type="Land_Mil_WallBig_4m_damaged_right_F";
+					atlOffset=20.910141;
+				};
+				class Item286
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.8496,32.178112,3859.2722};
+						angles[]={0.0036103139,0.1359708,0.0081898747};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5433;
+					type="Land_Mil_WallBig_4m_battered_F";
+					atlOffset=0.18846703;
+				};
+				class Item287
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.8398,32.007465,3866.1191};
+						angles[]={0.0036103139,0.1359708,0.0081898747};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5435;
+					type="Land_Mil_WallBig_4m_battered_F";
+					atlOffset=0.017433167;
+				};
+				class Item288
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.7583,32.059841,3866.2922};
+						angles[]={0.00076134852,6.0891209,0.0089178747};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5443;
+					type="Land_Mil_WallBig_4m_battered_F";
+					atlOffset=0.04986763;
+				};
+				class Item289
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4345.7207,31.905781,3861.5181};
+						angles[]={0.0026271075,0.018681832,0.0085560847};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5472;
+					type="Land_Mil_WallBig_4m_battered_F";
+					atlOffset=0.0041942596;
+				};
+				class Item290
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.7051,32.197399,3852.8367};
+						angles[]={6.1985559,0.19543242,0.0022218763};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\walls\canal_wall_d_left_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5508;
+					type="Land_Canal_Wall_D_left_F";
+					atlOffset=4.4523849;
+				};
+				class Item291
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.0688,32.069859,3853.9639};
+						angles[]={0.1195553,3.3366847,6.2763519};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\walls\canal_wall_d_left_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5509;
+					type="Land_Canal_Wall_D_left_F";
+					atlOffset=3.7285614;
+				};
+				class Item292
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4372.2734,29.655476,3844.6555};
+						angles[]={6.2193661,0.094260387,6.2778888};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\walls\canal_wall_d_left_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5511;
+					type="Land_Canal_Wall_D_left_F";
+					atlOffset=3.2469711;
+				};
+				class Item293
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.7847,30.426216,3846.1091};
+						angles[]={6.1422534,1.6822733,6.069478};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\walls\canal_wall_d_center_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5510;
+					type="Land_Canal_Wall_D_center_F";
+					atlOffset=0.022350311;
+				};
+				class Item294
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.895,27.13451,3784.2729};
+						angles[]={0,1.6604036,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5356;
+					type="Land_ChairWood_F";
+					atlOffset=0.81814575;
+				};
+				class Item295
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.9106,27.150488,3783.3445};
+						angles[]={0,3.114702,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5357;
+					type="Land_ChairWood_F";
+					atlOffset=0.00018119812;
+				};
+				class Item296
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.3716,27.248358,3786.2271};
+						angles[]={0,0.26923871,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5358;
+					type="Land_ChairWood_F";
+					atlOffset=0.032434464;
+				};
+				class Item297
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.7939,29.831896,3922.6145};
+						angles[]={0,0.073848292,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5365;
+					type="Land_ChairWood_F";
+					atlOffset=3.4695168;
+				};
+				class Item298
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.8008,29.847874,3921.6663};
+						angles[]={0,1.8443526,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5366;
+					type="Land_ChairWood_F";
+					atlOffset=0.069904327;
+				};
+				class Item299
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.0303,29.945744,3922.7288};
+						angles[]={0,0.045177024,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenChair""]]}";
+					};
+					id=5368;
+					type="Land_ChairWood_F";
+					atlOffset=0.10215759;
+				};
+				class Item300
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.1982,30.124012,3810.9333};
+						angles[]={0.34801361,3.2176216,6.2555547};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5078;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.094644547;
+				};
+				class Item301
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.8213,30.177519,3810.5374};
+						angles[]={0.34801361,3.2176216,6.2555547};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5079;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.92594337;
+				};
+				class Item302
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.2783,30.209156,3810.4163};
+						angles[]={0.34807327,3.0677433,0.026843961};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5080;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.60582161;
+				};
+				class Item303
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.0127,30.230965,3810.5947};
+						angles[]={0.34888279,3.1100271,0.011483431};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5081;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.19272041;
+				};
+				class Item304
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.6543,30.158588,3802.8113};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5082;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.91258621;
+				};
+				class Item305
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4365.627,30.180399,3803.1841};
+						angles[]={5.9343915,0.036672264,0.013338359};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5083;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.94888306;
+				};
+				class Item306
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.9902,30.233906,3803.4299};
+						angles[]={5.9343915,0.036672264,0.013338359};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5084;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.049181;
+				};
+				class Item307
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.478,30.168734,3802.687};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5086;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.89787674;
+				};
+				class Item308
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4355.5068,29.996914,3803.6895};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5087;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.7025547;
+				};
+				class Item309
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.7041,30.059866,3803.7883};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5088;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.7237854;
+				};
+				class Item310
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.1548,30.153885,3812.0559};
+						angles[]={6.2800527,4.7215767,5.9341464};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5089;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.0283394;
+				};
+				class Item311
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.0283,30.134821,3803.7803};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5091;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.9485321;
+				};
+				class Item312
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.3892,30.155313,3803.8335};
+						angles[]={5.9341536,6.2775888,6.281146};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5092;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.98907471;
+				};
+				class Item313
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.6343,30.000122,3819.4651};
+						angles[]={6.2645049,4.7670584,5.9346147};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5093;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.71535492;
+				};
+				class Item314
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.6064,29.999794,3811.885};
+						angles[]={0.00027126502,1.5715303,0.34905759};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5094;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.84003067;
+				};
+				class Item315
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.7251,30.021605,3815.625};
+						angles[]={0.016634433,1.6193902,0.34867874};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5095;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.92899513;
+				};
+				class Item316
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.9912,30.075111,3819.2578};
+						angles[]={0.016634433,1.6193902,0.34867874};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5096;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.96318817;
+				};
+				class Item317
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.1689,30.319481,3810.7017};
+						angles[]={0.34888279,3.1100271,0.011483431};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5105;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.4990139;
+				};
+				class Item318
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.4336,30.29767,3810.5242};
+						angles[]={0.34807327,3.0677433,0.026843961};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5106;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.0350494;
+				};
+				class Item319
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.9639,30.115116,3821.187};
+						angles[]={6.0316129,0.75556004,0.24458872};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5107;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.10115242;
+				};
+				class Item320
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.2905,30.114925,3802.687};
+						angles[]={5.9342651,0.024504,0.008912812};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5110;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.82346344;
+				};
+				class Item321
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.9302,30.061417,3802.4895};
+						angles[]={5.9342651,0.024504,0.008912812};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5111;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.88601494;
+				};
+				class Item322
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.6699,30.41769,3802.447};
+						angles[]={5.9338431,6.2464271,0.045699567};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5112;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.20578;
+				};
+				class Item323
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4393.9971,30.023907,3803.5642};
+						angles[]={5.9439178,6.0508451,6.1995816};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5113;
+					type="Land_Trench_01_forest_F";
+					atlOffset=25.880587;
+				};
+				class Item324
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.3438,30.551264,3802.7617};
+						angles[]={6.0539675,6.0902977,6.2232342};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5114;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.3217468;
+				};
+				class Item325
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.3457,30.053631,3815.8313};
+						angles[]={6.2645049,4.7670584,5.9346147};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5177;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.91270256;
+				};
+				class Item326
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.3901,29.191605,3906.0923};
+						angles[]={5.9342451,0.023997316,0.0087358616};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5239;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.83594322;
+				};
+				class Item327
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.1851,29.363213,3905.761};
+						angles[]={5.93327,6.2388701,0.071360894};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5240;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.0038929;
+				};
+				class Item328
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.1235,29.63501,3904.8657};
+						angles[]={6.1361065,5.5723848,6.2073536};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5246;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.80691719;
+				};
+				class Item329
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.6216,29.293499,3906.145};
+						angles[]={5.9342451,0.023997316,0.0087358616};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5280;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.60365295;
+				};
+				class Item330
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.2583,29.126812,3907.2402};
+						angles[]={5.9342451,0.023997316,0.0087358616};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5282;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.1291943;
+				};
+				class Item331
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.9277,29.252819,3906.9417};
+						angles[]={5.9410143,6.0884833,6.2128863};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5283;
+					type="Land_Trench_01_forest_F";
+					atlOffset=25.109499;
+				};
+				class Item332
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.4624,30.327986,3907.9763};
+						angles[]={6.2769222,1.5524372,0.34897977};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5284;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.91102028;
+				};
+				class Item333
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.2842,29.817633,3902.4221};
+						angles[]={0.11980706,4.7571826,5.9453239};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5382;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.83679199;
+				};
+				class Item334
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.4058,30.118244,3899.0459};
+						angles[]={0.097654544,4.5376229,5.9553642};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5383;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.77216911;
+				};
+				class Item335
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.8906,29.192284,3918.283};
+						angles[]={0.0037839715,1.5819049,0.34899572};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5412;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.91501236;
+				};
+				class Item336
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4393.1875,31.110592,3806.5276};
+						angles[]={6.0169806,4.5486441,6.1958938};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5450;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.8776741;
+				};
+				class Item337
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.7588,32.590382,3808.562};
+						angles[]={6.1490717,4.5605984,0.37728891};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5451;
+					type="Land_Trench_01_forest_F";
+					atlOffset=2.5489655;
+				};
+				class Item338
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4355.4683,30.102203,3811.1812};
+						angles[]={0.34885776,3.1753345,6.2709122};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5477;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.042156219;
+				};
+				class Item339
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4354.1221,29.70224,3906.3137};
+						angles[]={5.9078183,6.1852274,6.2186227};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5479;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.26416969;
+				};
+				class Item340
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4384.3457,30.288736,3810.8833};
+						angles[]={0.24500029,3.0516112,6.1002932};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5526;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.90036011;
+				};
+				class Item341
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.9414,29.850437,3895.0886};
+						angles[]={6.2051306,1.1596957,0.2618348};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5534;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.76450348;
+				};
+				class Item342
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.3262,30.001606,3893.0273};
+						angles[]={6.0871944,0.26781297,0.11629324};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5535;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.74992943;
+				};
+				class Item343
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4386.3457,29.757689,3899.4854};
+						angles[]={0.14128834,2.0027428,0.23434094};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5536;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.1134434;
+				};
+				class Item344
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.2427,29.694807,3902.562};
+						angles[]={0.15693292,1.5713357,0.32749954};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5537;
+					type="Land_Trench_01_forest_F";
+					atlOffset=1.3679981;
+				};
+				class Item345
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.2891,30.076687,3895.2446};
+						angles[]={0.01816636,4.7787266,5.9420981};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Trench""]]}";
+					};
+					id=5547;
+					type="Land_Trench_01_forest_F";
+					atlOffset=0.31196213;
+				};
+				class Item346
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.9873,33.958549,3903.0249};
+						angles[]={0,3.8083847,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak""]]}";
+					};
+					id=5321;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.083406448;
+				};
+				class Item347
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.3823,33.979542,3902.5649};
+						angles[]={0,2.411118,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (1)""]]}";
+					};
+					id=5323;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.091745377;
+				};
+				class Item348
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.0635,33.999809,3900.073};
+						angles[]={0,3.2489023,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (2)""]]}";
+					};
+					id=5324;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.034927368;
+				};
+				class Item349
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4344.9395,33.654129,3897.8616};
+						angles[]={0,2.4629149,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (3)""]]}";
+					};
+					id=5325;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.070156097;
+				};
+				class Item350
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4393.4897,35.909389,3891.3367};
+						angles[]={0,4.1118507,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (4)""]]}";
+					};
+					id=5326;
+					type="Land_LampShabby_off_F";
+					atlOffset=1.4438972;
+				};
+				class Item351
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.5576,33.046791,3827.0859};
+						angles[]={0,6.2807636,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (5)""]]}";
+					};
+					id=5344;
+					type="Land_LampShabby_off_F";
+					atlOffset=24.274761;
+				};
+				class Item352
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.5693,33.894161,3814.0339};
+						angles[]={0,5.3545241,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (6)""]]}";
+					};
+					id=5345;
+					type="Land_LampShabby_off_F";
+					atlOffset=1.1437931;
+				};
+				class Item353
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.1797,34.010185,3814.2112};
+						angles[]={0,0.52448153,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (7)""]]}";
+					};
+					id=5346;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.024389267;
+				};
+				class Item354
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.25,34.342331,3820.2021};
+						angles[]={0,5.4071851,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (8)""]]}";
+					};
+					id=5347;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.4623909;
+				};
+				class Item355
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4355.0352,33.166245,3825.542};
+						angles[]={0,0.83981192,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (9)""]]}";
+					};
+					id=5348;
+					type="Land_LampShabby_off_F";
+					atlOffset=24.394215;
+				};
+				class Item356
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.6255,35.420815,3883.9309};
+						angles[]={0,1.8088634,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (10)""]]}";
+					};
+					id=5375;
+					type="Land_LampShabby_off_F";
+					atlOffset=1.7452412;
+				};
+				class Item357
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4343.4756,38.2771,3864.374};
+						angles[]={0,1.4285687,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (11)""]]}";
+					};
+					id=5376;
+					type="Land_LampShabby_off_F";
+					atlOffset=4.3517284;
+				};
+				class Item358
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.7959,36.680744,3843.9109};
+						angles[]={0,1.5538758,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (12)""]]}";
+					};
+					id=5377;
+					type="Land_LampShabby_off_F";
+					atlOffset=2.8799419;
+				};
+				class Item359
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.252,34.637329,3881.7173};
+						angles[]={0,4.3350744,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (13)""]]}";
+					};
+					id=5378;
+					type="Land_LampShabby_off_F";
+					atlOffset=0.58815384;
+				};
+				class Item360
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4395.2598,36.167606,3858.5378};
+						angles[]={0,4.6927328,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (14)""]]}";
+					};
+					id=5379;
+					type="Land_LampShabby_off_F";
+					atlOffset=2.3924332;
+				};
+				class Item361
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.0811,35.716404,3834.9658};
+						angles[]={0,4.6927328,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""StreetLampEnabled""],[""mark"",""StreetLampEnabled G:BLsGN+DuBak (15)""]]}";
+					};
+					id=5380;
+					type="Land_LampShabby_off_F";
+					atlOffset=1.6421967;
+				};
+				class Item362
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.3896,29.45787,3940.7771};
+						angles[]={0.003269664,0.073848866,5.9561052};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house01_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5427;
+					type="Land_Slum_House01_ruins_F";
+					atlOffset=23.999727;
+				};
+				class Item363
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.4736,27.958752,3847.3464};
+						angles[]={6.2747803,4.7639956,0.0028770897};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house01_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5512;
+					type="Land_Slum_House01_ruins_F";
+					atlOffset=0.22750282;
+				};
+				class Item364
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.1401,27.679649,3844.9224};
+						angles[]={0.00266972,0.026967281,0.0084723914};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house01_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5513;
+					type="Land_Slum_House01_ruins_F";
+					atlOffset=0.85762787;
+				};
+				class Item365
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.9121,27.697233,3860.9543};
+						angles[]={6.2747803,4.7639956,0.0028770897};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house01_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5514;
+					type="Land_Slum_House01_ruins_F";
+					atlOffset=0.22125816;
+				};
+				class Item366
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4393.895,30.95997,3855.2122};
+						angles[]={6.1164341,5.9923029,6.1133456};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house01_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5614;
+					type="Land_Slum_House01_ruins_F";
+					atlOffset=0.18770981;
+				};
+				class Item367
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.3301,30.641151,3868.5098};
+						angles[]={0.0083347941,1.6521467,6.2800441};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\households\slum\slum_house02_ruins_f.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5431;
+					type="Land_Slum_House02_ruins_F";
+					atlOffset=0.51160431;
+				};
+				class Item368
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4372.8564,29.876793,3833.6875};
+						angles[]={0,3.1792517,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\industrial\houses\workshop_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5159;
+					type="Land_Workshop_04_ruins_F";
+					atlOffset=0.71726799;
+				};
+				class Item369
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.4614,26.900585,3848.3987};
+						angles[]={6.0875139,5.5074449,0.15749605};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_enoch\industrial\houses\workshop_04_ruins_f.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5244;
+					type="Land_Workshop_04_ruins_F";
+					atlOffset=0.61773491;
+				};
+				class Item370
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.1973,24.762812,3827.9036};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5048;
+					type="block_dirt";
+					atlOffset=1.106041;
+				};
+				class Item371
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.8506,24.701567,3827.5781};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5049;
+					type="block_dirt";
+					atlOffset=25.146824;
+				};
+				class Item372
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.4399,24.820095,3838.4543};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5050;
+					type="block_dirt";
+					atlOffset=0.22676468;
+				};
+				class Item373
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.0923,24.75885,3838.1274};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5051;
+					type="block_dirt";
+					atlOffset=25.204107;
+				};
+				class Item374
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.6904,24.607613,3806.5073};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5052;
+					type="block_dirt";
+					atlOffset=25.05287;
+				};
+				class Item375
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.3428,24.546368,3806.1809};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5053;
+					type="block_dirt";
+					atlOffset=24.991625;
+				};
+				class Item376
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.9326,24.664896,3817.0579};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5054;
+					type="block_dirt";
+					atlOffset=0.026903152;
+				};
+				class Item377
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.5859,24.603651,3816.731};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5055;
+					type="block_dirt";
+					atlOffset=0.016580582;
+				};
+				class Item378
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.6357,20.683493,3796.5537};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5056;
+					type="block_dirt";
+					atlOffset=0.39690208;
+				};
+				class Item379
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.1924,20.504021,3796.9651};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5057;
+					type="block_dirt";
+					atlOffset=0.059238434;
+				};
+				class Item380
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.0195,20.765858,3785.915};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5058;
+					type="block_dirt";
+					atlOffset=21.211115;
+				};
+				class Item381
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4367.2153,20.79981,3795.9019};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5059;
+					type="block_dirt";
+					atlOffset=21.245068;
+				};
+				class Item382
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.3672,24.413376,3817.5105};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5060;
+					type="block_dirt";
+					atlOffset=24.858633;
+				};
+				class Item383
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.6318,24.511292,3828.3564};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5061;
+					type="block_dirt";
+					atlOffset=0.14356995;
+				};
+				class Item384
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.874,24.568573,3838.9082};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5062;
+					type="block_dirt";
+					atlOffset=0.10488129;
+				};
+				class Item385
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.124,24.480263,3806.9604};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5063;
+					type="block_dirt";
+					atlOffset=24.92552;
+				};
+				class Item386
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.7935,26.582872,3786.5474};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5064;
+					type="block_dirt";
+					atlOffset=27.02813;
+				};
+				class Item387
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.9189,27.751547,3785.1294};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5065;
+					type="block_dirt";
+					atlOffset=28.196804;
+				};
+				class Item388
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.3994,29.174131,3776.5027};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5066;
+					type="block_dirt";
+					atlOffset=29.619389;
+				};
+				class Item389
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.2671,24.526321,3805.4155};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5070;
+					type="block_dirt";
+					atlOffset=24.971579;
+				};
+				class Item390
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.6147,24.587566,3805.7419};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5071;
+					type="block_dirt";
+					atlOffset=25.032824;
+				};
+				class Item391
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.8574,24.644848,3816.2922};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5072;
+					type="block_dirt";
+					atlOffset=25.090105;
+				};
+				class Item392
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.5103,24.583603,3815.9658};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5073;
+					type="block_dirt";
+					atlOffset=1.4395123;
+				};
+				class Item393
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.1216,24.742764,3827.1394};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5074;
+					type="block_dirt";
+					atlOffset=25.188021;
+				};
+				class Item394
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.7744,24.681519,3826.8118};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5075;
+					type="block_dirt";
+					atlOffset=0.10649872;
+				};
+				class Item395
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.3638,24.800045,3837.6892};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5076;
+					type="block_dirt";
+					atlOffset=25.245302;
+				};
+				class Item396
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.0166,24.7388,3837.3623};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5077;
+					type="block_dirt";
+					atlOffset=25.184057;
+				};
+				class Item397
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.7744,20.59342,3795.5657};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5085;
+					type="block_dirt";
+					atlOffset=0.16505051;
+				};
+				class Item398
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4335.5337,20.666418,3796.8438};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5103;
+					type="block_dirt";
+					atlOffset=21.111675;
+				};
+				class Item399
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4387.7646,20.541004,3795.2397};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5104;
+					type="block_dirt";
+					atlOffset=20.986261;
+				};
+				class Item400
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.7397,24.752556,3858.7297};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5115;
+					type="block_dirt";
+					atlOffset=3.5775528;
+				};
+				class Item401
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.4961,24.695272,3848.1804};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5116;
+					type="block_dirt";
+					atlOffset=25.14053;
+				};
+				class Item402
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.8447,21.715523,3848.5054};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5117;
+					type="block_dirt";
+					atlOffset=0.15631294;
+				};
+				class Item403
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.0869,21.516628,3859.0564};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5118;
+					type="block_dirt";
+					atlOffset=21.961885;
+				};
+				class Item404
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.5723,21.46217,3848.9446};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5119;
+					type="block_dirt";
+					atlOffset=21.907427;
+				};
+				class Item405
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.8154,21.317677,3859.4939};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5120;
+					type="block_dirt";
+					atlOffset=0.041875839;
+				};
+				class Item406
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.1626,21.098587,3859.8213};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5121;
+					type="block_dirt";
+					atlOffset=1.2152309;
+				};
+				class Item407
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.9199,21.244236,3849.2703};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5122;
+					type="block_dirt";
+					atlOffset=21.689493;
+				};
+				class Item408
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.3535,24.525043,3849.7249};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5123;
+					type="block_dirt";
+					atlOffset=0.033103943;
+				};
+				class Item409
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.5967,24.582327,3860.2754};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5124;
+					type="block_dirt";
+					atlOffset=5.5312977;
+				};
+				class Item410
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.4658,24.740578,3879.8818};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5125;
+					type="block_dirt";
+					atlOffset=0.64720535;
+				};
+				class Item411
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.6475,24.764587,3870.4243};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5126;
+					type="block_dirt";
+					atlOffset=0.93825912;
+				};
+				class Item412
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.2993,24.703342,3870.0977};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5127;
+					type="block_dirt";
+					atlOffset=0.35715866;
+				};
+				class Item413
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.8892,24.821871,3880.9734};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5128;
+					type="block_dirt";
+					atlOffset=0.21595764;
+				};
+				class Item414
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.543,24.760626,3880.6477};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5129;
+					type="block_dirt";
+					atlOffset=0.19873238;
+				};
+				class Item415
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.082,24.513067,3870.8767};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5130;
+					type="block_dirt";
+					atlOffset=1.92206;
+				};
+				class Item416
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.3237,24.570351,3881.4282};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5131;
+					type="block_dirt";
+					atlOffset=0.28997803;
+				};
+				class Item417
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.5718,24.744541,3869.6584};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5132;
+					type="block_dirt";
+					atlOffset=2.6480122;
+				};
+				class Item418
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.2246,24.683296,3869.3333};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5133;
+					type="block_dirt";
+					atlOffset=1.0434589;
+				};
+				class Item419
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.8149,24.801823,3880.2095};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5134;
+					type="block_dirt";
+					atlOffset=0.039405823;
+				};
+				class Item420
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.1504,24.065325,3901.2029};
+						angles[]={0.098437816,3.194973,0.09389969};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5135;
+					type="block_dirt";
+					atlOffset=24.510582;
+				};
+				class Item421
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.3306,24.654465,3891.7429};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5136;
+					type="block_dirt";
+					atlOffset=25.099722;
+				};
+				class Item422
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.9839,24.59322,3891.4167};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5137;
+					type="block_dirt";
+					atlOffset=25.038477;
+				};
+				class Item423
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.5742,24.711746,3902.2944};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5138;
+					type="block_dirt";
+					atlOffset=25.157003;
+				};
+				class Item424
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.2256,24.650501,3901.9675};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5139;
+					type="block_dirt";
+					atlOffset=25.095758;
+				};
+				class Item425
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4348.7646,24.402943,3892.197};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5140;
+					type="block_dirt";
+					atlOffset=24.8482;
+				};
+				class Item426
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.0078,24.708076,3902.7471};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5141;
+					type="block_dirt";
+					atlOffset=25.153334;
+				};
+				class Item427
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.2559,24.634417,3890.978};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5142;
+					type="block_dirt";
+					atlOffset=25.079674;
+				};
+				class Item428
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.9082,24.912964,3890.6526};
+						angles[]={0.030687571,3.1792591,0.090161987};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5143;
+					type="block_dirt";
+					atlOffset=0.4238739;
+				};
+				class Item429
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.499,24.6917,3901.5291};
+						angles[]={0,3.179239,6.1832643};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5144;
+					type="block_dirt";
+					atlOffset=25.136957;
+				};
+				class Item430
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4335.4707,28.626719,3806.3804};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5150;
+					type="block_dirt";
+					atlOffset=29.071976;
+				};
+				class Item431
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4398.1123,30.247324,3804.4751};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5160;
+					type="block_dirt";
+					atlOffset=30.692581;
+				};
+				class Item432
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4398.502,20.651815,3794.9319};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5161;
+					type="block_dirt";
+					atlOffset=21.097073;
+				};
+				class Item433
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4398.0361,29.553728,3784.8723};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5162;
+					type="block_dirt";
+					atlOffset=29.998985;
+				};
+				class Item434
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4388.2451,29.417498,3785.0784};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5163;
+					type="block_dirt";
+					atlOffset=29.862755;
+				};
+				class Item435
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.6709,28.139894,3775.301};
+						angles[]={0,3.3708794,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5164;
+					type="block_dirt";
+					atlOffset=28.585152;
+				};
+				class Item436
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4381.1187,23.405735,3912.0471};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5172;
+					type="block_dirt";
+					atlOffset=23.850992;
+				};
+				class Item437
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4334.9873,28.557714,3786.3586};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5175;
+					type="block_dirt";
+					atlOffset=29.002972;
+				};
+				class Item438
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4342.1064,26.915689,3786.8066};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5176;
+					type="block_dirt";
+					atlOffset=27.360947;
+				};
+				class Item439
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.6401,23.451279,3911.7197};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5236;
+					type="block_dirt";
+					atlOffset=23.896536;
+				};
+				class Item440
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4390.9521,23.409527,3921.6711};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5237;
+					type="block_dirt";
+					atlOffset=23.854784;
+				};
+				class Item441
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.812,23.485176,3912.814};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5249;
+					type="block_dirt";
+					atlOffset=0.060174942;
+				};
+				class Item442
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.3931,23.536236,3913.3242};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5250;
+					type="block_dirt";
+					atlOffset=0.15405083;
+				};
+				class Item443
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.0029,20.768812,3922.7747};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5251;
+					type="block_dirt";
+					atlOffset=21.214069;
+				};
+				class Item444
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4382.0898,27.831228,3922.5217};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5252;
+					type="block_dirt";
+					atlOffset=28.276485;
+				};
+				class Item445
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.4961,23.473297,3912.3032};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5260;
+					type="block_dirt";
+					atlOffset=23.918554;
+				};
+				class Item446
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.5229,23.591454,3922.823};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5385;
+					type="block_dirt";
+					atlOffset=24.036711;
+				};
+				class Item447
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.8477,23.657349,3933.071};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5386;
+					type="block_dirt";
+					atlOffset=24.102606;
+				};
+				class Item448
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.9473,23.5569,3943.7756};
+						angles[]={0,3.0349879,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5397;
+					type="block_dirt";
+					atlOffset=24.002157;
+				};
+				class Item449
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4358.8496,23.343826,3954.2063};
+						angles[]={0,3.0349879,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5398;
+					type="block_dirt";
+					atlOffset=23.789083;
+				};
+				class Item450
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4351.5952,29.923899,3936.239};
+						angles[]={0,3.0349879,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5403;
+					type="block_dirt";
+					atlOffset=30.369156;
+				};
+				class Item451
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.9102,32.90844,3946.4451};
+						angles[]={0,2.9479723,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5404;
+					type="block_dirt";
+					atlOffset=33.353699;
+				};
+				class Item452
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.6191,32.875801,3956.2625};
+						angles[]={0,2.8721113,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5405;
+					type="block_dirt";
+					atlOffset=33.32106;
+				};
+				class Item453
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.1387,33.296196,3945.5769};
+						angles[]={0,3.0349879,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5406;
+					type="block_dirt";
+					atlOffset=33.741455;
+				};
+				class Item454
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.834,33.070801,3955.679};
+						angles[]={0,3.0349879,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5407;
+					type="block_dirt";
+					atlOffset=33.51606;
+				};
+				class Item455
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.7109,33.285873,3965.0256};
+						angles[]={0,3.1990166,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5409;
+					type="block_dirt";
+					atlOffset=33.731133;
+				};
+				class Item456
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.897,20.476458,3785.1392};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5573;
+					type="block_dirt";
+					atlOffset=20.921715;
+				};
+				class Item457
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.9419,20.480024,3776.3533};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5574;
+					type="block_dirt";
+					atlOffset=0.10526466;
+				};
+				class Item458
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.2266,29.308374,3776.3044};
+						angles[]={0,2.9174912,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f\dominants\castle\castle_01_step_f.p3d""]]],[""class"",""BlockDirt""]]}";
+					};
+					id=5575;
+					type="block_dirt";
+					atlOffset=29.753632;
+				};
+				class Item459
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.6816,23.552622,3923.8606};
+						angles[]={0,3.1792321,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlockDirt""]]}";
+					};
+					id=5591;
+					type="block_dirt";
+					atlOffset=23.997879;
+				};
+				class Item460
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.2515,23.710804,3845.8142};
+						angles[]={6.278543,3.1774068,0.0053232545};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5445;
+					type="Land_BridgeSea_01_pillar_F";
+				};
+				class Item461
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.3398,28.12608,3842.2129};
+						angles[]={0.1108549,3.1774087,0.0053158412};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5446;
+					type="Land_BridgeWooden_01_pillar_F";
+					atlOffset=0.80846977;
+				};
+				class Item462
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4378.2568,40.090004,3841.7571};
+						angles[]={2.9538589,3.0980306,6.2734036};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5447;
+					type="Land_BridgeWooden_01_pillar_F";
+					atlOffset=12.760382;
+				};
+				class Item463
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.0361,32.334019,3865.4805};
+						angles[]={0.1108549,3.1774087,0.0053158412};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5461;
+					type="Land_BridgeWooden_01_pillar_F";
+					atlOffset=5.0379562;
+				};
+				class Item464
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4355.9531,44.544098,3866.2124};
+						angles[]={3.1599984,3.0980306,6.2734036};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5462;
+					type="Land_BridgeWooden_01_pillar_F";
+					atlOffset=9.1247597;
+				};
+				class Item465
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.7261,34.416477,3897.0112};
+						angles[]={3.2967257,4.8178663,1.5104069};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5611;
+					type="Land_BridgeWooden_01_pillar_F";
+					atlOffset=2.3396301;
+				};
+				class Item466
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.4248,27.927181,3785.0754};
+						angles[]={0,1.7152834,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""DeliveryPipe""],[""mark"",""pipena""]]}";
+					};
+					id=5361;
+					type="CUP_A2_concoutlet_ep1";
+					atlOffset=0.77805328;
+				};
+				class Item467
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4366.1621,30.941284,3922.1184};
+						angles[]={0,4.8225503,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""DeliveryPipe""],[""mark"",""pipeiz""]]}";
+					};
+					id=5363;
+					type="CUP_A2_concoutlet_ep1";
+					atlOffset=4.5928116;
+				};
+				class Item468
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.3164,22.081156,3954.9636};
+						angles[]={0,2.5593212,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""code_onInit"",""mem """"beginupdategenerator"""" docall""],[""class"",""PowerGenerator""],[""edConnected"",[""LampWall G:6wxI7lNcRxI"",""LampWall G:6wxI7lNcRxI (1)"",""LampWall G:6wxI7lNcRxI (2)"",""LampWall G:6wxI7lNcRxI (3)"",""PowerSwitcher G:IAVU97bsjzA"",""coniz""]],[""mark"",""geniz""]]}";
+					};
+					id=5316;
+					type="controlpanel";
+					atlOffset=16.417;
+				};
+				class Item469
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4376.665,22.081154,3756.4409};
+						angles[]={0,0.32708237,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""code_onInit"",""mem """"beginupdategenerator"""" docall""],[""class"",""PowerGenerator""],[""edConnected"",[""LampWall G:6wxI7lNcRxI (7)"",""LampWall G:6wxI7lNcRxI (5)"",""LampWall G:6wxI7lNcRxI (4)"",""LampWall G:6wxI7lNcRxI (6)"",""LampWall G:6wxI7lNcRxI (10)"",""LampWall G:6wxI7lNcRxI (8)"",""LampWall G:6wxI7lNcRxI (9)"",""PowerSwitcherBox G:x/eKNNs5Wj4"",""conna""]],[""mark"",""genna""]]}";
+					};
+					id=5335;
+					type="controlpanel";
+					atlOffset=16.416998;
+				};
+				class Item470
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4339.0322,22.081156,3875.0952};
+						angles[]={0,2.5593212,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""code_onInit"",""mem """"beginupdategenerator"""" docall""],[""class"",""PowerGenerator""],[""edConnected"",[""arealight""]],[""mark"",""geniz (1)""]]}";
+					};
+					id=5373;
+					type="controlpanel";
+					atlOffset=16.417;
+				};
+				class Item471
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.7075,25.738867,3795.0276};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5216;
+					type="gryazyuka3";
+					atlOffset=0.45905876;
+				};
+				class Item472
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.3086,25.683186,3799.5415};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5217;
+					type="gryazyuka3";
+					atlOffset=20.892914;
+				};
+				class Item473
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.8164,28.1891,3911.1072};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5298;
+					type="gryazyuka3";
+					atlOffset=23.398829;
+				};
+				class Item474
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.6948,28.331291,3912.3804};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5299;
+					type="gryazyuka3";
+					atlOffset=23.541019;
+				};
+				class Item475
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.626,28.548134,3949.0559};
+						angles[]={6.279129,1.4878861,6.2777619};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5425;
+					type="gryazyuka3";
+					atlOffset=0.084209442;
+				};
+				class Item476
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4353.1045,28.510136,3956.7922};
+						angles[]={0.0045637442,0.10666807,6.2781782};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5426;
+					type="gryazyuka3";
+					atlOffset=23.719864;
+				};
+				class Item477
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.0244,28.709412,3905.0479};
+						angles[]={0.17203426,0.64268917,0.15613636};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5480;
+					type="gryazyuka3";
+					atlOffset=23.91914;
+				};
+				class Item478
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4398.5679,26.054035,3799.4285};
+						angles[]={6.0745473,1.6543392,6.2785087};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5553;
+					type="gryazyuka3";
+					atlOffset=0.072881699;
+				};
+				class Item479
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4392.4385,25.769112,3798.6306};
+						angles[]={0,5.9201093,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5555;
+					type="gryazyuka3";
+					atlOffset=20.97884;
+				};
+				class Item480
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4385.2954,25.864557,3800.5764};
+						angles[]={0,4.3753848,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka3.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5556;
+					type="gryazyuka3";
+					atlOffset=0.081495285;
+				};
+				class Item481
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.1895,25.69072,3794.7205};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",2],[""class"",""IStruct""]]}";
+					};
+					id=5215;
+					type="gryazyuka4";
+					atlOffset=20.900448;
+				};
+				class Item482
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4353.917,28.454163,3918.1135};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5295;
+					type="gryazyuka4";
+					atlOffset=23.663891;
+				};
+				class Item483
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.4131,28.390255,3913.4773};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5296;
+					type="gryazyuka4";
+					atlOffset=23.599983;
+				};
+				class Item484
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.8062,28.546719,3913.3796};
+						angles[]={0.0013671637,0.64246511,6.2765484};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5297;
+					type="gryazyuka4";
+					atlOffset=23.756447;
+				};
+				class Item485
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.5225,28.535803,3928.6843};
+						angles[]={0.0028856201,0.40583694,6.2770586};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5421;
+					type="gryazyuka4";
+					atlOffset=23.745531;
+				};
+				class Item486
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.9146,28.813467,3923.2986};
+						angles[]={0.0050938129,6.2778144,6.2787251};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5422;
+					type="gryazyuka4";
+					atlOffset=24.023195;
+				};
+				class Item487
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.0312,28.99231,3936.2068};
+						angles[]={0.0049544368,0.025325974,6.2785697};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5423;
+					type="gryazyuka4";
+					atlOffset=24.202038;
+				};
+				class Item488
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.4194,29.563704,3960.6335};
+						angles[]={6.0939512,6.1280704,0.10370257};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5424;
+					type="gryazyuka4";
+					atlOffset=0.18411064;
+				};
+				class Item489
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.9424,29.497952,3868.0435};
+						angles[]={0.14280897,1.4549928,6.2776332};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5490;
+					type="gryazyuka4";
+					atlOffset=2.5083389;
+				};
+				class Item490
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4383.2471,27.515987,3843.801};
+						angles[]={0.30436304,0.78573596,0.47042736};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""rdir"",true],[""rpos"",1],[""class"",""IStruct""]]}";
+					};
+					id=5507;
+					type="gryazyuka4";
+					atlOffset=0.46268272;
+				};
+				class Item491
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4347.8647,25.761787,3791.9575};
+						angles[]={6.2808914,1.191411,6.2768149};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5562;
+					type="gryazyuka4";
+					atlOffset=20.971516;
+				};
+				class Item492
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4341.8281,25.831839,3791.3459};
+						angles[]={6.277781,1.7707592,6.2791119};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml_shabut\nvprops\gryazyuka4.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5563;
+					type="gryazyuka4";
+					atlOffset=21.041567;
+				};
+				class Item493
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.6299,30.49398,3876.1841};
+						angles[]={6.1678405,0.63749403,0.085920855};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures_e\housec\house_c_1_ruins_ep1.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5151;
+					type="CUP_A2_house_c_1_ruins_ep1";
+					atlOffset=24.619175;
+				};
+				class Item494
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4353.2227,25.990746,3848.334};
+						angles[]={0,0.052855663,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures_e\housek\house_k_3_ruins_ep1.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5153;
+					type="CUP_A2_house_k_3_ruins_ep1";
+					atlOffset=2.5581589;
+				};
+				class Item495
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4380.2949,27.405537,3859.4397};
+						angles[]={0,1.6378051,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures_e\housek\house_k_5_ruins_ep1.p3d""]]],[""class"",""Decor""]]}";
+					};
+					id=5152;
+					type="CUP_A2_house_k_5_ruins_ep1";
+					atlOffset=1.6832905;
+				};
+				class Item496
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.1982,32.599106,3914.5984};
+						angles[]={6.2811437,0.048771385,0.0089525981};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\buildings2\ind_cementworks\ind_expedice\ind_expedice_2_ruins.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5432;
+					type="CUP_A2_ind_expedice_2_ruins";
+					atlOffset=23.771194;
+				};
+				class Item497
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4401.8691,29.506701,3794.4795};
+						angles[]={6.2786131,1.5926284,6.2782359};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5387;
+					type="Land_l_02_alex_vorota_custom_1_2";
+					atlOffset=20.505613;
+				};
+				class Item498
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4331.9609,29.671906,3796.5249};
+						angles[]={6.2786131,1.5926284,6.2782359};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5388;
+					type="Land_l_02_alex_vorota_custom_1_2";
+					atlOffset=20.670818;
+				};
+				class Item499
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.1162,33.764084,3969.4094};
+						angles[]={6.2777224,3.0456345,0.0039618975};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5401;
+					type="Land_l_02_alex_vorota_custom_1_2";
+					atlOffset=24.762997;
+				};
+				class Item500
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.4287,29.406254,3771.5242};
+						angles[]={6.2778454,3.0765166,0.004131868};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5572;
+					type="Land_l_02_alex_vorota_custom_1_2";
+					atlOffset=20.405167;
+				};
+				class Item501
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.2676,31.654846,3923.9641};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI""]]}";
+					};
+					id=5317;
+					type="Lamp_stena";
+					atlOffset=1.8757973;
+				};
+				class Item502
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4373.0674,31.657284,3923.6262};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (1)""]]}";
+					};
+					id=5318;
+					type="Lamp_stena";
+					atlOffset=1.8782349;
+				};
+				class Item503
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4375.333,31.655453,3919.842};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (2)""]]}";
+					};
+					id=5319;
+					type="Lamp_stena";
+					atlOffset=1.8764038;
+				};
+				class Item504
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.3833,31.6576,3920.0452};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (3)""]]}";
+					};
+					id=5320;
+					type="Lamp_stena";
+					atlOffset=1.8785515;
+				};
+				class Item505
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.623,29.051596,3782.8965};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (4)""]]}";
+					};
+					id=5336;
+					type="Lamp_stena";
+					atlOffset=1.8624706;
+				};
+				class Item506
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.7417,29.034737,3784.7214};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (5)""]]}";
+					};
+					id=5337;
+					type="Lamp_stena";
+					atlOffset=1.8833504;
+				};
+				class Item507
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4356.8477,29.056673,3789.6396};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (6)""]]}";
+					};
+					id=5338;
+					type="Lamp_stena";
+					atlOffset=1.9052868;
+				};
+				class Item508
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.1455,29.039165,3788.3403};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (7)""]]}";
+					};
+					id=5339;
+					type="Lamp_stena";
+					atlOffset=1.8877792;
+				};
+				class Item509
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.5508,30.125027,3799.8765};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (8)""]]}";
+					};
+					id=5340;
+					type="Lamp_stena";
+					atlOffset=2.2401371;
+				};
+				class Item510
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.4004,33.557259,3795.6448};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (9)""]]}";
+					};
+					id=5341;
+					type="Lamp_stena";
+					atlOffset=4.0572186;
+				};
+				class Item511
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4364.8438,28.887272,3796.0154};
+						angles[]={1.5888988,1.5852898,0.92825949};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""edreqpower"",0]]],[""class"",""LampWall""],[""mark"",""LampWall G:6wxI7lNcRxI (10)""]]}";
+					};
+					id=5342;
+					type="Lamp_stena";
+					atlOffset=2.0818901;
+				};
+				class Item512
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.4619,29.145121,3927.281};
+						angles[]={0,6.2788725,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_object_new\model_24\opengate.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5390;
+					type="opengate";
+					atlOffset=20.53487;
+				};
+				class Item513
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.4507,28.861727,3924.5906};
+						angles[]={0,0.049225617,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ml\ml_object_new\model_24\opengate.p3d""]]],[""class"",""IStruct""]]}";
+					};
+					id=5391;
+					type="opengate";
+					atlOffset=20.251476;
+				};
+				class Item514
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.0645,27.985516,3784.5234};
+						angles[]={0,1.6718212,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""pipeside"",""ROkopvoComNA""]]],[""code_onInit"",""mem """"linkpipe"""", mem """"pipena"""" getref docall""],[""class"",""MerchantConsoleOkopovo""],[""mark"",""conna""]]}";
+					};
+					id=5360;
+					type="panelka";
+					atlOffset=1.9073486e-06;
+				};
+				class Item515
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.9375,30.677994,3922.2209};
+						angles[]={0,0.085647367,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""pipeside"",""ROkopvoComIZ""]]],[""code_onInit"",""mem """"linkpipe"""", mem """"pipeiz"""" getref docall""],[""class"",""MerchantConsoleOkopovo""],[""mark"",""coniz""]]}";
+					};
+					id=5362;
+					type="panelka";
+					atlOffset=0.84228325;
+				};
+				class Item516
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.6655,30.730976,3810.0217};
+						angles[]={0,4.2728658,0};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5592;
+					type="patroni_indabox";
+					atlOffset=0.00070571899;
+				};
+				class Item517
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4374.4004,30.726109,3810.0959};
+						angles[]={0,4.7782278,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5594;
+					type="patroni_indabox";
+					atlOffset=0.4954567;
+				};
+				class Item518
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.3672,32.072098,3813.0823};
+						angles[]={0,4.8480163,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5595;
+					type="patroni_indabox";
+					atlOffset=0.35152626;
+				};
+				class Item519
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.3203,32.720734,3812.7781};
+						angles[]={0,4.8628063,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5596;
+					type="patroni_indabox";
+					atlOffset=0.9975338;
+				};
+				class Item520
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.7041,32.720734,3812.29};
+						angles[]={0,4.8732595,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5597;
+					type="patroni_indabox";
+					atlOffset=0.99508667;
+				};
+				class Item521
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.1318,31.369759,3824.3596};
+						angles[]={0,4.6844931,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5598;
+					type="patroni_indabox";
+					atlOffset=0.93849564;
+				};
+				class Item522
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.8174,31.34539,3823.875};
+						angles[]={0,4.7843237,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5599;
+					type="patroni_indabox";
+					atlOffset=0.9215641;
+				};
+				class Item523
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.0596,31.359043,3823.8794};
+						angles[]={0,0.014942671,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5600;
+					type="patroni_indabox";
+					atlOffset=0.92664337;
+				};
+				class Item524
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.4746,33.483559,3906.1101};
+						angles[]={0,5.3861294,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5601;
+					type="patroni_indabox";
+					atlOffset=0.93833542;
+				};
+				class Item525
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4371.3101,33.468987,3906.0989};
+						angles[]={0,5.6672449,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5602;
+					type="patroni_indabox";
+					atlOffset=0.93938446;
+				};
+				class Item526
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.7412,30.833336,3903.5693};
+						angles[]={0,6.2233977,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5603;
+					type="patroni_indabox";
+					atlOffset=0.5438118;
+				};
+				class Item527
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.7964,30.834055,3904.6094};
+						angles[]={0,4.7842226,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5604;
+					type="patroni_indabox";
+					atlOffset=0.54212952;
+				};
+				class Item528
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.8066,30.844978,3904.2354};
+						angles[]={0,0.058242455,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5605;
+					type="patroni_indabox";
+					atlOffset=0.54567719;
+				};
+				class Item529
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.7471,30.470495,3901.657};
+						angles[]={0,0.14314219,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""AmmoBoxRifle""]]}";
+					};
+					id=5606;
+					type="patroni_indabox";
+					atlOffset=0.11598015;
+				};
+				class Item530
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4360.5488,32.657234,3953.9441};
+						angles[]={0,2.8852968,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlackSmallStove""]]}";
+					};
+					id=5569;
+					type="pechechkas";
+					atlOffset=23.645979;
+				};
+				class Item531
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4379.0693,29.933655,3778.9304};
+						angles[]={0,0.105917,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""BlackSmallStove""]]}";
+					};
+					id=5586;
+					type="pechechkas";
+					atlOffset=20.9224;
+				};
+				class Item532
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.0273,30.062496,3954.2};
+						angles[]={0,3.0766082,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""MeatGrinder""]]}";
+					};
+					id=5571;
+					type="press";
+					atlOffset=0.6692543;
+				};
+				class Item533
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4376.1245,27.218756,3778.4238};
+						angles[]={0,0.17624366,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""MeatGrinder""]]}";
+					};
+					id=5588;
+					type="press";
+					atlOffset=0.66377258;
+				};
+				class Item534
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.373,39.488266,3960.8826};
+						angles[]={3.1416185,3.203599,1.0828965e-06};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures\rail\rail_misc\rail_najazdovarampa.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5399;
+					type="CUP_A2_rail_najazdovarampa";
+					atlOffset=9.5890541;
+				};
+				class Item535
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4350.4854,30.554276,3970.4875};
+						angles[]={1.5707852,3.13308,4.8124356};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures\rail\rail_misc\rail_najazdovarampa.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5400;
+					type="CUP_A2_rail_najazdovarampa";
+					atlOffset=0.36049843;
+				};
+				class Item536
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4357.1558,28.867727,3978.8611};
+						angles[]={0,6.1515884,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures\rail\rail_misc\rail_najazdovarampa.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5402;
+					type="CUP_A2_rail_najazdovarampa";
+					atlOffset=23.91766;
+				};
+				class Item537
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.2178,30.038788,3972.1672};
+						angles[]={0,4.7005892,1.5707964};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures\rail\rail_misc\rail_najazdovarampa.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5408;
+					type="CUP_A2_rail_najazdovarampa";
+					atlOffset=25.08872;
+				};
+				class Item538
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4377.542,33.621971,3761.2158};
+						angles[]={3.1416185,3.203599,1.0828965e-06};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="call{{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""model"",""ca\structures\rail\rail_misc\rail_najazdovarampa.p3d""]]],[""class"",""Decor""]]}}";
+					};
+					id=5576;
+					type="CUP_A2_rail_najazdovarampa";
+					atlOffset=28.671902;
+				};
+				class Item539
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4372.5752,31.236595,3908.655};
+						angles[]={0,1.7300156,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""PowerSwitcher""],[""edConnected"",[""StreetLampEnabled G:BLsGN+DuBak"",""StreetLampEnabled G:BLsGN+DuBak (2)"",""StreetLampEnabled G:BLsGN+DuBak (1)"",""StreetLampEnabled G:BLsGN+DuBak (3)"",""StreetLampEnabled G:BLsGN+DuBak (4)""]],[""mark"",""PowerSwitcher G:IAVU97bsjzA""]]}";
+					};
+					id=5322;
+					type="rubilnik_4";
+					atlOffset=1.6885891;
+				};
+				class Item540
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.3223,32.984444,3796.7512};
+						angles[]={0,0.0079530207,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""PowerSwitcherBox""],[""edConnected"",[""StreetLampEnabled G:BLsGN+DuBak (7)"",""StreetLampEnabled G:BLsGN+DuBak (6)"",""StreetLampEnabled G:BLsGN+DuBak (5)"",""StreetLampEnabled G:BLsGN+DuBak (8)"",""StreetLampEnabled G:BLsGN+DuBak (9)""]],[""mark"",""PowerSwitcherBox G:x/eKNNs5Wj4""]]}";
+					};
+					id=5343;
+					type="rubilnik_5";
+					atlOffset=0.74844551;
+				};
+				class Item541
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4338.7925,21.954731,3870.449};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""PowerSwitcherBox""],[""edConnected"",[""StreetLampEnabled G:BLsGN+DuBak (10)"",""StreetLampEnabled G:BLsGN+DuBak (11)"",""StreetLampEnabled G:BLsGN+DuBak (12)"",""StreetLampEnabled G:BLsGN+DuBak (13)"",""StreetLampEnabled G:BLsGN+DuBak (14)"",""StreetLampEnabled G:BLsGN+DuBak (15)""]],[""mark"",""arealight""]]}";
+					};
+					id=5374;
+					type="rubilnik_5";
+					atlOffset=16.417;
+				};
+				class Item542
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.7651,31.426483,3904.0342};
+						angles[]={6.2804179,0.64248174,6.2746987};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5332;
+					type="svecha";
+					atlOffset=1.1333866;
+				};
+				class Item543
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.7974,31.432053,3904.3484};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5333;
+					type="svecha";
+					atlOffset=1.1298676;
+				};
+				class Item544
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.1694,34.167202,3908.782};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5334;
+					type="svecha";
+					atlOffset=1.6095238;
+				};
+				class Item545
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4352.6709,31.363014,3824.3657};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5354;
+					type="svecha";
+					atlOffset=0.93285179;
+				};
+				class Item546
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.7852,28.013159,3785.292};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5359;
+					type="svecha";
+					atlOffset=1.9073486e-06;
+				};
+				class Item547
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4368.9575,30.69976,3921.5159};
+						angles[]={0,3.7756259,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5367;
+					type="svecha";
+					atlOffset=0.83699226;
+				};
+				class Item548
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4389.8496,32.711578,3813.083};
+						angles[]={0.0013671642,0.64246511,6.2765484};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5470;
+					type="svecha";
+					atlOffset=0.99038124;
+				};
+				class Item549
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4346.6792,30.473309,3901.8567};
+						angles[]={0,0.64246511,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5471;
+					type="svecha";
+					atlOffset=0.11612129;
+				};
+				class Item550
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4363.7935,31.78241,3797.0505};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5565;
+					type="svecha";
+				};
+				class Item551
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4362.2705,27.968609,3800.2681};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					flags=4;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5566;
+					type="svecha";
+				};
+				class Item552
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.6553,32.966751,3911.0559};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5567;
+					type="svecha";
+					atlOffset=3.8698521;
+				};
+				class Item553
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4370.4492,33.446068,3905.7327};
+						angles[]={0,1.3424884,0};
+					};
+					side="Empty";
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""Candle""]]}";
+					};
+					id=5568;
+					type="svecha";
+					atlOffset=0.90767288;
+				};
+				class Item554
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4359.7964,28.19138,3784.7131};
+						angles[]={0,0.64245772,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""nacmd""]]],[""class"",""SpawnPoint""]]}";
+					};
+					id=5308;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=0.83743095;
+				};
+				class Item555
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4372.8965,30.812878,3923.8303};
+						angles[]={0,1.5760493,0};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""izcmd""]]],[""class"",""SpawnPoint""]]}";
+					};
+					id=5309;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=3.4626865;
+				};
+				class Item556
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4361.811,28.971416,3785.0132};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""nadocs""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5310;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=0.77145386;
+				};
+				class Item557
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4369.9346,31.681122,3921.593};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""izdocs""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5311;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=0.0057201385;
+				};
+				class Item558
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4349.7637,30.074995,3924.3977};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""izbase""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5312;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=24.025995;
+				};
+				class Item559
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4391.5806,30.003036,3921.2932};
+					};
+					side="Empty";
+					flags=5;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""izbase""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5313;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=0.0087242126;
+				};
+				class Item560
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4394.0781,27.173069,3794.8262};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""nabase""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5314;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=0.43916893;
+				};
+				class Item561
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4337.374,27.163898,3796.6797};
+					};
+					side="Empty";
+					flags=1;
+					class Attributes
+					{
+						init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[[""spawnpointname"",""nabase""]]],[""class"",""CollectionSpawnPoint""]]}";
+					};
+					id=5315;
+					type="VR_3DSelector_01_default_F";
+					atlOffset=21.114899;
+				};
+				class Item562
+				{
+					dataType="Group";
+					side="West";
+					class Entities
+					{
+						items=1;
+						class Item0
+						{
+							dataType="Object";
+							class PositionInfo
+							{
+								position[]={4390.2471,30.055447,3895.3374};
+								angles[]={0,3.3126612,0};
+							};
+							side="West";
+							flags=7;
+							class Attributes
+							{
+							};
+							id=5274;
+							type="B_Soldier_GL_F";
+							atlOffset=0.065010071;
+						};
+					};
+					class Attributes
+					{
+					};
+					id=5273;
+					atlOffset=0.065010071;
+				};
+			};
+			id=5615;
+			atlOffset=1.3798637;
+		};
+		class Item16
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4078.1494,14.033121,3707.3262};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+						name="debug_mob_gen_48_106_107_55_48_73_100_108_78_99_77";
+						stance="Middle";
+					};
+					id=5761;
+					type="B_Survivor_F";
+					atlOffset=0.41082287;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=5760;
+			atlOffset=0.41082287;
+		};
+		class Item17
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4111.8501,14.033121,3882.7737};
+						angles[]={0,3.1415992,0};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+						name="debug_mob_gen_48_106_107_55_48_73_100_108_78_99_78";
+						stance="Middle";
+					};
+					id=5935;
+					type="B_Survivor_F";
+					atlOffset=0.41081429;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=5934;
+			atlOffset=0.41081429;
+		};
+		class Item18
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4095,16.278397,3795};
+				angles[]={0,1.5707963,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""ConcreteSewageSegment""]]}";
+			};
+			id=6034;
+			type="betondarkone";
+			atlOffset=10;
+		};
+		class Item19
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4095,16.430027,3710};
+				angles[]={6.2762542,0,6.2775226};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""SmallClothShelter""]]}";
+			};
+			id=6066;
+			type="Land_ClothShelter_01_F";
+			atlOffset=10;
+		};
+		class Item20
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4095,15.828428,3880};
+				angles[]={0,3.1415992,0};
+			};
+			side="Empty";
+			flags=1;
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""WoodenToiletSmall""]]}";
+			};
+			id=6067;
+			type="sartir_kabinka";
+			atlOffset=10;
+		};
+		class Item21
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4081.6074,12.532666,3742.48};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+						name="debug_mob_gen_83_65_73_48_109_102_70_48_83_84_52";
+					};
+					id=6078;
+					type="B_Survivor_F";
+					atlOffset=7.5312271;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=6077;
+			atlOffset=7.5312271;
+		};
+		class Item22
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4113.125,13.501439,3758.3};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+						name="debug_mob_gen_78_108_73_107_85_71_98_100_47_118_48";
+					};
+					id=6101;
+					type="B_Survivor_F";
+					atlOffset=8.5;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=6100;
+			atlOffset=8.5;
+		};
+		class Item23
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4129.875,13.51495,3843.5};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6187;
+			type="Land_fort_rampart_EP1";
+			atlOffset=8.375;
+		};
+		class Item24
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4114.5,13.76495,3828.25};
+			};
+			side="Empty";
+			flags=4;
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6188;
+			type="Land_fort_rampart_EP1";
+			atlOffset=0.031255722;
+		};
+		class Item25
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4116.6455,13.530753,3831.3853};
+					};
+					side="West";
+					flags=7;
+					class Attributes
+					{
+						name="debug_mob_gen_56_104_121_118_122_84_112_119_106_84_107";
+					};
+					id=6190;
+					type="B_Survivor_F";
+					atlOffset=0.18593121;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=6189;
+			atlOffset=0.18593121;
+		};
+		class Item26
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4115,13.501439,3830.8};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+						name="debug_mob_gen_74_75_109_106_68_83_111_115_56_116_89";
+					};
+					id=6192;
+					type="B_Survivor_F";
+					atlOffset=0.5950861;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=6191;
+			atlOffset=0.5950861;
+		};
+		class Item27
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4115.625,13.76495,3836.625};
+				angles[]={0,3.1415923,-0};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6195;
+			type="Land_fort_rampart_EP1";
+			atlOffset=0.63703537;
+		};
+		class Item28
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4118.25,13.76495,3839.25};
+				angles[]={0,1.5707963,-0};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6197;
+			type="Land_fort_rampart_EP1";
+			atlOffset=0.62127781;
+		};
+		class Item29
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4135.125,13.659527,3808.6516};
+				angles[]={6.195919,3.1415923,-0};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6207;
+			type="Land_fort_rampart_EP1";
+			atlOffset=8.519577;
+		};
+		class Item30
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4106,13.38995,3843.375};
+			};
+			side="Empty";
+			class Attributes
+			{
+				init="{createHashMapFromArray[[""customProps"",createHashMapFromArray[]],[""class"",""FortRampart""]]}";
+			};
+			id=6213;
+			type="Land_fort_rampart_EP1";
+			atlOffset=8.25;
 		};
 	};
 };
