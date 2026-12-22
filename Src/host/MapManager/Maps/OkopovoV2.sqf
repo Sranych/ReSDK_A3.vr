@@ -130,48 +130,41 @@ go_editor_globalRefs getOrDefault [_m,locationnull];
 ['BlockStone',[3860,4211,36],0,[0,0,1]] call InitDecor; 
 ['BlockStone',[3860,4221,36],0,[0,0,1]] call InitDecor; 
 ['BlockStone',[3860,4231,36],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3710,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3710,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3710,10],90.0002,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3710,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3710,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4120,3710,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4070,3710,10],90,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3740,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3740,8.5],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4075,3750,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3750,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3750,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3750,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4120,3750,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4125,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3765,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3740,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3740,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3740,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4120,3740,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3755,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3755,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4070,3740,10],90,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3755,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4059.5,3743.5,10],45,[0,0,1]] call InitDecor; 
+['BlockDirt',[4110,3755,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3760,8.5],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3765,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4070,3750,10],90,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3765,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4059.5,3753.5,10],45,[0,0,1]] call InitDecor; 
-['BlockDirt',[4110,3765,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3770,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3770,8.5],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4115,3775,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4095,3775,10],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4085,3775,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4075,3775,10],90,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4125,3775,10],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4120,3770,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4120,3760,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3775,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3780.5,8.5],90,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3780,8.5],90,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4115,3795,11],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4095,3795,11],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4085,3795,11],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4075,3795,11],90,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4125,3795,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3795,11],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3790.5,8.5],90,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3790,8.5],90,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4115,3815,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4095,3815,10],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4085,3815,10],0,[0,0,1]] call InitDecor; 
@@ -179,40 +172,33 @@ go_editor_globalRefs getOrDefault [_m,locationnull];
 ['BlockDirt',[4125,3815,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3815,10],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4065,3810,8.5],90,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3880,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3880,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3880,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3880,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3880,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4071,3880,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4120,3880,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3850,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3840,8.5],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4075,3840,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4060,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3825,10],90.0004,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3825,10],90.0004,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4060,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3840,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3835,10],90.0004,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3840,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3835,10],90.0004,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3850,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3835,10],0.000146849,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3840,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3840,10],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4125,3840,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3825,10],0.000146849,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3830,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3830,8.5],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4125,3830,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3820,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4125,3820,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4080,3825,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3820,8.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3740,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4125,3740,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4080,3835,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3830,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3730,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3730,7.5],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4115,3785,11],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4095,3785,11],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4085,3785,11],0,[0,0,1]] call InitDecor; 
@@ -226,30 +212,23 @@ go_editor_globalRefs getOrDefault [_m,locationnull];
 ['BlockDirt',[4125,3805,10],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3805,11],180,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4065,3800,8.5],90,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4125,3730,7.5],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4130,3840,10],270,[0,0,1]] call InitDecor; 
-['BlockDirt',[4130,3830.5,10],270,[0,0,1]] call InitDecor; 
-['BlockDirt',[4135,3820.5,8.5],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3720,7.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4130,3850,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4130,3840.5,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4135,3830.5,8.5],270,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4135,3810.5,8.5],270,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4135,3800.5,10],270,[0,0,1]] call InitDecor; 
-['BlockDirt',[4145,3820.5,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4145,3830.5,10],270,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4145,3810.5,10],270,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4145,3800.5,10],270,[0,0,1]] call InitDecor; 
-['BlockDirt',[4140.5,3830.5,10],270,[0,0,1]] call InitDecor; 
-['BlockDirt',[4065,3760,8.5],0,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4105,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4115,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4125,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4135,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4075,3850,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4140.5,3840.5,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3750,8.5],0,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4095,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4105,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4115,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
@@ -257,19 +236,46 @@ go_editor_globalRefs getOrDefault [_m,locationnull];
 ['BlockDirt',[4135,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4085,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4075,3860,7.5],0.000414507,[0,0,1]] call InitDecor; 
-['BlockDirt',[4095,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4070,3840,10],180,[0,0,1]] call InitDecor; 
-['BlockDirt',[4085,3820,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4135,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3870,7.5],0.000414507,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4070,3850,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3830,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3765,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3765.5,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3765,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3765,10],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3765,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3765,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4125,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4115,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4105,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4095,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4085,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4075,3825,10],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3820,8.5],180,[0,0,1]] call InitDecor; 
+['BlockDirt',[4135.5,3820.5,8.5],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4145,3820.5,8.5],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4065,3770,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4135,3790.5,10],270,[0,0,1]] call InitDecor; 
+['BlockDirt',[4055,3750,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4055,3760,8.5],0,[0,0,1]] call InitDecor; 
+['BlockDirt',[4055,3770,8.5],0,[0,0,1]] call InitDecor; 
 ['BigConcreteFloor',[3847,4060,42.9499,true],[2.85205e-13,-1,-6.52472e-06],[-1,0,-4.37114e-08]] call InitDecor; 
 ['BigConcreteFloor',[3846,4060,28.9501,true],[2.85205e-13,-1,-6.52472e-06],[-1,0,-4.37114e-08]] call InitDecor; 
 ['BigConcreteFloor',[3792,4060,43.9501,true],3.76702e-13,[1,0,1.19249e-08]] call InitDecor; 
 ['BigConcreteFloor',[3793,4060,29.9502,true],3.76702e-13,[1,0,1.19249e-08]] call InitDecor; 
 ['BigGermoGate',[3819.75,4160,30.875],180,[0,0,1]] call InitDecor; 
-_3816_875004103_2500031_00000 = ['IStruct',[3816.88,4103.25,31],155,[0,0,1], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3816_751954103_2280335_00000 = ['IStruct',[3816.75,4103.23,35],155,[0,0,1], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
+['GateCity1',[3816.88,4103.25,31],155,[0,0,1]] call InitStruct; 
+['GateCity1',[3816.75,4103.23,35],155,[0,0,1]] call InitStruct; 
 _3820_375004107_0000045_91955 = ['IStruct',[3820.38,4107,52.333,true],[-1,9.16421e-07,1.19249e-08],[-9.16421e-07,-1,1.19249e-08], {_thisObj setvariable ['model','a3\structures_f_enoch\infrastructure\railways\rail_concreteramp_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3823_732184102_6879929_51381 = ['IStruct',[3823.73,4102.69,36.3392,true],[0.258816,-0.965927,1.77324e-05],[0.408214,0.109396,0.906308], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3825_250004103_1250033_19030 = ['IStruct',[3825.25,4103.12,40.0157,true],[0.258816,-0.965927,1.77324e-05],[0.408214,0.109396,0.906308], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
+['GateCity1',[3823.73,4102.69,36.3392,true],[0.258816,-0.965927,1.77324e-05],[0.408214,0.109396,0.906308]] call InitStruct; 
+['GateCity1',[3825.25,4103.12,40.0157,true],[0.258816,-0.965927,1.77324e-05],[0.408214,0.109396,0.906308]] call InitStruct; 
 ['BigGermoGate',[3815.38,4116.5,30.125],90.0004,[0,0,1]] call InitDecor; 
 ['BigGermoGate',[3927,4147.5,30.7705],180,[0,0,1]] call InitDecor; 
 ['LargeSmoothRock',[3839,4040,14],90,[0,0,1]] call InitDecor; 
@@ -302,8 +308,8 @@ _3825_250004103_1250033_19030 = ['IStruct',[3825.25,4103.12,40.0157,true],[0.258
 ['BigSmoothStone',[3804,4008,29],270,[0,0,1]] call InitDecor; 
 ['BigSmoothStone',[3835,4011,15],270,[0,0,1]] call InitDecor; 
 ['BigSmoothStone',[3836,4008,29],270,[0,0,1]] call InitDecor; 
-_3811_000004071_0000020_10656 = ['IStruct',[3811,4071,20.1066],45,[0,0,1], {_thisObj setvariable ['model','a3\rocks_f\blunt\bluntrock_apart.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3841_000004071_0000019_00000 = ['IStruct',[3841,4071,19],230,[0,0,1], {_thisObj setvariable ['model','a3\rocks_f\blunt\bluntrock_apart.p3d'];}] call InitStruct; // !!! realocated model !!!
+['MediumBrownRock',[3811,4071,20.1066],45,[0,0,1]] call InitDecor; 
+['MediumBrownRock',[3841,4071,19],230,[0,0,1]] call InitDecor; 
 ['ConcreteArch',[3927.5,4182.84,46.0026,true],[-1,1.89012e-06,3.33278e-07],[0,-0.173648,0.984808]] call InitDecor; 
 ['ConcreteArch',[3896.5,4155,31],0,[0,0,1]] call InitDecor; 
 ['ConcreteArch',[3835.88,4155,30.875],0,[0,0,1]] call InitDecor; 
@@ -323,12 +329,12 @@ _3841_000004071_0000019_00000 = ['IStruct',[3841,4071,19],230,[0,0,1], {_thisObj
 ['LargeSmoothRock',[3861,4177.5,40.9196,true],[0.99863,-5.6464e-06,0.0523342],[-0.0523342,2.79397e-09,0.99863]] call InitDecor; 
 ['LargeSmoothRock',[3845,4166,26.9196,true],[0.864845,0.499305,0.0523256],[-0.0453173,-0.0261593,0.99863]] call InitDecor; 
 ['LargeSmoothRock',[3838,4172.5,29],200,[0,0,1]] call InitDecor; 
-_3834_375004145_5000028_37500 = ['Decor',[3834.38,4145.5,28.375],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_3834_375004164_6250028_37500 = ['Decor',[3834.38,4164.62,28.375],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_3834_250004165_0000043_82580 = ['Decor',[3834.25,4165,48.8358,true],90,[0,1,3.13916e-07], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_3830_625004139_2500028_37500 = ['Decor',[3830.62,4139.25,28.375],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_3837_454594153_7334031_11720 = ['IStruct',[3837.45,4153.73,31.1172],30.0005,[0,0,1], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3837_543954153_6450235_11720 = ['IStruct',[3837.54,4153.65,35.1172],30.0005,[0,0,1], {_thisObj setvariable ['model','smg_metro_building\drugoe\smg_germozatvor1.p3d'];}] call InitStruct; // !!! realocated model !!!
+['LargeConcretePillars',[3834.38,4145.5,28.375],90,[0,0,1]] call InitDecor; 
+['LargeConcretePillars',[3834.38,4164.62,28.375],90,[0,0,1]] call InitDecor; 
+['LargeConcretePillars',[3834.25,4165,48.8358,true],90,[0,1,3.13916e-07]] call InitDecor; 
+['LargeConcretePillars',[3830.62,4139.25,28.375],180,[0,0,1]] call InitDecor; 
+['GateCity1',[3837.45,4153.73,31.1172],30.0005,[0,0,1]] call InitStruct; 
+['GateCity1',[3837.54,4153.65,35.1172],30.0005,[0,0,1]] call InitStruct; 
 ['LargeSmoothRock',[3898.5,4171,16.25],180,[0,0,1]] call InitDecor; 
 ['LargeSmoothRock',[3890.94,4134,29.019,true],[-0.970628,0.0870487,0.224284],[0.224749,-0.00455513,0.974406]] call InitDecor; 
 ['LargeSmoothRock',[3899.25,4138.88,28.2946,true],[-0.0878022,-0.992574,0.0841858],[-0.0151344,0.0858316,0.996195]] call InitDecor; 
@@ -400,7 +406,7 @@ _3837_543954153_6450235_11720 = ['IStruct',[3837.54,4153.65,35.1172],30.0005,[0,
 _3584_000004192_000000_00344 = ['IStruct',[3584,4192,4.74172,true],0,[-0.00659628,-0.0016196,0.999977], {_thisObj setvariable ['model','a3\props_f_decade\spaceship\spaceshipcapsule_01_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3899_000003731_000009_00000 = ['IStruct',[3899,3731,9],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3903_000003789_000000_00000 = ['IStruct',[3903,3789,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\pavements\concretekerb_02_1m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3885_000003788_000000_00000 = ['IStruct',[3885,3788,0],0,[0,0,1], {_thisObj setvariable ['model','ml_shabut\exodus\betondarkone.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteSewageSegment',[3885,3788,0],0,[0,0,1]] call InitStruct; 
 _3913_000003827_000000_00000 = ['IStruct',[3913,3827,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3873_000003846_00000_0_00018 = ['IStruct',[3873,3846,6.28573,true],65.1198,[-0.00139102,0.00882222,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3870_483893843_03833_0_06355 = ['IStruct',[3870.48,3843.04,6.22235,true],254.839,[-0.000122,-0.00891942,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -422,12 +428,12 @@ _3645_000004223_000000_00000 = ['Decor',[3645,4223,0],0,[0,0,1], {_thisObj setva
 _3646_000004254_000000_00000 = ['Decor',[3646,4254,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\barracks\guardhouse_02_ruins_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _3511_000004151_000003_00000 = ['Decor',[3511,4151,3],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\civ\belltowers\belltower_02_v2_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 ['SteelCanopySmall',[3871.3,3844.33,5.83269,true],[0.933624,0.267344,-0.23848],[0.247488,0,0.968891]] call InitStruct; 
-_3879_000003733_000002_00000 = ['Decor',[3879,3733,2],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['MediumStoneWall',[3879,3733,2],0,[0,0,1]] call InitDecor; 
 _3863_000003863_000001_00000 = ['IStruct',[3863,3863,1],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_light_double_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3883_000003875_000001_00000 = ['IStruct',[3883,3875,1],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3869_000003762_000002_00000 = ['IStruct',[3869,3762,2],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3875_000003762_000002_00000 = ['IStruct',[3875,3762,2],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3913_000003731_000000_00000 = ['Decor',[3913,3731,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['ConcreteGreenWall',[3869,3762,2],0,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall2',[3875,3762,2],0,[0,0,1]] call InitStruct; 
+['LargeConcretePillars',[3913,3731,0],0,[0,0,1]] call InitDecor; 
 ['BigGreyRuinedBuilding',[3553,3999,0],0,[0,0,1]] call InitDecor; 
 _3647_000004193_000000_00000 = ['Decor',[3647,4193,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housek\house_k_3_ruins_ep1.p3d'];}] call InitDecor; // !!! realocated model !!!
 _3917_000003789_000000_00000 = ['IStruct',[3917,3789,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\railways\track_01_crossing_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -456,11 +462,11 @@ _3931_187993784_739752_24998 = ['IStruct',[3931.19,3784.74,2.24998],0,[0,0,1], {
 _3931_562993801_864752_27026 = ['IStruct',[3931.56,3801.86,9.94428,true],180,[-0.00566344,0.00692962,0.99996], {_thisObj setvariable ['model','a3\structures_f\civ\constructions\scaffolding_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3931_562993812_739752_39526 = ['IStruct',[3931.56,3812.74,10.0693,true],180,[-0.00566344,0.00692962,0.99996], {_thisObj setvariable ['model','a3\structures_f\civ\constructions\scaffolding_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3925_000003872_000000_00000 = ['IStruct',[3925,3872,0],0,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\model_14_10\liftd6.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3926_000003864_000000_00000 = ['IStruct',[3926,3864,0],0,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\model_14_10\reshetkad6.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3863_000003763_000000_00000 = ['IStruct',[3863,3763,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3856_000003763_000000_00000 = ['IStruct',[3856,3763,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_d_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['SmallSteelBridge',[3926,3864,0],0,[0,0,1]] call InitStruct; 
+['ThinConcreteWall',[3863,3763,0],0,[0,0,1]] call InitStruct; 
+['ThinConcreteWallDamaged',[3856,3763,0],0,[0,0,1]] call InitStruct; 
 _3808_000003805_000001_00000 = ['IStruct',[3808,3805,1],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\camoconcretewall_01_l_4m_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3778_000003870_000001_00000 = ['IStruct',[3778,3870,1],90,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\model_14_10\reshetkad6.p3d'];}] call InitStruct; // !!! realocated model !!!
+['SmallSteelBridge',[3778,3870,1],90,[0,0,1]] call InitStruct; 
 _3777_000003837_000001_00000 = ['IStruct',[3777,3837,1],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3777_000003806_000001_00000 = ['IStruct',[3777,3806,1],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 ['BigGreyRuinedBuilding',[3811,3837,1],90,[0,0,1]] call InitDecor; 
@@ -480,14 +486,14 @@ _3607_750004354_625000_00000 = ['IStruct',[3607.75,4354.62,0],0,[0,0,1], {_thisO
 _3622_315674270_801760_00000 = ['IStruct',[3622.32,4270.8,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\ind_cementworks\ind_dopravnik\d_vsilo_pec.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3647_000004000_000000_00000 = ['IStruct',[3647,4000,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_10_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3616_000003935_000000_00000 = ['IStruct',[3616,3935,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_b\houseblock_b2_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3395_000004063_000000_00000 = ['IStruct',[3395,4063,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\civilian\house_small_04\house_small_04_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['BigPartiallyDestroyedLightBrickBuilding',[3395,4063,0],0,[0,0,1]] call InitDecor; 
 _3552_000004030_000000_00000 = ['IStruct',[3552,4030,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\civilian\house_big01\house_big_01_b_yellow_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3648_000004030_000000_00000 = ['IStruct',[3648,4030,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_11_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3394_000004032_000000_00000 = ['IStruct',[3394,4032,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3616_000004031_000000_00000 = ['IStruct',[3616,4031,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\civilian\house_small_02\house_small_02_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3583_000003999_000000_00000 = ['IStruct',[3583,3999,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_9_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3489_000003870_00000_0_00000 = ['IStruct',[3489,3870,-4.76837e-07],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_04_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3488_000003936_000000_00000 = ['IStruct',[3488,3936,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_c\houseblock_c5_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
+['WhiteDestroyedHouse',[3488,3936,0],0,[0,0,1]] call InitDecor; 
 _3582_000004031_000000_00000 = ['IStruct',[3582,4031,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\civilian\house_big02\house_big_02_b_blue_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3614_000003999_000000_00000 = ['IStruct',[3614,3999,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_12_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3394_000004289_000000_00000 = ['IStruct',[3394,4289,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\civilian\houses\house_1w10_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -501,7 +507,7 @@ _3647_000004096_000000_00000 = ['IStruct',[3647,4096,0],0,[0,0,1], {_thisObj set
 _3521_000003871_000000_00000 = ['IStruct',[3521,3871,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_c\houseblock_c1_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3487_000004286_000003_00000 = ['IStruct',[3487,4286,3],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_small02\d_house_small_02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3467_000004152_000003_00000 = ['IStruct',[3467,4152,3],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_house_slum_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3583_000004062_000000_00000 = ['IStruct',[3583,4062,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_3_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
+['BigBrickHouseRuins',[3583,4062,0],0,[0,0,1]] call InitDecor; 
 _3552_000004063_000000_00000 = ['IStruct',[3552,4063,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\mil\mil_house_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3616_000004096_000000_00000 = ['IStruct',[3616,4096,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_big01\house_big_01_v1_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3479_000004150_000000_00000 = ['IStruct',[3479,4150,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housel\house_l_1_ruins_ep1.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -517,7 +523,7 @@ _3647_000004127_000000_00000 = ['IStruct',[3647,4127,0],0,[0,0,1], {_thisObj set
 _3521_000003903_000000_00000 = ['IStruct',[3521,3903,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_b\houseblock_b5_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3616_000003903_000000_00000 = ['IStruct',[3616,3903,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_d\houseblock_d2_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3423_000004287_00000_0_00000 = ['IStruct',[3423,4287,-4.76837e-07],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseruins\r_housev2_04.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3456_000004062_000000_00000 = ['IStruct',[3456,4062,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_small_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['BigRuinedBrickBuilding',[3456,4062,0],0,[0,0,1]] call InitDecor; 
 _3552_000003935_000000_00000 = ['IStruct',[3552,3935,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_b\houseblock_b3_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3394_000004163_000000_00000 = ['IStruct',[3394,4163,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_epc\dominants\ghosthotel\gh_house_2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3584_000004096_000000_00000 = ['IStruct',[3584,4096,0],0,[0,0,1], {_thisObj setvariable ['model','ca\structures\house\housev\housev_2t2_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -531,8 +537,8 @@ _3456_000004256_000003_00000 = ['IStruct',[3456,4256,3],0,[0,0,1], {_thisObj set
 _3520_000003936_000000_00000 = ['IStruct',[3520,3936,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_c\houseblock_c4_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3456_000003900_000000_00000 = ['IStruct',[3456,3900,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_a\houseblock_a2_1_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3553_000003871_000000_00000 = ['IStruct',[3553,3871,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_c\houseblock_c2_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3646_000003900_000000_00000 = ['IStruct',[3646,3900,0],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_05_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3488_000003903_000000_00000 = ['IStruct',[3488,3903,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_a\houseblock_a3_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
+['WhiteDestroyedHouse3',[3646,3900,0],0,[0,0,1]] call InitDecor; 
+['WhiteDestroyedHouse2',[3488,3903,0],0,[0,0,1]] call InitDecor; 
 _3487_000004255_000003_00000 = ['IStruct',[3487,4255,3],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_big01\d_house_big_01_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3553_000003901_000000_00000 = ['IStruct',[3553,3901,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_a\houseblock_a1_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3584_000003871_000000_00000 = ['IStruct',[3584,3871,0],0,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\houseblocks\houseblock_b\houseblock_b6_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -542,9 +548,40 @@ _3648_000003935_000000_00000 = ['IStruct',[3648,3935,0],0,[0,0,1], {_thisObj set
 _3841_000003869_000001_00000 = ['IStruct',[3841,3869,1],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3839_000003808_000001_00000 = ['IStruct',[3839,3808,1],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_big02\u_house_big_02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3839_000003838_000001_00000 = ['IStruct',[3839,3838,1],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_small01\u_house_small_01_v1_dam_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4095_375003743_5000010_00000 = ['IStruct',[4095.38,3743.5,10],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxbunker_01_big_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4095_750003832_5000010_12500 = ['IStruct',[4095.75,3832.5,10.125],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_03_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4113_625003819_7500010_37500 = ['IStruct',[4113.62,3819.75,10.375],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_small_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4095_375003733_5000010_00000 = ['Decor',[4095.38,3733.5,10],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxbunker_01_big_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4098_500003782_7500010_87500 = ['Decor',[4098.5,3782.75,10.875],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_03_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4070_625003899_6250010_37500 = ['IStruct',[4070.62,3899.62,10.375],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_small_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4125_750003757_3750010_12500 = ['Decor',[4125.75,3757.38,10.125],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4132_125003773_5000012_75000 = ['Decor',[4132.12,3773.5,12.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4128_375003765_8750010_25000 = ['Decor',[4128.38,3765.88,10.25],305,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4116_500003807_0000011_37500 = ['Decor',[4116.5,3807,11.375],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_03_half_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4117_250003783_3750011_00000 = ['Decor',[4117.25,3783.38,11],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_small01\u_house_small_01_v1_dam_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4031_750003804_0000010_75000 = ['IStruct',[4031.75,3804,10.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_big01\house_big_01_v1_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4078_500003783_1250011_00000 = ['Decor',[4078.5,3783.12,11],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_01_half_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4074_125003807_1250011_00000 = ['Decor',[4074.12,3807.12,11],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_big02\u_house_big_02_v1_dam_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4082_875003803_2500010_87500 = ['Decor',[4082.88,3803.25,10.875],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\house_small01\d_house_small_01_v1_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4125_750003747_8750010_12500 = ['Decor',[4125.75,3747.88,10.125],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4132_000003781_3750012_75000 = ['Decor',[4132,3781.38,12.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4133_625003787_8750012_75000 = ['Decor',[4133.62,3787.88,12.75],300,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4125_750003738_3750010_00000 = ['Decor',[4125.75,3738.38,10],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4138_375003792_6250012_75000 = ['Decor',[4138.38,3792.62,12.75],330,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4144_875003794_3750012_87500 = ['Decor',[4144.88,3794.38,12.875],6.44599e-05,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4150_375003800_8750010_75000 = ['Decor',[4150.38,3800.88,10.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4150_375003810_3750010_75000 = ['Decor',[4150.38,3810.38,10.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4173_500003843_5000011_00000 = ['Decor',[4173.5,3843.5,11],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4150_375003830_6250010_75000 = ['Decor',[4150.38,3830.62,10.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4058_250003799_0000011_37500 = ['Decor',[4058.25,3799,11.375],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4058_625003806_8750011_37500 = ['Decor',[4058.62,3806.88,11.375],275,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4058_500003814_3750011_37500 = ['Decor',[4058.5,3814.38,11.375],265,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4058_500003822_1250011_50000 = ['Decor',[4058.5,3822.12,11.5],275,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4058_750003791_1250011_37500 = ['Decor',[4058.75,3791.12,11.375],265,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4059_375003829_8750011_37500 = ['Decor',[4059.38,3829.88,11.375],280,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4069_500003801_500006_25000 = ['Decor',[4069.5,3801.5,6.25],265,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4069_625003825_750006_37500 = ['Decor',[4069.62,3825.75,6.375],265,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4069_500003792_000006_25000 = ['Decor',[4069.5,3792,6.25],275,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4069_500003810_750006_50000 = ['Decor',[4069.5,3810.75,6.5],275,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4059_875003838_0000010_25000 = ['Decor',[4059.88,3838,10.25],255,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+_4059_125003783_3750011_37500 = ['Decor',[4059.12,3783.38,11.375],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_8m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _3820_000004094_6250030_75000 = ['IStruct',[3820,4094.62,30.75],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\infrastructure\railways\rail_tracke_25_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3820_000004027_2500030_75000 = ['IStruct',[3820,4027.25,30.75],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\infrastructure\railways\rail_tracke_25_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3820_000004002_2500030_75000 = ['IStruct',[3820,4002.25,30.75],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\infrastructure\railways\rail_tracke_25_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -606,149 +643,122 @@ _3868_867684142_1655332_98565 = ['IStruct',[3868.87,4142.17,39.3866,true],180.00
 ['Trench',[3875.38,4179,36.2683,true],[0.98106,-0.0858312,0.173648],[-0.172987,0.0151348,0.984808]] call InitStruct; 
 ['Trench',[3875.38,4168.5,36.2683,true],[0.98106,0.085832,0.173648],[-0.172987,-0.0151341,0.984808]] call InitStruct; 
 ['Trench',[3875.38,4172,36.2683,true],[0.98106,-0.0858313,0.173648],[-0.172987,0.0151344,0.984808]] call InitStruct; 
-['Trench',[4080.75,3706.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4080.75,3710,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4080.75,3713.5,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4074.12,3713.62,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4074.12,3710,13.6433,true],[0.984808,-1.53069e-05,0.173648],[-0.173648,1.32713e-06,0.984808]] call InitStruct; 
-['Trench',[4074.12,3706.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4109.25,3883.63,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4109.25,3880,13.6433,true],[0.984809,-1.54261e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
-['Trench',[4109.25,3876.5,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4115.88,3876.37,13.6433,true],[-0.98481,1.71885e-05,0.173635],[0.173635,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4115.88,3880,13.6433,true],[-0.98481,1.8225e-05,0.173634],[0.173634,-2.17578e-06,0.98481]] call InitStruct; 
-['Trench',[4115.88,3883.5,13.6433,true],[-0.98481,1.71885e-05,0.173635],[0.173635,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4080.88,3746.5,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4080.88,3750.12,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4080.88,3753.62,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.75,3706.25,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.75,3709.88,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.75,3713.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.88,3746.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.88,3750,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4115.88,3753.5,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4074.25,3753.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4074.25,3750,13.6433,true],[0.984808,-1.54217e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4074.25,3746.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4109,3713.62,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4109,3710,13.6433,true],[0.984809,-1.54261e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
-['Trench',[4109,3706.5,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4109.25,3753.62,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4109.12,3750,13.6433,true],[0.984809,-1.54261e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
-['Trench',[4109.12,3746.5,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
-['Trench',[4101.62,3754.12,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4105.25,3754.12,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4108.75,3754.12,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4091.62,3754.38,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4095.25,3754.25,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4098.75,3754.25,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4081.5,3754.5,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4085.12,3754.38,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4088.63,3754.38,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4114.13,3764.88,13.5183,true],[0.984809,-1.51595e-05,0.173642],[-0.173642,8.11182e-07,0.984809]] call InitStruct; 
-['Trench',[4114.12,3761.25,13.5183,true],[0.984809,-1.56645e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
-['Trench',[4117.5,3765.62,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
-['Trench',[4113.5,3760.75,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
-['Trench',[4109.88,3760.75,13.5183,true],[-1.51078e-05,-0.984809,0.173641],[1.25567e-06,0.173641,0.984809]] call InitStruct; 
-['Trench',[4106.38,3760.75,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
-['Trench',[4049,3769.5,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3773.12,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3776.75,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3780.38,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3784.12,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3787.75,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3791.38,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4049,3795,6.01832,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4073.12,3760.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4076.75,3760.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
-['Trench',[4080.37,3760.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4084,3760.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
-['Trench',[4087.75,3760.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4091.38,3760.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
-['Trench',[4095,3760.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4098.62,3760.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4071.38,3760.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
-['Trench',[4073.75,3754.12,13.6433,true],0.000883849,[-2.56114e-06,-0.173646,0.984808]] call InitStruct; 
-['Trench',[4070.38,3754.12,13.6433,true],0,[0,-0.173647,0.984808]] call InitStruct; 
-['Trench',[4066.75,3754.12,13.6433,true],0,[0,-0.173647,0.984808]] call InitStruct; 
-['Trench',[4081.25,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4084.75,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4040.88,3743.5,6.14332,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4044.5,3743.5,6.14332,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4088.38,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4091.88,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4095.5,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4099,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4101.62,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4105.25,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4108.75,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4063.12,3745.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4066.62,3745.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4070.25,3745.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4073.75,3745.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4077.5,3743.88,11.8933,true],0.000394317,[1.7325e-06,-0.342014,0.939695]] call InitStruct; 
-['Trench',[4102.5,3768.38,13.1433,true],0.000394317,[1.7325e-06,-0.342014,0.939695]] call InitStruct; 
-['Trench',[4121.12,3765.62,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
-['Trench',[4116.25,3745.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4119.75,3745.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4123.38,3745.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4126.88,3745.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
-['Trench',[4063,3756,13.6433,true],[0.696365,0.696365,0.173645],[-0.122786,-0.122785,0.984808]] call InitStruct; 
-['Trench',[4060.5,3758.5,13.6433,true],[0.696365,0.696365,0.173645],[-0.122786,-0.122785,0.984808]] call InitStruct; 
-['Trench',[4070.62,3768.62,13.6433,true],[-0.984808,2.16383e-05,0.173645],[0.173645,3.66103e-06,0.984808]] call InitStruct; 
-['Trench',[4070.63,3765,13.6433,true],[-0.984808,2.18794e-05,0.173646],[0.173646,5.02821e-06,0.984808]] call InitStruct; 
-['Trench',[4070.63,3761.37,13.6433,true],[-0.984808,2.16383e-05,0.173645],[0.173645,3.66103e-06,0.984808]] call InitStruct; 
-['Trench',[4116.38,3754.12,13.6433,true],0.000834866,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4120,3754.13,13.6433,true],0.000862608,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4123.5,3754.12,13.6433,true],0.000834866,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
-['Trench',[4099.12,3768.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4099.12,3765,13.6433,true],[0.984808,-1.54217e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4099.12,3761.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
-['Trench',[4105.75,3761.25,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4105.75,3764.88,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4105.75,3768.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
-['Trench',[4118.62,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4115.12,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4111.5,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4099.88,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4096.25,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4083.75,3829.38,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4080,3829.38,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4076.37,3829.38,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4125.75,3843.63,13.6433,true],[-0.98481,2.64546e-05,0.173635],[0.173635,3.93298e-06,0.98481]] call InitStruct; 
-['Trench',[4125.75,3840,13.6433,true],[-0.98481,2.59782e-05,0.173636],[0.173636,1.23121e-06,0.98481]] call InitStruct; 
-['Trench',[4125.75,3836.25,13.6433,true],[-0.98481,2.64546e-05,0.173635],[0.173635,3.93298e-06,0.98481]] call InitStruct; 
-['Trench',[4125.75,3832.62,13.6433,true],[-0.98481,2.59782e-05,0.173636],[0.173636,1.23121e-06,0.98481]] call InitStruct; 
-['Trench',[4122.5,3846.38,11.7683,true],0.00187075,[3.16301e-06,0.342037,0.939687]] call InitStruct; 
-['Trench',[4088.5,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4085,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4081.38,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4073.5,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4069.88,3844.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
-['Trench',[4080.75,3843.88,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4080.75,3840.12,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
-['Trench',[4080.75,3836.5,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4074.25,3836.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4074.25,3840.12,13.6433,true],[0.98481,-2.93323e-05,0.173635],[-0.173635,-4.52375e-06,0.98481]] call InitStruct; 
-['Trench',[4074.25,3843.75,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4075.75,3828.88,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4075.75,3825.12,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
-['Trench',[4075.75,3821.5,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4073,3819.12,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4071.25,3819.13,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4119.38,3821.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4119.38,3825.12,13.6433,true],[0.98481,-2.93323e-05,0.173635],[-0.173635,-4.52375e-06,0.98481]] call InitStruct; 
-['Trench',[4119.38,3828.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
-['Trench',[4118.75,3829.12,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
-['Trench',[4090.62,3829,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4090.62,3825.25,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
-['Trench',[4090.62,3821.62,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
-['Trench',[4081.25,3835.75,13.5183,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
-['Trench',[4085,3835.75,13.5183,true],[-2.94129e-05,-0.98481,0.173635],[-5.42589e-06,0.173635,0.98481]] call InitStruct; 
-['Trench',[4088.63,3835.75,13.5183,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
-['Trench',[4066.25,3835.88,13.6433,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
-['Trench',[4070,3835.87,13.6433,true],[-2.94129e-05,-0.98481,0.173635],[-5.42589e-06,0.173635,0.98481]] call InitStruct; 
-['Trench',[4073.63,3835.87,13.6433,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
+['Trench',[4080.88,3736.5,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4080.88,3740.12,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4080.88,3743.62,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4115.88,3736.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4115.88,3740,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4115.88,3743.5,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4074.25,3743.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4074.25,3740,13.6433,true],[0.984808,-1.54217e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4074.25,3736.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4109.25,3743.62,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
+['Trench',[4109.12,3740,13.6433,true],[0.984809,-1.54261e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
+['Trench',[4109.12,3736.5,13.6433,true],[0.984809,-1.48002e-05,0.173642],[-0.173642,8.20495e-07,0.984809]] call InitStruct; 
+['Trench',[4101.62,3744.12,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4105.25,3744.12,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4108.75,3744.12,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4091.62,3744.38,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4095.25,3744.25,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4098.75,3744.25,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4081.5,3744.5,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4085.12,3744.38,13.6433,true],0.000918092,[-3.37232e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4088.63,3744.38,13.6433,true],0.000861741,[-3.4133e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4114.13,3754.88,13.5183,true],[0.984809,-1.51595e-05,0.173642],[-0.173642,8.11182e-07,0.984809]] call InitStruct; 
+['Trench',[4114.12,3751.25,13.5183,true],[0.984809,-1.56645e-05,0.173641],[-0.173641,1.32713e-06,0.984809]] call InitStruct; 
+['Trench',[4117.5,3755.62,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
+['Trench',[4113.5,3750.75,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
+['Trench',[4109.88,3750.75,13.5183,true],[-1.51078e-05,-0.984809,0.173641],[1.25567e-06,0.173641,0.984809]] call InitStruct; 
+['Trench',[4106.38,3750.75,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
+['Trench',[4073.12,3750.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4076.75,3750.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
+['Trench',[4080.37,3750.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4084,3750.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
+['Trench',[4087.75,3750.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4091.38,3750.87,13.6433,true],[-1.62999e-05,-0.984808,0.173648],[0,0.173648,0.984808]] call InitStruct; 
+['Trench',[4095,3750.87,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4098.62,3750.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4071.38,3750.88,13.6433,true],[-1.65383e-05,-0.984808,0.173648],[-1.78069e-06,0.173648,0.984808]] call InitStruct; 
+['Trench',[4073.75,3744.12,13.6433,true],0.000883849,[-2.56114e-06,-0.173646,0.984808]] call InitStruct; 
+['Trench',[4070.38,3744.12,13.6433,true],0,[0,-0.173647,0.984808]] call InitStruct; 
+['Trench',[4066.75,3744.12,13.6433,true],0,[0,-0.173647,0.984808]] call InitStruct; 
+['Trench',[4081.25,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4084.75,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4088.38,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4091.88,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4095.5,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4099,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4101.62,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4105.25,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4108.75,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4063.12,3735.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4066.62,3735.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4070.25,3735.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4073.75,3735.88,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4077.5,3733.88,11.8933,true],0.000394317,[1.7325e-06,-0.342014,0.939695]] call InitStruct; 
+['Trench',[4102.5,3758.38,13.1433,true],0.000394317,[1.7325e-06,-0.342014,0.939695]] call InitStruct; 
+['Trench',[4121.12,3755.62,13.5183,true],[-1.48694e-05,-0.984809,0.173641],[7.78829e-07,0.173641,0.984809]] call InitStruct; 
+['Trench',[4116.25,3735.75,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4119.75,3735.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4123.38,3735.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4126.88,3735.62,13.5183,true],[-8.74228e-08,-0.996195,0.0871557],[0,0.0871557,0.996195]] call InitStruct; 
+['Trench',[4063,3746,13.6433,true],[0.696365,0.696365,0.173645],[-0.122786,-0.122785,0.984808]] call InitStruct; 
+['Trench',[4060.5,3748.5,13.6433,true],[0.696365,0.696365,0.173645],[-0.122786,-0.122785,0.984808]] call InitStruct; 
+['Trench',[4070.62,3758.62,13.6433,true],[-0.984808,2.16383e-05,0.173645],[0.173645,3.66103e-06,0.984808]] call InitStruct; 
+['Trench',[4070.63,3755,13.6433,true],[-0.984808,2.18794e-05,0.173646],[0.173646,5.02821e-06,0.984808]] call InitStruct; 
+['Trench',[4070.63,3751.37,13.6433,true],[-0.984808,2.16383e-05,0.173645],[0.173645,3.66103e-06,0.984808]] call InitStruct; 
+['Trench',[4116.38,3744.12,13.6433,true],0.000834866,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4120,3744.13,13.6433,true],0.000862608,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4123.5,3744.12,13.6433,true],0.000834866,[-2.89734e-06,-0.173639,0.984809]] call InitStruct; 
+['Trench',[4099.12,3758.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4099.12,3755,13.6433,true],[0.984808,-1.54217e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4099.12,3751.5,13.6433,true],[0.984808,-1.49449e-05,0.173648],[-0.173648,0,0.984808]] call InitStruct; 
+['Trench',[4105.75,3751.25,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4105.75,3754.88,13.6433,true],[-0.984809,1.13836e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4105.75,3758.38,13.6433,true],[-0.984809,1.09068e-05,0.173643],[0.173643,-3.11496e-06,0.984809]] call InitStruct; 
+['Trench',[4118.62,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4115.12,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4111.5,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4099.88,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4096.25,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4083.75,3839.38,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4080,3839.38,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4076.37,3839.38,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4125.75,3853.63,13.6433,true],[-0.98481,2.64546e-05,0.173635],[0.173635,3.93298e-06,0.98481]] call InitStruct; 
+['Trench',[4125.75,3850,13.6433,true],[-0.98481,2.59782e-05,0.173636],[0.173636,1.23121e-06,0.98481]] call InitStruct; 
+['Trench',[4125.75,3846.25,13.6433,true],[-0.98481,2.64546e-05,0.173635],[0.173635,3.93298e-06,0.98481]] call InitStruct; 
+['Trench',[4125.75,3842.62,13.6433,true],[-0.98481,2.59782e-05,0.173636],[0.173636,1.23121e-06,0.98481]] call InitStruct; 
+['Trench',[4122.5,3856.38,11.7683,true],0.00187075,[3.16301e-06,0.342037,0.939687]] call InitStruct; 
+['Trench',[4088.5,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4085,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4081.38,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4073.5,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4069.88,3854.25,13.5183,true],0.000371953,[1.7325e-06,-0.0871494,0.996195]] call InitStruct; 
+['Trench',[4080.75,3853.88,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4080.75,3850.12,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
+['Trench',[4080.75,3846.5,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4074.25,3846.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
+['Trench',[4074.25,3850.12,13.6433,true],[0.98481,-2.93323e-05,0.173635],[-0.173635,-4.52375e-06,0.98481]] call InitStruct; 
+['Trench',[4074.25,3853.75,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
+['Trench',[4075.75,3838.88,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4075.75,3835.12,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
+['Trench',[4075.75,3831.5,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4073,3829.12,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4071.25,3829.13,13.6433,true],0.00133423,[1.25567e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4119.38,3831.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
+['Trench',[4119.38,3835.12,13.6433,true],[0.98481,-2.93323e-05,0.173635],[-0.173635,-4.52375e-06,0.98481]] call InitStruct; 
+['Trench',[4119.38,3838.38,13.6433,true],[0.98481,-2.90011e-05,0.173634],[-0.173634,-2.64537e-06,0.98481]] call InitStruct; 
+['Trench',[4118.75,3839.12,13.6433,true],0.00133162,[4.11669e-06,-0.17364,0.984809]] call InitStruct; 
+['Trench',[4090.62,3839,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4090.62,3835.25,13.6433,true],[-0.98481,2.59751e-05,0.173636],[0.173636,3.91807e-06,0.98481]] call InitStruct; 
+['Trench',[4090.62,3831.62,13.6433,true],[-0.98481,2.54951e-05,0.173637],[0.173637,1.19582e-06,0.98481]] call InitStruct; 
+['Trench',[4081.25,3845.75,13.5183,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
+['Trench',[4085,3845.75,13.5183,true],[-2.94129e-05,-0.98481,0.173635],[-5.42589e-06,0.173635,0.98481]] call InitStruct; 
+['Trench',[4088.63,3845.75,13.5183,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
+['Trench',[4066.25,3845.88,13.6433,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
+['Trench',[4070,3845.87,13.6433,true],[-2.94129e-05,-0.98481,0.173635],[-5.42589e-06,0.173635,0.98481]] call InitStruct; 
+['Trench',[4073.63,3845.87,13.6433,true],[-2.86977e-05,-0.98481,0.173634],[-3.45428e-06,0.173634,0.98481]] call InitStruct; 
+['Trench',[4123.75,3747.88,13.3933,true],[-0.98481,1.72713e-05,0.173633],[0.173633,-2.17578e-06,0.98481]] call InitStruct; 
 _3867_427004165_4238336_68017 = ['IStruct',[3867.43,4165.42,36.6802],260,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3865_072274167_0180736_51989 = ['IStruct',[3865.07,4167.02,36.5199],230,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3861_239504150_5859431_03611 = ['IStruct',[3861.24,4150.59,31.0361],50,[0,0,1], {_thisObj setvariable ['model','ml_shabut\exoduss\kruglyashbarick.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -760,8 +770,7 @@ _3852_542484151_7583030_99653 = ['IStruct',[3852.54,4151.76,30.9965],265,[0,0,1]
 _3852_560554154_0029330_97644 = ['IStruct',[3852.56,4154,30.9764],275,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3847_697274155_5805731_02825 = ['IStruct',[3847.7,4155.58,31.0282],240,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3855_663334143_8227531_54479 = ['IStruct',[3855.66,4143.82,37.2134,true],[-1,4.75584e-06,-4.88288e-07],[-7.19304e-08,0.0871559,0.996195], {_thisObj setvariable ['model','a3\structures_f_argo\military\fortifications\sandbagbarricade_01_half_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4121_250003763_500009_50000 = ['IStruct',[4121.25,3763.5,9.5],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_light_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4156_500003813_0000010_00000 = ['IStruct',[4156.5,3813,10],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_light_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4121_250003753_500009_50000 = ['Decor',[4121.25,3753.5,9.5],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_light_left_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 ['DirtCraterLong',[3823.88,4101.88,35.5642,true],[-0.0851766,0.99602,-0.0262501],[0.299882,0.0507515,0.952625]] call InitStruct; 
 ['DirtCraterLong',[3863.2,4153.76,36.2525,true],[-0.066932,0.997457,-0.0244742],[-0.346837,-0.000260128,0.937926]] call InitStruct; 
 ['DirtCraterLong',[3854.99,4161.84,30.8276],176.739,[0,0,1]] call InitStruct; 
@@ -839,16 +848,16 @@ _3889_375004143_2500030_86099 = ['Decor',[3889.38,4143.25,40.35,true],[0.0995863
 ['SmallGrayPillar',[3837.76,4159.96,40.3092,true],[0.710419,0.702498,0.0424309],[0.703481,-0.707076,-0.0718147]] call InitStruct; 
 ['SmallSteelPlate2',[3868.32,4165.84,36.4179],80,[0,0,1]] call InitStruct; 
 ['ElectricPole',[3841.33,4160.46,26.7529],325,[0,0,1]] call InitStruct; 
-_3853_551274147_3271531_44202 = ['IStruct',[3853.55,4147.33,31.442],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3853_395264140_3564531_48890 = ['IStruct',[3853.4,4140.36,31.4889],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3857_077154143_6450231_88706 = ['IStruct',[3857.08,4143.65,31.8871],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_d_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3849_865484143_7949231_85305 = ['IStruct',[3849.87,4143.79,31.853],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_d_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ThinConcreteWall',[3853.55,4147.33,31.442],0,[0,0,1]] call InitStruct; 
+['ThinConcreteWall',[3853.4,4140.36,31.4889],180,[0,0,1]] call InitStruct; 
+['ThinConcreteWallDamaged',[3857.08,4143.65,31.8871],90,[0,0,1]] call InitStruct; 
+['ThinConcreteWallDamaged',[3849.87,4143.79,31.853],270,[0,0,1]] call InitStruct; 
 _3843_298584141_1665031_93756 = ['IStruct',[3843.3,4141.17,31.9376],250,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\camoconcretewall_01_l_4m_d_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3842_306154145_5463932_92476 = ['IStruct',[3842.31,4145.55,32.9248],80,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall',[3842.31,4145.55,32.9248],80,[0,0,1]] call InitStruct; 
 _3840_952644146_8901431_46598 = ['IStruct',[3840.95,4146.89,31.466],170,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3846_015384158_2519531_60523 = ['IStruct',[3846.02,4158.25,31.6052],235,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3844_005864161_3637730_93495 = ['IStruct',[3844.01,4161.36,30.9349],235.001,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3848_673344156_7260732_92154 = ['IStruct',[3848.67,4156.73,32.9215],9.8184e-06,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall',[3848.67,4156.73,32.9215],9.8184e-06,[0,0,1]] call InitStruct; 
 _3852_144534156_8710931_66900 = ['IStruct',[3852.14,4156.87,31.669],175,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3857_322024160_0737331_08184 = ['IStruct',[3857.32,4160.07,31.0818],80.0004,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _3855_963384166_9960931_72653 = ['IStruct',[3855.96,4167,31.7265],80,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -872,15 +881,15 @@ _3868_280274147_4960932_93200 = ['IStruct',[3868.28,4147.5,32.932],80,[0,0,1], {
 ['SmallGrayPillar',[3848.65,4166.03,40.313,true],[0.966982,0.254843,0.00083819],[0.254022,-0.963595,-0.0834078]] call InitStruct; 
 _3836_065674146_1460031_56245 = ['IStruct',[3836.07,4146.15,31.5625],175,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 ['BigConcreteWallDestroyed',[3837.02,4138.72,35.9002],0,[0,0,1]] call InitStruct; 
-_3876_125004141_7500031_75000 = ['IStruct',[3876.12,4141.75,31.75],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3876_125004150_8750034_50000 = ['IStruct',[3876.12,4150.88,34.5],75,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall2',[3876.12,4141.75,31.75],90,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall',[3876.12,4150.88,34.5],75,[0,0,1]] call InitStruct; 
 _3875_750004154_2500032_75000 = ['IStruct',[3875.75,4154.25,32.75],270,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3875_747314159_2500034_50000 = ['IStruct',[3875.75,4159.25,34.5],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3875_625004168_6250034_50000 = ['IStruct',[3875.62,4168.62,34.5],85,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3874_593024172_6049834_50000 = ['IStruct',[3874.59,4172.6,34.5],55,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall2',[3875.75,4159.25,34.5],90,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall2',[3875.62,4168.62,34.5],85,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall',[3874.59,4172.6,34.5],55,[0,0,1]] call InitStruct; 
 ['WoodenPallet',[3866.74,4168.52,33.25],260,[0,0,1]] call InitStruct; 
 ['WoodenPallet',[3868.55,4141.58,33.3713],270,[0,0,1]] call InitStruct; 
-_3876_125004147_7500033_00000 = ['IStruct',[3876.12,4147.75,33],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall2',[3876.12,4147.75,33],90,[0,0,1]] call InitStruct; 
 ['MetalBarrel4',[3846.07,4162.37,36.5252,true],0,[0.00693107,0.00566264,0.99996]] call InitStruct; 
 ['MetalBarrel5',[3846.09,4163.97,36.158,true],[0,7.54979e-08,-1],[0.707107,0.707107,5.33851e-08]] call InitStruct; 
 ['MetalBarrel6',[3846.64,4161.82,36.4498,true],0,[0.00693107,0.00566264,0.99996]] call InitStruct; 
@@ -899,7 +908,7 @@ _3891_875004145_3750031_50000 = ['Decor',[3891.88,4145.38,31.5],190,[0,0,1], {_t
 _3880_000004228_3750029_50000 = ['IStruct',[3880,4228.38,29.5],0,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shed_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 ['LargeConcreteWallWithReinforcement',[3885.62,4236.25,39.875],180,[0,0,1]] call InitStruct; 
 ['LargeConcreteWallWithReinforcement',[3870.5,4236.25,39.875],180,[0,0,1]] call InitStruct; 
-_3889_500004219_2500037_87500 = ['IStruct',[3889.5,4219.25,37.875],90.0004,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\walls\city2_8m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['MediumCleanWhiteConcreteWall',[3889.5,4219.25,37.875],90.0004,[0,0,1]] call InitStruct; 
 _3863_875004226_6250035_75000 = ['IStruct',[3863.88,4226.62,35.75],180,[0,0,1], {_thisObj setvariable ['model','ca\buildings2\ind_cementworks\ind_expedice\ind_expedice_3.p3d'];}] call InitStruct; // !!! realocated model !!!
 ['PlywoodThinWall',[3889.5,4213.88,39.5],0,[0,0,1]] call InitStruct; 
 ['PlywoodThinWall',[3889.5,4217.25,39.5],0,[0,0,1]] call InitStruct; 
@@ -907,14 +916,14 @@ _3863_875004226_6250035_75000 = ['IStruct',[3863.88,4226.62,35.75],180,[0,0,1], 
 ['PlywoodThinWall',[3889.25,4227.12,39.5],0,[0,0,1]] call InitStruct; 
 ['SteelThinWallBig',[3889.5,4228.88,36.25],90,[0,0,1]] call InitStruct; 
 ['SteelThinWallBig',[3889.5,4235.12,36.25],90,[0,0,1]] call InitStruct; 
-_3873_000004209_5000036_87500 = ['IStruct',[3873,4209.5,36.875],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3887_000004209_6250036_87500 = ['IStruct',[3887,4209.62,36.875],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3869_625004218_3750036_87500 = ['IStruct',[3869.62,4218.38,36.875],270.001,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3869_625004228_2500036_87500 = ['IStruct',[3869.62,4228.25,36.875],270.001,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3870_125004213_5000037_87500 = ['IStruct',[3870.12,4213.5,37.875],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3870_125004233_7500037_87500 = ['IStruct',[3870.12,4233.75,37.875],90,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3870_375004213_6250040_58708 = ['IStruct',[3870.38,4213.62,45.481,true],[-1,-1.91927e-06,-7.47393e-13],[0,3.89414e-07,-1], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_3890_625004213_1250036_87500 = ['IStruct',[3890.62,4213.12,36.875],90.0004,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ThinConcreteWall',[3873,4209.5,36.875],180,[0,0,1]] call InitStruct; 
+['ThinConcreteWall',[3887,4209.62,36.875],180,[0,0,1]] call InitStruct; 
+['ThinConcreteWall',[3869.62,4218.38,36.875],270.001,[0,0,1]] call InitStruct; 
+['ThinConcreteWall',[3869.62,4228.25,36.875],270.001,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall2',[3870.12,4213.5,37.875],90,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall2',[3870.12,4233.75,37.875],90,[0,0,1]] call InitStruct; 
+['ConcreteGreenWall2',[3870.38,4213.62,45.481,true],[-1,-1.91927e-06,-7.47393e-13],[0,3.89414e-07,-1]] call InitStruct; 
+['ThinConcreteWall',[3890.62,4213.12,36.875],90.0004,[0,0,1]] call InitStruct; 
 ['PlywoodThinWall',[3870.62,4218.5,39.5],180,[0,0,1]] call InitStruct; 
 ['PlywoodThinWall',[3870.62,4224.62,39.5],180,[0,0,1]] call InitStruct; 
 ['PlywoodThinWall',[3870.62,4227.12,39.5],180,[0,0,1]] call InitStruct; 
@@ -1004,7 +1013,7 @@ _3890_625004213_1250036_87500 = ['IStruct',[3890.62,4213.12,36.875],90.0004,[0,0
 ['BigIndustrialPipesWithLadder',[3894.38,4202.38,36.5],0,[0,0,1]] call InitStruct; 
 ['MetalTruss',[3902.5,4213.12,36.5],180,[0,0,1]] call InitStruct; 
 ['ThickLightConcreteColumn',[3936.45,4213.12,49.4932,true],179.996,[0,-0.00103885,0.999999]] call InitStruct; 
-_3875_572024212_8750037_00000 = ['IStruct',[3875.57,4212.88,37],90.0009,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\walls\concrete\silagewall_01_l_5m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ThinConcreteWall',[3875.57,4212.88,37],90.0009,[0,0,1]] call InitStruct; 
 ['SteelThinWallBig',[3874.5,4217.75,33.875],90,[0,0,1]] call InitStruct; 
 ['SteelThinWallBig',[3885.88,4214,34.125],90,[0,0,1]] call InitStruct; 
 ['SteelThinWallBig',[3874.88,4234.75,34.125],90,[0,0,1]] call InitStruct; 
@@ -1106,7 +1115,7 @@ _4349_955573856_2182624_12900 = ['Decor',[4349.96,3856.22,24.129],2.836,[0,0,1],
 ['BetonTrapeciaSmall',[4387.42,3854.51,31.0195,true],[0.00402297,0.956333,-0.292251],[-0.231942,0.285176,0.929988]] call InitStruct; 
 ['BetonTrapeciaSmall',[4386.58,3896.91,30.7645,true],273.315,[-0.00296668,-0.00843017,0.99996]] call InitStruct; 
 ['BetonTrapeciaSmall',[4386.57,3896.94,32.9347,true],[-0.999572,0.0169564,0.0238581],[-0.0248305,-0.0596615,-0.99791]] call InitStruct; 
-_4368_309573861_9128421_36638 = ['Decor',[4368.31,3861.91,21.3664],90.3777,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\ruins\houseruin_big_02_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['BigRuinedBrickBuilding1',[4368.31,3861.91,21.3664],90.3777,[0,0,1]] call InitDecor; 
 _4378_600593806_6118225_41801 = ['IStruct',[4378.6,3806.61,31.0912,true],180.167,[0.00855132,-0.00247595,0.99996], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4390_769533902_6750524_88815 = ['IStruct',[4390.77,3902.68,30.5369,true],[0.997507,-0.0582752,0.039793],[-0.0310224,0.144346,0.989041], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4368_250983914_4497125_17105 = ['IStruct',[4368.25,3914.45,25.171],93.6356,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v1_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -1119,51 +1128,51 @@ _4352_579103807_8071325_35156 = ['IStruct',[4352.58,3807.81,30.9131,true],[0.056
 _4348_778323908_3823225_78580 = ['IStruct',[4348.78,3908.38,31.3323,true],182.757,[0.00842925,-0.00286313,0.99996], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4363_192873912_6999525_01977 = ['IStruct',[4363.19,3912.7,30.5663,true],92.0709,[0.00275689,0.00845924,0.99996], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4384_721193909_4638724_77489 = ['IStruct',[4384.72,3909.46,30.3339,true],[-0.0375405,-0.995289,-0.0893946],[0.00938337,-0.0898048,0.995915], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon02_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4364_670903876_3269024_84929 = ['IStruct',[4364.67,3876.33,29.9229,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4364_823733887_2683124_95445 = ['IStruct',[4364.82,3887.27,30.0281,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4350_257813891_7712424_57607 = ['IStruct',[4350.26,3891.77,29.6497,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4382_068363877_6479525_01236 = ['IStruct',[4382.07,3877.65,30.086,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4374_051763876_5158724_98472 = ['IStruct',[4374.05,3876.52,30.0583,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_049803821_2573224_79575 = ['IStruct',[4362.05,3821.26,29.8694,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4374_569343825_7629424_77677 = ['IStruct',[4374.57,3825.76,29.8504,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4385_579593819_7077624_76175 = ['IStruct',[4385.58,3819.71,29.8354,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4380_463383832_9834024_86443 = ['IStruct',[4380.46,3832.98,29.938,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4359_187503833_8625524_98607 = ['IStruct',[4359.19,3833.86,30.0597,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4389_551763857_3803725_09406 = ['IStruct',[4389.55,3857.38,30.1677,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4389_572753847_0676324_94950 = ['IStruct',[4389.57,3847.07,30.0231,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4345_413093844_8671924_64831 = ['IStruct',[4345.41,3844.87,29.7219,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4345_585943856_9306624_79247 = ['IStruct',[4345.59,3856.93,29.8661,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4345_236823807_8479024_83615 = ['IStruct',[4345.24,3807.85,30.8846,true],[0.773991,0.345901,-0.530369],[0.519962,0.130807,0.844114], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4369_005863800_1799321_49162 = ['IStruct',[4369.01,3800.18,27.5401,true],[0.561654,-0.635037,-0.530352],[0.280392,-0.456982,0.844125], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4358_247073800_7634321_80407 = ['IStruct',[4358.25,3800.76,27.5854,true],[0.0195405,-0.919828,-0.391835],[-0.331738,-0.375673,0.865344], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4378_105963798_9326220_62700 = ['IStruct',[4378.11,3798.93,26.3,true],[-0.155654,-0.932917,-0.324711],[0.00726724,-0.32979,0.944026], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4384_912113791_9687519_77192 = ['IStruct',[4384.91,3791.97,25.3696,true],[-0.816078,0.497943,-0.293375],[-0.0553241,0.437983,0.897279], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4388_955083807_2963924_60169 = ['IStruct',[4388.96,3807.3,30.2433,true],[-0.605484,-0.73473,-0.305876],[-0.0305547,-0.362592,0.931447], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4377_169433806_3916024_81676 = ['IStruct',[4377.17,3806.39,29.8849,true],[0.969525,0.244944,-0.00486024],[0.0376963,-0.129547,0.990857], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4368_125493806_8498524_88045 = ['IStruct',[4368.13,3806.85,29.9494,true],[0.992366,0.123024,-0.00866068],[0.0412241,-0.264705,0.963448], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4358_902833808_4567924_79754 = ['IStruct',[4358.9,3808.46,29.8947,true],[-0.990461,0.13702,-0.014579],[-0.0410766,-0.192609,0.980415], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4390_131353814_3525425_61771 = ['IStruct',[4390.13,3814.35,30.7083,true],263.335,[-0.0158357,0.0122027,0.9998], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4379_279303813_8933125_19401 = ['IStruct',[4379.28,3813.89,30.2706,true],[0.99557,0.0939003,-0.00483036],[-0.00495387,0.103686,0.994598], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4366_948243813_6120625_06503 = ['IStruct',[4366.95,3813.61,30.2426,true],[0.993849,0.0939002,-0.0587192],[0.0488967,0.103686,0.993407], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_318853813_3764625_25334 = ['IStruct',[4357.32,3813.38,30.3492,true],287.19,[-0.0109271,0.0228395,0.999679], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4348_332033820_0717824_66050 = ['IStruct',[4348.33,3820.07,24.6605],359.104,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4387_609383908_6110823_57289 = ['IStruct',[4387.61,3908.61,28.7738,true],[-0.997033,0.0227497,-0.0735428],[-0.0725708,0.0409515,0.996522], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4395_533203910_7509823_76639 = ['IStruct',[4395.53,3910.75,28.9673,true],[-0.156364,-0.984959,-0.0735307],[-0.0503189,-0.0664058,0.996523], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4379_890143908_8964823_76699 = ['IStruct',[4379.89,3908.9,28.8795,true],[-0.999441,-0.0198298,-0.0269195],[-0.0281042,0.0621129,0.997673], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_834963910_4067423_51830 = ['IStruct',[4357.83,3910.41,28.6674,true],[-0.862895,-0.503153,-0.0474319],[-0.096389,0.0717182,0.992757], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4389_659183898_0063524_39301 = ['IStruct',[4389.66,3898.01,29.4605,true],[-0.0653187,-0.997864,-0.000186894],[0.093248,-0.00629035,0.995623], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4395_125983923_0842323_86487 = ['IStruct',[4395.13,3923.08,29.9491,true],[-0.13189,-0.814555,-0.564894],[-0.702498,-0.32525,0.633016], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4361_665043966_6350125_23434 = ['IStruct',[4361.67,3966.64,30.3079,true],44.897,[0.00675322,0.000424762,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4364_237793941_9567923_95329 = ['IStruct',[4364.24,3941.96,29.0269,true],236.287,[-0.0067093,0.000917972,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4377_055663897_6984925_21718 = ['IStruct',[4377.06,3897.7,30.2908,true],350.771,[0.00361901,0.00572518,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4351_091313909_8762224_08456 = ['IStruct',[4351.09,3909.88,29.3478,true],[-0.941213,0.318944,-0.111327],[-0.0272167,0.256884,0.966059], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4367_140143862_4406721_64111 = ['IStruct',[4367.14,3862.44,26.7147,true],89.5139,[0.0051053,-0.00444674,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4365_283693858_3535221_56866 = ['IStruct',[4365.28,3858.35,26.6423,true],109.338,[0.00329095,-0.00590825,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4378_651863845_3791521_81144 = ['IStruct',[4378.65,3845.38,26.989,true],[0.961349,0.269001,-0.0587151],[0.0296905,0.110725,0.993408], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4395_193853791_6425820_96485 = ['IStruct',[4395.19,3791.64,26.1601,true],[-0.931293,-0.356899,-0.0729193],[-0.120819,0.113785,0.986132], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4339_745123800_6931221_05564 = ['IStruct',[4339.75,3800.69,26.0153,true],[0.920774,0.387055,0.0486071],[0.0724123,-0.292026,0.953665], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4336_145513797_1721220_84629 = ['IStruct',[4336.15,3797.17,20.8463],96.8093,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4382_694343778_0854520_57597 = ['IStruct',[4382.69,3778.09,25.8231,true],[-0.319725,-0.942145,-0.100689],[-0.178692,-0.0444046,0.982903], {_thisObj setvariable ['model','a3\structures_f_enoch\military\training\craterlong_02_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['DirtCraterLong',[4364.67,3876.33,29.9229,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4364.82,3887.27,30.0281,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4350.26,3891.77,29.6497,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4382.07,3877.65,30.086,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4374.05,3876.52,30.0583,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4362.05,3821.26,29.8694,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4374.57,3825.76,29.8504,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4385.58,3819.71,29.8354,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4380.46,3832.98,29.938,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4359.19,3833.86,30.0597,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4389.55,3857.38,30.1677,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4389.57,3847.07,30.0231,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4345.41,3844.87,29.7219,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4345.59,3856.93,29.8661,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['DirtCraterLong',[4345.24,3807.85,30.8846,true],[0.773991,0.345901,-0.530369],[0.519962,0.130807,0.844114]] call InitStruct; 
+['DirtCraterLong',[4369.01,3800.18,27.5401,true],[0.561654,-0.635037,-0.530352],[0.280392,-0.456982,0.844125]] call InitStruct; 
+['DirtCraterLong',[4358.25,3800.76,27.5854,true],[0.0195405,-0.919828,-0.391835],[-0.331738,-0.375673,0.865344]] call InitStruct; 
+['DirtCraterLong',[4378.11,3798.93,26.3,true],[-0.155654,-0.932917,-0.324711],[0.00726724,-0.32979,0.944026]] call InitStruct; 
+['DirtCraterLong',[4384.91,3791.97,25.3696,true],[-0.816078,0.497943,-0.293375],[-0.0553241,0.437983,0.897279]] call InitStruct; 
+['DirtCraterLong',[4388.96,3807.3,30.2433,true],[-0.605484,-0.73473,-0.305876],[-0.0305547,-0.362592,0.931447]] call InitStruct; 
+['DirtCraterLong',[4377.17,3806.39,29.8849,true],[0.969525,0.244944,-0.00486024],[0.0376963,-0.129547,0.990857]] call InitStruct; 
+['DirtCraterLong',[4368.13,3806.85,29.9494,true],[0.992366,0.123024,-0.00866068],[0.0412241,-0.264705,0.963448]] call InitStruct; 
+['DirtCraterLong',[4358.9,3808.46,29.8947,true],[-0.990461,0.13702,-0.014579],[-0.0410766,-0.192609,0.980415]] call InitStruct; 
+['DirtCraterLong',[4390.13,3814.35,30.7083,true],263.335,[-0.0158357,0.0122027,0.9998]] call InitStruct; 
+['DirtCraterLong',[4379.28,3813.89,30.2706,true],[0.99557,0.0939003,-0.00483036],[-0.00495387,0.103686,0.994598]] call InitStruct; 
+['DirtCraterLong',[4366.95,3813.61,30.2426,true],[0.993849,0.0939002,-0.0587192],[0.0488967,0.103686,0.993407]] call InitStruct; 
+['DirtCraterLong',[4357.32,3813.38,30.3492,true],287.19,[-0.0109271,0.0228395,0.999679]] call InitStruct; 
+['DirtCraterLong',[4348.33,3820.07,24.6605],359.104,[0,0,1]] call InitStruct; 
+['DirtCraterLong',[4387.61,3908.61,28.7738,true],[-0.997033,0.0227497,-0.0735428],[-0.0725708,0.0409515,0.996522]] call InitStruct; 
+['DirtCraterLong',[4395.53,3910.75,28.9673,true],[-0.156364,-0.984959,-0.0735307],[-0.0503189,-0.0664058,0.996523]] call InitStruct; 
+['DirtCraterLong',[4379.89,3908.9,28.8795,true],[-0.999441,-0.0198298,-0.0269195],[-0.0281042,0.0621129,0.997673]] call InitStruct; 
+['DirtCraterLong',[4357.83,3910.41,28.6674,true],[-0.862895,-0.503153,-0.0474319],[-0.096389,0.0717182,0.992757]] call InitStruct; 
+['DirtCraterLong',[4389.66,3898.01,29.4605,true],[-0.0653187,-0.997864,-0.000186894],[0.093248,-0.00629035,0.995623]] call InitStruct; 
+['DirtCraterLong',[4395.13,3923.08,29.9491,true],[-0.13189,-0.814555,-0.564894],[-0.702498,-0.32525,0.633016]] call InitStruct; 
+['DirtCraterLong',[4361.67,3966.64,30.3079,true],44.897,[0.00675322,0.000424762,0.999977]] call InitStruct; 
+['DirtCraterLong',[4364.24,3941.96,29.0269,true],236.287,[-0.0067093,0.000917972,0.999977]] call InitStruct; 
+['DirtCraterLong',[4377.06,3897.7,30.2908,true],350.771,[0.00361901,0.00572518,0.999977]] call InitStruct; 
+['DirtCraterLong',[4351.09,3909.88,29.3478,true],[-0.941213,0.318944,-0.111327],[-0.0272167,0.256884,0.966059]] call InitStruct; 
+['DirtCraterLong',[4367.14,3862.44,26.7147,true],89.5139,[0.0051053,-0.00444674,0.999977]] call InitStruct; 
+['DirtCraterLong',[4365.28,3858.35,26.6423,true],109.338,[0.00329095,-0.00590825,0.999977]] call InitStruct; 
+['DirtCraterLong',[4378.65,3845.38,26.989,true],[0.961349,0.269001,-0.0587151],[0.0296905,0.110725,0.993408]] call InitStruct; 
+['DirtCraterLong',[4395.19,3791.64,26.1601,true],[-0.931293,-0.356899,-0.0729193],[-0.120819,0.113785,0.986132]] call InitStruct; 
+['DirtCraterLong',[4339.75,3800.69,26.0153,true],[0.920774,0.387055,0.0486071],[0.0724123,-0.292026,0.953665]] call InitStruct; 
+['DirtCraterLong',[4336.15,3797.17,20.8463],96.8093,[0,0,1]] call InitStruct; 
+['DirtCraterLong',[4382.69,3778.09,25.8231,true],[-0.319725,-0.942145,-0.100689],[-0.178692,-0.0444046,0.982903]] call InitStruct; 
 ['FarmGarden',[4366.6,3837.83,30.2361,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
 ['FarmGarden',[4366.66,3827.9,30.2057,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
 ['FarmGarden',[4367.91,3819.01,30.1161,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
@@ -1192,10 +1201,10 @@ _4369_729493908_7307125_15302 = ['Decor',[4369.73,3908.73,31.0287,true],182.066,
 _4375_378423810_5595725_39496 = ['IStruct',[4375.38,3810.56,30.5426,true],356.593,[-0.00872315,0.00196313,0.99996], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxbunker_01_rectangle_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4350_329103824_1474625_18284 = ['IStruct',[4350.33,3824.15,31.2484,true],180.879,[0.00855609,-0.00257989,0.99996], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxbunker_01_hex_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4389_172853810_5712926_53763 = ['IStruct',[4389.17,3810.57,32.6032,true],99.8113,[0.003856,0.00804472,0.99996], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxbunker_01_hex_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4361_952153784_6582022_06442 = ['IStruct',[4361.95,3784.66,22.0644],4.53854,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_epa\civ\camping\woodentable_large_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4369_468263921_7356024_76181 = ['IStruct',[4369.47,3921.74,24.7618],95.1833,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_epa\civ\camping\woodentable_large_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_865723954_9016123_73307 = ['IStruct',[4362.87,3954.9,23.7331],351.944,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_epa\civ\camping\woodentable_large_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4376_500983779_2614720_88933 = ['IStruct',[4376.5,3779.26,20.8893],192.199,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_epa\civ\camping\woodentable_large_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['MediumWoodenTable',[4361.95,3784.66,22.0644],4.53854,[0,0,1]] call InitStruct; 
+['MediumWoodenTable',[4369.47,3921.74,24.7618],95.1833,[0,0,1]] call InitStruct; 
+['MediumWoodenTable',[4362.87,3954.9,23.7331],351.944,[0,0,1]] call InitStruct; 
+['MediumWoodenTable',[4376.5,3779.26,20.8893],192.199,[0,0,1]] call InitStruct; 
 _4367_334963847_1965321_93962 = ['Decor',[4367.33,3847.2,29.5402,true],89.1984,[0.00511722,-0.00441431,0.999977], {_thisObj setvariable ['model','a3\structures_f_enoch\military\barracks\controltower_01_ruins_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4399_012703822_5207525_60668 = ['BlockStone',[4399.01,3822.52,36.7801,true],93.7451,[0.00301439,0.00842562,0.99996], {_thisObj setvariable ['model','Land_Cliff_wall_long_F'];}] call InitDecor; // !!! realocated model !!!
 _4400_982423888_6660225_90785 = ['BlockStone',[4400.98,3888.67,37.0812,true],90.8382,[0.00258666,0.00856728,0.99996], {_thisObj setvariable ['model','Land_Cliff_wall_long_F'];}] call InitDecor; // !!! realocated model !!!
@@ -1218,15 +1227,15 @@ _4380_486333884_5344224_92216 = ['Decor',[4380.49,3884.53,24.9222],345.439,[0,0,
 ['CampfireDisabled',[4374.19,3809.42,30.6504,true],0,[-0.0087209,0.00195305,0.99996]] call InitStruct; 
 ['CampfireDisabled',[4371.29,3904.14,30.2531,true],0,[0.00849219,-0.00276204,0.99996]] call InitStruct; 
 _4370_737793921_0637221_18946 = ['IStruct',[4370.74,3921.06,26.3483,true],[0.990052,-0.0701429,0.121971],[-0.116746,0.0743135,0.990378], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltkerb_01_pile_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4368_393073797_2995619_16355 = ['IStruct',[4368.39,3797.3,19.1635],3.13457,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\ml_object_2\l01_props\stair.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4358_400393797_6599119_16623 = ['IStruct',[4358.4,3797.66,19.1662],3.13457,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\ml_object_2\l01_props\stair.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4374_249023914_1220719_54225 = ['IStruct',[4374.25,3914.12,19.5423],181.665,[0,0,1], {_thisObj setvariable ['model','ml\ml_object_new\ml_object_2\l01_props\stair.p3d'];}] call InitStruct; // !!! realocated model !!!
+['SteelRustyStairs',[4368.39,3797.3,19.1635],3.13457,[0,0,1]] call InitStruct; 
+['SteelRustyStairs',[4358.4,3797.66,19.1662],3.13457,[0,0,1]] call InitStruct; 
+['SteelRustyStairs',[4374.25,3914.12,19.5423],181.665,[0,0,1]] call InitStruct; 
 _4364_050783797_6081521_71900 = ['Decor',[4364.05,3797.61,21.719],184.058,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\bunkers\bunker_01_tall_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4361_188483784_8435122_02082 = ['IStruct',[4361.19,3784.84,22.0208],4.26857,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\bunkers\bunker_01_hq_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4371_473633923_8830624_64848 = ['IStruct',[4371.47,3923.88,24.6485],184.361,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\military\bunkers\bunker_01_hq_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4361_456053922_5256324_43335 = ['IStruct',[4361.46,3922.53,24.4333],86.4689,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon01_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4361_525393926_2463424_44009 = ['IStruct',[4361.53,3926.25,24.4401],93.724,[0,0,1], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon01_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4350_461913898_9365225_40619 = ['IStruct',[4350.46,3898.94,30.8329,true],[0.933624,0.267344,-0.23848],[0.247488,0,0.968891], {_thisObj setvariable ['model','a3\structures_f\households\slum\cargo_addon01_v2_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['SteelCanopySmall',[4361.46,3922.53,24.4333],86.4689,[0,0,1]] call InitStruct; 
+['SteelCanopySmall',[4361.53,3926.25,24.4401],93.724,[0,0,1]] call InitStruct; 
+['SteelCanopySmall',[4350.46,3898.94,30.8329,true],[0.933624,0.267344,-0.23848],[0.247488,0,0.968891]] call InitStruct; 
 ['TorchHolderCharged',[4392.62,3917.63,23.335],173.928,[0,0,1]] call InitStruct; 
 ['TorchHolderCharged',[4350,3921.08,23.8755],178.836,[0,0,1]] call InitStruct; 
 ['TorchHolderCharged',[4384.18,3913.51,23.4002],185.157,[0,0,1]] call InitStruct; 
@@ -1239,13 +1248,13 @@ _4350_461913898_9365225_40619 = ['IStruct',[4350.46,3898.94,30.8329,true],[0.933
 ['TorchHolderCharged',[4354.85,3925.2,32.2881,true],[-0.814686,-0.0409134,-0.578457],[-0.579464,0.0186529,0.814784]] call InitStruct; 
 ['TorchHolderCharged',[4337.6,3791.74,29.0437,true],[0.175195,0.691011,-0.701292],[0.0215221,0.709451,0.704426]] call InitStruct; 
 ['TorchHolderCharged',[4395.98,3789.33,28.535,true],2.3849,[0.0196853,0.705103,0.708832]] call InitStruct; 
-_4394_830083865_7788125_21408 = ['Decor',[4394.83,3865.78,25.2141],97.6097,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4394_705083856_0349124_71671 = ['Decor',[4394.71,3856.03,24.7167],82.9811,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4395_183593846_5263725_75009 = ['Decor',[4395.18,3846.53,25.7501],94.0901,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4391_528813819_7688024_77591 = ['IStruct',[4391.53,3819.77,24.7759],82.2392,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4344_380373907_1193825_42216 = ['Decor',[4344.38,3907.12,25.4222],89.0865,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4343_383303897_4189525_27799 = ['Decor',[4343.38,3897.42,25.278],103.661,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4342_239263887_6379425_27695 = ['Decor',[4342.24,3887.64,25.277],89.0865,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\cultural\castleruins\castleruins_01_wall_10m_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['MediumStoneWall',[4394.83,3865.78,25.2141],97.6097,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4394.71,3856.03,24.7167],82.9811,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4395.18,3846.53,25.7501],94.0901,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4391.53,3819.77,24.7759],82.2392,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4344.38,3907.12,25.4222],89.0865,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4343.38,3897.42,25.278],103.661,[0,0,1]] call InitDecor; 
+['MediumStoneWall',[4342.24,3887.64,25.277],89.086,[0,0,1]] call InitDecor; 
 _4368_930663923_1594228_65688 = ['IStruct',[4368.93,3923.16,28.6569],94.186,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4390_061523929_4011229_40295 = ['IStruct',[4390.06,3929.4,29.4029],274.212,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4348_651373930_3469232_44533 = ['IStruct',[4348.65,3930.35,35.4407,true],[0.999634,0.0270677,-1.50924e-06],[-7.90827e-07,-2.65519e-05,-1], {_thisObj setvariable ['model','a3\structures_f_exp\industrial\sugarcanefactory_01\scf_01_shredder_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -1254,43 +1263,43 @@ _4348_651373930_3469232_44533 = ['IStruct',[4348.65,3930.35,35.4407,true],[0.999
 ['LampKeroseneHolderCharged',[4343.56,3796.76,20.5975],5.13236,[0,0,1]] call InitStruct; 
 ['LampKeroseneHolderCharged',[4390.78,3807.44,25.9237],175.787,[0,0,1]] call InitStruct; 
 _4348_532233902_5075724_97333 = ['IStruct',[4348.53,3902.51,31.3691,true],273.981,[-0.00305373,-0.00833909,0.999961], {_thisObj setvariable ['model','a3\structures_f_enoch\military\bunkers\bunker_02_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4384_753423847_2038626_83683 = ['IStruct',[4384.75,3847.2,31.9257,true],273.303,[0.00232297,-0.00330715,0.999992], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_3m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4343_033203796_7055722_75577 = ['IStruct',[4343.03,3796.71,27.8626,true],94.0054,[0.00473766,-0.00482773,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4389_026373794_8974622_61487 = ['IStruct',[4389.03,3794.9,27.7217,true],273.259,[-0.00480348,0.00477326,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4365_018553786_5395522_74046 = ['IStruct',[4365.02,3786.54,27.8473,true],274.527,[-0.00469181,0.00487862,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4392_464843917_8664624_89835 = ['IStruct',[4392.46,3917.87,30.0052,true],1.44875,[0.00460653,0.00495803,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4349_830083921_4055225_57583 = ['IStruct',[4349.83,3921.41,30.6826,true],2.16031,[0.004669,0.00489848,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_180663921_9704625_01476 = ['IStruct',[4362.18,3921.97,30.1216,true],89.5099,[0.00510196,-0.0044248,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_721193927_6701725_01941 = ['IStruct',[4362.72,3927.67,30.1262,true],99.9694,[0.00421172,-0.00527548,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4387_488283848_6728526_83566 = ['IStruct',[4387.49,3848.67,31.9425,true],2.16031,[0.004669,0.00489848,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4395_340333848_4318826_85933 = ['IStruct',[4395.34,3848.43,31.9661,true],2.16031,[0.004669,0.00489848,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4390_164063800_5913126_51493 = ['IStruct',[4390.16,3800.59,31.6217,true],1.01179,[0.00457506,0.00498898,0.999977], {_thisObj setvariable ['model','a3\structures_f_exp\military\pillboxes\pillboxwall_01_6m_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4354_809573841_2526925_21254 = ['IStruct',[4354.81,3841.25,30.4897,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4347_619633840_8505924_93537 = ['IStruct',[4347.62,3840.85,30.2125,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4346_363283851_1994624_93355 = ['IStruct',[4346.36,3851.2,30.2107,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4387_062503862_5258825_04347 = ['IStruct',[4387.06,3862.53,30.3206,true],random 360,[-0.00863371,0.00235617,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4387_229003859_6145025_12097 = ['IStruct',[4387.23,3859.61,30.3981,true],random 360,[0.00170118,0.00878638,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4352_704103914_1699224_00469 = ['IStruct',[4352.7,3914.17,29.2818,true],random 360,[0.00331098,-0.00828664,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4346_997073915_7814923_94380 = ['IStruct',[4347,3915.78,29.2209,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4347_427733871_4606925_06803 = ['IStruct',[4347.43,3871.46,30.3451,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4348_707033862_4978024_91568 = ['IStruct',[4348.71,3862.5,30.1928,true],random 360,[0.00455933,-0.00768819,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4352_282233868_6752925_07933 = ['IStruct',[4352.28,3868.68,30.3564,true],random 360,[-0.00795498,0.0041009,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_888673946_0915523_93063 = ['IStruct',[4357.89,3946.09,29.2077,true],random 360,[0.00331098,-0.00828664,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4356_969733950_7121623_62838 = ['IStruct',[4356.97,3950.71,28.9055,true],random 360,[0.00331098,-0.00828664,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4360_599613925_5036624_04340 = ['IStruct',[4360.6,3925.5,29.3205,true],random 360,[0.00331098,-0.00828664,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4367_683593872_4702125_35729 = ['IStruct',[4367.68,3872.47,30.6344,true],random 360,[-0.00795498,0.0041009,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4377_858403783_1284220_90565 = ['IStruct',[4377.86,3783.13,26.1828,true],random 360,[0.00170118,0.00878638,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4381_958503788_6311020_88899 = ['IStruct',[4381.96,3788.63,26.1661,true],random 360,[0.00170118,0.00878638,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_debris_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['ConcreteGreenWall',[4384.75,3847.2,31.9257,true],273.303,[0.00232297,-0.00330715,0.999992]] call InitStruct; 
+['ConcreteGreenWall2',[4343.03,3796.71,27.8626,true],94.0054,[0.00473766,-0.00482773,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4389.03,3794.9,27.7217,true],273.259,[-0.00480348,0.00477326,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4365.02,3786.54,27.8473,true],274.527,[-0.00469181,0.00487862,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4392.46,3917.87,30.0052,true],1.44875,[0.00460653,0.00495803,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4349.83,3921.41,30.6826,true],2.16031,[0.004669,0.00489848,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4362.18,3921.97,30.1216,true],89.5099,[0.00510196,-0.0044248,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4362.72,3927.67,30.1262,true],99.9694,[0.00421172,-0.00527548,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4387.49,3848.67,31.9425,true],2.16031,[0.004669,0.00489848,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4395.34,3848.43,31.9661,true],2.16031,[0.004669,0.00489848,0.999977]] call InitStruct; 
+['ConcreteGreenWall2',[4390.16,3800.59,31.6217,true],1.01179,[0.00457506,0.00498898,0.999977]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4354.81,3841.25,30.4897,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4347.62,3840.85,30.2125,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4346.36,3851.2,30.2107,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4387.06,3862.53,30.3206,true],random 360,[-0.00863371,0.00235617,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4387.23,3859.61,30.3981,true],random 360,[0.00170118,0.00878638,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4352.7,3914.17,29.2818,true],random 360,[0.00331098,-0.00828664,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4347,3915.78,29.2209,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4347.43,3871.46,30.3451,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4348.71,3862.5,30.1928,true],random 360,[0.00455933,-0.00768819,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4352.28,3868.68,30.3564,true],random 360,[-0.00795498,0.0041009,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4357.89,3946.09,29.2077,true],random 360,[0.00331098,-0.00828664,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4356.97,3950.71,28.9055,true],random 360,[0.00331098,-0.00828664,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4360.6,3925.5,29.3205,true],random 360,[0.00331098,-0.00828664,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4367.68,3872.47,30.6344,true],random 360,[-0.00795498,0.0041009,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4377.86,3783.13,26.1828,true],random 360,[0.00170118,0.00878638,0.99996]] call InitStruct; 
+['SmallPileOfConcreteFragments',[4381.96,3788.63,26.1661,true],random 360,[0.00170118,0.00878638,0.99996]] call InitStruct; 
 _4354_184573844_6464825_02193 = ['IStruct',[4354.18,3844.65,30.5924,true],3.24557,[0.0464585,-0.00228284,0.998918], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4358_009283843_8874525_62018 = ['IStruct',[4358.01,3843.89,30.9457,true],[0.130534,0.905433,-0.403922],[-0.0116359,0.408779,0.912559], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4351_038093864_6591824_89489 = ['IStruct',[4351.04,3864.66,30.4577,true],[0.069254,0.997556,-0.00927051],[0.132679,0,0.991159], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4350_199223845_3024925_09510 = ['IStruct',[4350.2,3845.3,31.8052,true],9.30062,[-0.00809004,0.00382752,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4391_379883864_6635725_12592 = ['IStruct',[4391.38,3864.66,31.836,true],17.4411,[-0.00746866,0.00493206,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4352_239263916_4699724_07720 = ['IStruct',[4352.24,3916.47,30.7873,true],3.97248,[-0.00840881,0.00306231,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4354_940433918_0485824_20566 = ['IStruct',[4354.94,3918.05,30.9157,true],92.0202,[0.00276977,0.0085067,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4351_113283858_9521525_49287 = ['IStruct',[4351.11,3858.95,32.1967,true],182.236,[0.0431793,-0.00279339,0.999063], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4384_410163863_1699225_55626 = ['IStruct',[4384.41,3863.17,32.2663,true],268.664,[-0.00226689,-0.00865429,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4379_689943780_4218821_04377 = ['IStruct',[4379.69,3780.42,27.7539,true],180.333,[0.00856705,-0.00250885,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['MediumConcreteWallDestroyed',[4350.2,3845.3,31.8052,true],9.30062,[-0.00809004,0.00382752,0.99996]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4391.38,3864.66,31.836,true],17.4411,[-0.00746866,0.00493206,0.99996]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4352.24,3916.47,30.7873,true],3.97248,[-0.00840881,0.00306231,0.99996]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4354.94,3918.05,30.9157,true],92.0202,[0.00276977,0.0085067,0.99996]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4351.11,3858.95,32.1967,true],182.236,[0.0431793,-0.00279339,0.999063]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4384.41,3863.17,32.2663,true],268.664,[-0.00226689,-0.00865429,0.99996]] call InitStruct; 
+['MediumConcreteWallDestroyed',[4379.69,3780.42,27.7539,true],180.333,[0.00856705,-0.00250885,0.99996]] call InitStruct; 
 _4344_609383845_2512225_11297 = ['IStruct',[4344.61,3845.25,31.8153,true],10.4084,[0.00594023,0.00384049,0.999975], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4385_804203866_3295925_35778 = ['IStruct',[4385.8,3866.33,32.0602,true],5.95188,[0.00562838,0.00428999,0.999975], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4347_094733916_7502424_16080 = ['IStruct',[4347.09,3916.75,30.8632,true],5.95188,[0.00562838,0.00428999,0.999975], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_damaged_right_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -1306,9 +1315,9 @@ _4391_849613859_2722225_47959 = ['IStruct',[4391.85,3859.27,32.1781,true],7.7903
 _4377_839843866_1191425_30894 = ['IStruct',[4377.84,3866.12,32.0075,true],7.79031,[-0.00818978,0.00361018,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4381_758303866_2922425_36131 = ['IStruct',[4381.76,3866.29,32.0598,true],348.881,[-0.00891776,0.000761318,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4345_720703861_5180725_20725 = ['IStruct',[4345.72,3861.52,31.9058,true],1.07035,[-0.00855598,0.00262701,0.99996], {_thisObj setvariable ['model','a3\structures_f_argo\walls\military\mil_wallbig_4m_battered_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4354_705083852_8366729_40144 = ['Decor',[4354.71,3852.84,32.1974,true],[0.19419,0.977417,0.0833492],[-0.00222187,-0.0845282,0.996419], {_thisObj setvariable ['model','a3\structures_f\walls\canal_wall_d_left_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4352_068853853_9638729_25793 = ['Decor',[4352.07,3853.96,32.0699,true],[-0.193852,-0.973869,0.118323],[0.00683333,0.119268,0.992839], {_thisObj setvariable ['model','a3\structures_f\walls\canal_wall_d_left_f.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4372_273443844_6555226_87355 = ['IStruct',[4372.27,3844.66,29.6555,true],[0.0941195,0.993566,0.0629953],[0.00529651,-0.063775,0.99795], {_thisObj setvariable ['model','a3\structures_f\walls\canal_wall_d_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['BigConcreteWallDestroyed',[4354.71,3852.84,32.1974,true],[0.19419,0.977417,0.0833492],[-0.00222187,-0.0845282,0.996419]] call InitStruct; 
+['BigConcreteWallDestroyed',[4352.07,3853.96,32.0699,true],[-0.193852,-0.973869,0.118323],[0.00683333,0.119268,0.992839]] call InitStruct; 
+['BigConcreteWallDestroyed',[4372.27,3844.66,29.6555,true],[0.0941195,0.993566,0.0629953],[0.00529651,-0.063775,0.99795]] call InitStruct; 
 _4356_784673846_1091324_87024 = ['IStruct',[4356.78,3846.11,30.4262,true],[0.971185,-0.0805376,-0.224304],[0.212084,-0.13727,0.967562], {_thisObj setvariable ['model','a3\structures_f\walls\canal_wall_d_center_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 ['WoodenChair',[4362.9,3784.27,22.1352],95.1341,[0,0,1]] call InitItem; 
 ['WoodenChair',[4361.91,3783.34,22.1511],178.459,[0,0,1]] call InitItem; 
@@ -1399,7 +1408,7 @@ _4382_473633847_3464422_49593 = ['IStruct',[4382.47,3847.35,27.9588,true],272.95
 _4375_140143844_9223622_21682 = ['IStruct',[4375.14,3844.92,27.6796,true],1.54506,[-0.00847229,0.00266962,0.999961], {_thisObj setvariable ['model','a3\structures_f\households\slum\slum_house01_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4357_912113860_9543522_23441 = ['IStruct',[4357.91,3860.95,27.6972,true],272.958,[-0.00287709,-0.0084049,0.999961], {_thisObj setvariable ['model','a3\structures_f\households\slum\slum_house01_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4393_895023855_2121625_69488 = ['IStruct',[4393.9,3855.21,30.96,true],[-0.282671,0.936657,0.20681],[0.169024,-0.163591,0.971941], {_thisObj setvariable ['model','a3\structures_f\households\slum\slum_house01_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4358_330083868_5097725_16844 = ['IStruct',[4358.33,3868.51,30.6412,true],94.6624,[0.00314122,0.00833466,0.99996], {_thisObj setvariable ['model','a3\structures_f\households\slum\slum_house02_ruins_f.p3d'];}] call InitStruct; // !!! realocated model !!!
+['SmallRuinedWoodenBuilding',[4358.33,3868.51,30.6412,true],94.6624,[0.00314122,0.00833466,0.99996]] call InitStruct; 
 _4372_856453833_6875024_87242 = ['Decor',[4372.86,3833.69,24.8724],182.158,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_enoch\industrial\houses\workshop_04_ruins_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4375_461433848_3986821_94456 = ['Decor',[4375.46,3848.4,26.9006,true],[-0.691578,0.721633,0.0310661],[-0.156846,-0.192019,0.968777], {_thisObj setvariable ['model','a3\structures_f_enoch\industrial\houses\workshop_04_ruins_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 ['BlockDirt',[4357.2,3827.9,25.2081],182.157,[0,0,1]] call InitDecor; 
@@ -1492,7 +1501,7 @@ _4375_461433848_3986821_94456 = ['Decor',[4375.46,3848.4,26.9006,true],[-0.69157
 ['BlockDirt',[4379.94,3776.35,20.9253],182.157,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4389.23,3776.3,29.7536],167.16,[0,0,1]] call InitDecor; 
 ['BlockDirt',[4349.68,3923.86,23.9979],182.157,[0,0,1]] call InitDecor; 
-_4347_251463845_814210_00029 = ['Decor',[4347.25,3845.81,23.7108,true],182.052,[-0.00532323,-0.00464223,0.999975], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgesea_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['LargeConcretePillars',[4347.25,3845.81,23.7108,true],182.052,[-0.00532323,-0.00464223,0.999975]] call InitDecor; 
 _4378_339843842_2128926_12243 = ['Decor',[4378.34,3842.21,28.1261,true],[-0.0358079,-0.993246,0.110368],[-0.00531582,0.110626,0.993848], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4378_256843841_7570832_12826 = ['Decor',[4378.26,3841.76,40.09,true],[0.0435462,0.981418,0.186874],[0.00978151,0.186624,-0.982383], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4356_036133865_4804730_33037 = ['Decor',[4356.04,3865.48,32.334,true],[-0.0358079,-0.993246,0.110368],[-0.00531582,0.110626,0.993848], {_thisObj setvariable ['model','a3\structures_f_exp\infrastructure\bridges\bridgewooden_01_pillar_f.p3d'];}] call InitDecor; // !!! realocated model !!!
@@ -1508,36 +1517,36 @@ _4376_665043756_4409216_41700 = ['PowerGenerator',[4376.67,3756.44,16.417],18.74
 }] call InitStruct; 
 _4339_032233875_0952116_41700 = ['PowerGenerator',[4339.03,3875.1,16.417],146.638,[0,0,1], {go_editor_globalRefs set ["geniz (1)",_thisObj];
 }] call InitStruct; 
-_4375_707523795_0275920_94881 = ['IStruct',[4375.71,3795.03,25.7389,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4349_308593799_5415020_89313 = ['IStruct',[4349.31,3799.54,25.6832,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4363_816413911_1071823_39905 = ['IStruct',[4363.82,3911.11,28.1891,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4383_694823912_3803723_54124 = ['IStruct',[4383.69,3912.38,28.3313,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_625983949_0559123_75808 = ['IStruct',[4362.63,3949.06,28.5481,true],85.2483,[0.00542334,-0.00405621,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4353_104493956_7922423_72008 = ['IStruct',[4353.1,3956.79,28.5101,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00500707,0.00456367,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4392_024413905_0478524_02930 = ['IStruct',[4392.02,3905.05,28.7094,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[-0.155503,0.169105,0.973254], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4398_567873799_4284721_18010 = ['IStruct',[4398.57,3799.43,26.054,true],[0.996502,-0.0806708,-0.0218432],[0.00467663,-0.207125,0.978303], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4392_438483798_6306220_97884 = ['IStruct',[4392.44,3798.63,20.9788],339.197,[0,0,1], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4385_295413800_5764221_07429 = ['IStruct',[4385.3,3800.58,21.0743],250.691,[0,0,1], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka3.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_189453794_7204620_90067 = ['IStruct',[4357.19,3794.72,25.6907,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4353_916993918_1135323_66411 = ['IStruct',[4353.92,3918.11,28.4542,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4361_413093913_4772923_60020 = ['IStruct',[4361.41,3913.48,28.3903,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4368_806153913_3796423_75666 = ['IStruct',[4368.81,3913.38,28.5467,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4359_522463928_6843323_74575 = ['IStruct',[4359.52,3928.68,28.5358,true],23.2526,[0.00612667,0.00288556,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4362_914553923_2985824_02341 = ['IStruct',[4362.91,3923.3,28.8135,true],359.692,[0.00446015,0.00509374,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_031253936_2067924_20226 = ['IStruct',[4357.03,3936.21,28.9923,true],1.45107,[0.00461559,0.00495436,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4363_419433960_6335424_75203 = ['IStruct',[4363.42,3960.63,29.5637,true],[-0.153664,0.973365,0.170141],[-0.103517,-0.187096,0.976872], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4370_942383868_0434624_77519 = ['IStruct',[4370.94,3868.04,29.498,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00555209,0.142322,0.989805], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4383_247073843_8010322_87652 = ['IStruct',[4383.25,3843.8,27.516,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[-0.453267,0.267132,0.850405], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4347_864753791_9575220_97173 = ['IStruct',[4347.86,3791.96,25.7618,true],68.2617,[0.00637033,-0.00229384,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4341_828123791_3459521_04178 = ['IStruct',[4341.83,3791.35,25.8318,true],101.456,[0.00407343,-0.00540423,0.999977], {_thisObj setvariable ['model','ml_shabut\nvprops\gryazyuka4.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4349_629883876_1840824_59599 = ['Decor',[4349.63,3876.18,30.494,true],[0.592988,0.792372,0.143221],[-0.0858152,-0.114665,0.989691], {_thisObj setvariable ['model','ca\structures_e\housec\house_c_1_ruins_ep1.p3d'];}] call InitDecor; // !!! realocated model !!!
+['SmallDirtLight',[4375.71,3795.03,25.7389,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtLight',[4349.31,3799.54,25.6832,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtLight',[4363.82,3911.11,28.1891,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtLight',[4383.69,3912.38,28.3313,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtLight',[4362.63,3949.06,28.5481,true],85.2483,[0.00542334,-0.00405621,0.999977]] call InitStruct; 
+['SmallDirtLight',[4353.1,3956.79,28.5101,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00500707,0.00456367,0.999977]] call InitStruct; 
+['SmallDirtLight',[4392.02,3905.05,28.7094,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[-0.155503,0.169105,0.973254]] call InitStruct; 
+['SmallDirtLight',[4398.57,3799.43,26.054,true],[0.996502,-0.0806708,-0.0218432],[0.00467663,-0.207125,0.978303]] call InitStruct; 
+['SmallDirtLight',[4392.44,3798.63,20.9788],339.197,[0,0,1]] call InitStruct; 
+['SmallDirtLight',[4385.3,3800.58,21.0743],250.691,[0,0,1]] call InitStruct; 
+['SmallDirtBrown',[4357.19,3794.72,25.6907,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 2,cos __r * 2,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4353.92,3918.11,28.4542,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4361.41,3913.48,28.3903,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4368.81,3913.38,28.5467,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00663687,0.00136713,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4359.52,3928.68,28.5358,true],23.2526,[0.00612667,0.00288556,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4362.91,3923.3,28.8135,true],359.692,[0.00446015,0.00509374,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4357.03,3936.21,28.9923,true],1.45107,[0.00461559,0.00495436,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4363.42,3960.63,29.5637,true],[-0.153664,0.973365,0.170141],[-0.103517,-0.187096,0.976872]] call InitStruct; 
+['SmallDirtBrown',[4370.94,3868.04,29.498,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[0.00555209,0.142322,0.989805]] call InitStruct; 
+['SmallDirtBrown',[4383.25,3843.8,27.516,true] call{__v = _this select [0,3];__r = random 360;__v = __v vectorAdd [sin __r * 1,cos __r * 1,0];if (count _this > 3) then {__v = __v + [true]};__v},random 360,[-0.453267,0.267132,0.850405]] call InitStruct; 
+['SmallDirtBrown',[4347.86,3791.96,25.7618,true],68.2617,[0.00637033,-0.00229384,0.999977]] call InitStruct; 
+['SmallDirtBrown',[4341.83,3791.35,25.8318,true],101.456,[0.00407343,-0.00540423,0.999977]] call InitStruct; 
+['BigGreyRuinedBuilding',[4349.63,3876.18,30.494,true],[0.592988,0.792372,0.143221],[-0.0858152,-0.114665,0.989691]] call InitDecor; 
 _4353_222663848_3339824_38318 = ['Decor',[4353.22,3848.33,24.3832],3.02841,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housek\house_k_3_ruins_ep1.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4380_294923859_4397023_73340 = ['Decor',[4380.29,3859.44,23.7334],93.8393,[0,0,1], {_thisObj setvariable ['model','ca\structures_e\housek\house_k_5_ruins_ep1.p3d'];}] call InitDecor; // !!! realocated model !!!
 _4377_198243914_5983923_77199 = ['IStruct',[4377.2,3914.6,32.5991,true],2.79429,[-0.00895248,-0.00204156,0.999958], {_thisObj setvariable ['model','ca\buildings2\ind_cementworks\ind_expedice\ind_expedice_2_ruins.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4401_869143794_4794920_49638 = ['IStruct',[4401.87,3794.48,29.5067,true],91.2496,[0.00494937,-0.00457214,0.999977], {_thisObj setvariable ['model','ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4331_960943796_5249020_66158 = ['IStruct',[4331.96,3796.52,29.6719,true],91.2496,[0.00494937,-0.00457214,0.999977], {_thisObj setvariable ['model','ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d'];}] call InitStruct; // !!! realocated model !!!
-_4357_116213969_4094224_75376 = ['Decor',[4357.12,3969.41,33.7641,true],174.502,[-0.00396189,-0.00546288,0.999977], {_thisObj setvariable ['model','ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4379_428713771_5241720_39592 = ['IStruct',[4379.43,3771.52,29.4063,true],176.271,[-0.00413186,-0.00533985,0.999977], {_thisObj setvariable ['model','ml\ml_germogate\l_02_alex_vorota_custom_1_2.p3d'];}] call InitStruct; // !!! realocated model !!!
+['BigGermoGate1',[4401.87,3794.48,29.5067,true],91.2496,[0.00494937,-0.00457214,0.999977]] call InitDecor; 
+['BigGermoGate1',[4331.96,3796.52,29.6719,true],91.2496,[0.00494937,-0.00457214,0.999977]] call InitDecor; 
+['BigGermoGate1',[4357.12,3969.41,33.7641,true],174.502,[-0.00396189,-0.00546288,0.999977]] call InitDecor; 
+['BigGermoGate1',[4379.43,3771.52,29.4063,true],176.271,[-0.00413186,-0.00533985,0.999977]] call InitDecor; 
 _4370_267583923_9641126_68098 = ['LampWall',[4370.27,3923.96,31.6548,true],[0.599165,0.800625,5.12227e-07],[-0.800578,0.59913,-0.0108469], {go_editor_globalRefs set ["LampWall G:6wxI7lNcRxI",_thisObj];
 }] call InitStruct; 
 _4373_067383923_6262226_68342 = ['LampWall',[4373.07,3923.63,31.6573,true],[0.599165,0.800625,5.12227e-07],[-0.800578,0.59913,-0.0108469], {go_editor_globalRefs set ["LampWall G:6wxI7lNcRxI (1)",_thisObj];
@@ -1584,11 +1593,11 @@ _4346_747073901_6569825_38885 = ['AmmoBoxRifle',[4346.75,3901.66,25.3888],8.2014
 ['BlackSmallStove',[4379.07,3778.93,20.9224],6.0686,[0,0,1]] call InitStruct; 
 ['MeatGrinder',[4363.03,3954.2,24.5597],176.277,[0,0,1]] call InitStruct; 
 ['MeatGrinder',[4376.12,3778.42,21.716],10.098,[0,0,1]] call InitStruct; 
-_4357_373053960_8825734_43834 = ['Decor',[4357.37,3960.88,39.4883,true],[-0.0619666,0.998078,-2.57199e-05],[-1.0829e-06,-2.58366e-05,-1], {_thisObj setvariable ['model','ca\structures\rail\rail_misc\rail_najazdovarampa.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4350_485353970_4875525_26957 = ['Decor',[4350.49,3970.49,30.5543,true],[0.000850232,-0.00848114,0.999964],[0.995,0.0998798,1.11485e-06], {_thisObj setvariable ['model','ca\structures\rail\rail_misc\rail_najazdovarampa.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4357_155763978_8610823_91766 = ['Decor',[4357.16,3978.86,23.9177],352.46,[0,0,1], {_thisObj setvariable ['model','ca\structures\rail\rail_misc\rail_najazdovarampa.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4363_217773972_1672425_32767 = ['Decor',[4363.22,3972.17,30.0388,true],[4.37083e-08,-0.0117995,-0.99993],[-1,0,-4.37114e-08], {_thisObj setvariable ['model','ca\structures\rail\rail_misc\rail_najazdovarampa.p3d'];}] call InitDecor; // !!! realocated model !!!
-_4377_541993761_2158228_57204 = ['Decor',[4377.54,3761.22,33.622,true],[-0.0619666,0.998078,-2.57199e-05],[-1.0829e-06,-2.58366e-05,-1], {_thisObj setvariable ['model','ca\structures\rail\rail_misc\rail_najazdovarampa.p3d'];}] call InitDecor; // !!! realocated model !!!
+['BigConcreteFloor',[4357.37,3960.88,39.4883,true],[-0.0619666,0.998078,-2.57199e-05],[-1.0829e-06,-2.58366e-05,-1]] call InitDecor; 
+['BigConcreteFloor',[4350.49,3970.49,30.5543,true],[0.000850232,-0.00848114,0.999964],[0.995,0.0998798,1.11485e-06]] call InitDecor; 
+['BigConcreteFloor',[4357.16,3978.86,23.9177],352.46,[0,0,1]] call InitDecor; 
+['BigConcreteFloor',[4363.22,3972.17,30.0388,true],[4.37083e-08,-0.0117995,-0.99993],[-1,0,-4.37114e-08]] call InitDecor; 
+['BigConcreteFloor',[4377.54,3761.22,33.622,true],[-0.0619666,0.998078,-2.57199e-05],[-1.0829e-06,-2.58366e-05,-1]] call InitDecor; 
 _4372_575203908_6550325_72888 = ['PowerSwitcher',[4372.58,3908.66,25.7289],99.1226,[0,0,1], {go_editor_globalRefs set ["PowerSwitcher G:IAVU97bsjzA",_thisObj];
 }] call InitStruct; 
 _4363_322273796_7512227_44671 = ['PowerSwitcherBox',[4363.32,3796.75,27.4467],0.455674,[0,0,1], {go_editor_globalRefs set ["PowerSwitcherBox G:x/eKNNs5Wj4",_thisObj];
@@ -1615,15 +1624,52 @@ _4349_763673924_3977124_02600 = ['CollectionSpawnPoint',[4349.76,3924.4,24.026],
 _4391_580573921_2932123_95404 = ['CollectionSpawnPoint',[4391.58,3921.29,23.954],0,[0,0,1]] call InitStruct; 
 _4394_078123794_8261721_12407 = ['CollectionSpawnPoint',[4394.08,3794.83,21.1241],0,[0,0,1]] call InitStruct; 
 _4337_374023796_6796921_11490 = ['CollectionSpawnPoint',[4337.37,3796.68,21.1149],0,[0,0,1]] call InitStruct; 
-['ConcreteSewageSegment',[4095,3795,10],90,[0,0,1]] call InitStruct; 
-['SmallClothShelter',[4095,3710,16.43,true],0,[0.00566271,-0.00693096,0.99996]] call InitStruct; 
-['WoodenToiletSmall',[4095,3880,10],180,[0,0,1]] call InitStruct; 
-['FortRampart',[4129.88,3843.5,8.375],0,[0,0,1]] call InitStruct; 
-['FortRampart',[4114.5,3828.25,8.625],0,[0,0,1]] call InitStruct; 
-['FortRampart',[4115.62,3836.62,8.625],180,[0,0,1]] call InitStruct; 
-['FortRampart',[4118.25,3839.25,8.625],90,[0,0,1]] call InitStruct; 
+['FortRampart',[4129.88,3853.5,8.375],0,[0,0,1]] call InitStruct; 
+['FortRampart',[4114.5,3838.25,8.625],0,[0,0,1]] call InitStruct; 
+['FortRampart',[4115.62,3846.62,8.625],180,[0,0,1]] call InitStruct; 
+['FortRampart',[4118.25,3849.25,8.625],90,[0,0,1]] call InitStruct; 
 ['FortRampart',[4135.12,3808.65,13.6595,true],[3.89414e-07,-0.996195,-0.0871556],[0,-0.0871556,0.996195]] call InitStruct; 
-['FortRampart',[4106,3843.38,8.25],0,[0,0,1]] call InitStruct; 
+['FortRampart',[4106,3853.38,8.25],0,[0,0,1]] call InitStruct; 
+['SmallClothShelter',[4101.62,3795.12,17.43,true],0,[0.00659634,0.00161941,0.999977]] call InitStruct; 
+['DBShotgun',[4073.88,3721.62,12.5251,true],0,[0.00699926,0.00103578,0.999975]] call InitItem; 
+['PistolOneShoot',[4073.38,3721.62,12.584,true],0,[0.00699926,0.00103578,0.999975]] call InitItem; 
+['SawedOff',[4075.23,3722.85,7.5],0,[0,0,1]] call InitItem; 
+['ShotgunMini',[4074.75,3721.5,7.5],0,[0,0,1]] call InitItem; 
+['PistolHandmade',[4075.25,3721.5,12.5756,true],0,[0.00659634,0.00161941,0.999977]] call InitItem; 
+['PistolPBM',[4075.62,3721.5,12.5714,true],0,[0.00659634,0.00161941,0.999977]] call InitItem; 
+['Revolver',[4075.05,3722.78,12.5688,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['RifleAuto',[4077.4,3723.7,12.6282,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['RifleBastard',[4077.74,3723.66,12.4863,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['RifleFinisher',[4078.2,3721.37,12.4952,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['RifleFinisherSmall',[4077.6,3721.38,12.5585,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['RifleSVT',[4078.43,3721.29,12.5292,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['Shotgun',[4078.46,3723.66,12.5255,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+_4077_852053721_375247_54287 = ['IStruct',[4077.85,3721.38,12.5429,true],0,[-0.00566278,0.00693103,0.99996], {_thisObj setvariable ['model','relicta_models\models\weapons\fireweapon\handmade\premosin\premosin_sawn_mod1.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4076_390383721_504397_56430 = ['IStruct',[4076.39,3721.5,12.6367,true],0,[-0.00566278,0.00693103,0.99996], {_thisObj setvariable ['model','relicta_models\models\weapons\fireweapon\automatic\ak74\ak74.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4075_375003718_875007_37731 = ['IStruct',[4075.38,3718.88,12.6517,true],180,[0.00566224,-0.00692524,0.99996], {_thisObj setvariable ['model','metro_ob\model\duplet.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4075_125003718_875007_54574 = ['IStruct',[4075.12,3718.88,12.6828,true],180,[0.0056589,-0.00693001,0.99996], {_thisObj setvariable ['model','metro_ob\model\ak.p3d'];}] call InitStruct; // !!! realocated model !!!
+_4075_652343718_842047_64564 = ['IStruct',[4075.65,3718.84,12.639,true],0,[-0.00566278,0.00693103,0.99996], {_thisObj setvariable ['model','relicta_models\models\weapons\fireweapon\automatic\sa26\sa26.p3d'];}] call InitStruct; // !!! realocated model !!!
+['PistolPBM',[4075.72,3721.49,12.5734,true],0,[0.00659634,0.00161941,0.999977]] call InitItem; 
+['PistolPBM',[4074.32,3722.83,12.7528,true],0,[0.00659634,0.00161941,0.999977]] call InitItem; 
+['Revolver',[4074.44,3722.81,12.7416,true],0,[-0.00566278,0.00693103,0.99996]] call InitItem; 
+['DBShotgun',[4074.02,3721.63,12.5167,true],0,[0.00699926,0.00103578,0.999975]] call InitItem; 
+['ChurchPrayHouse',[4124.25,3794.88,11],90,[0,0,1]] call InitStruct; 
+_4100_000003808_0000011_50000 = ['Decor',[4100,3808,11.5],180,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_argo\industrial\agriculture\shed_08_grey_f.p3d'];}] call InitDecor; // !!! realocated model !!!
+['BigGermoGate',[4094.5,3715.5,7.5],0,[0,0,1]] call InitDecor; 
+['BigGermoGate1',[4107,3716.5,7.5],0,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4133,3749.5,11],270,[0,0,1]] call InitDecor; 
+['LargeHighRock',[4158.25,3728.19,0],0,[0,0,1]] call InitDecor; 
+['MediumGreenRock',[4151.5,3796,9.5],355,[0,0,1]] call InitDecor; 
+['MediumPileGreenStones',[4173.55,3771.83,0],0,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4139,3770.5,11],270,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4158,3788,11],0,[0,0,1]] call InitDecor; 
+['BigGermoGate',[4151.38,3820.5,8.125],270,[0,0,1]] call InitDecor; 
+['ConcreteArch',[4150.88,3820.5,8.375],0,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4158,3816.5,11],270.001,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4052,3791,11],85,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4052.5,3822,11],90,[0,0,1]] call InitDecor; 
+['MediumGreenRock',[4051.5,3777.5,9],75,[0,0,1]] call InitDecor; 
+['BigGreenRock',[4045.5,3756.5,11],85,[0,0,1]] call InitDecor; 
 
 
 
