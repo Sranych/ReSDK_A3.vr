@@ -988,6 +988,7 @@ _3863_875004226_6250035_75000 = ['IStruct',[3863.88,4226.62,35.75],180,[0,0,1], 
 ['ShortRottenBoards',[3878.38,4164.13,36.5954,true],[0.906734,0.00683024,-0.421648],[0.421693,-0.0217,0.906479]] call InitStruct; 
 ['ShortRottenBoards',[3879.28,4164.94,36.1897,true],[0.906734,0.00683024,-0.421648],[0.421693,-0.0217,0.906479]] call InitStruct; 
 ['LongRottenBoards',[3879.4,4162.75,36.5642,true],[0.950993,-0.17069,-0.257832],[0.257833,-0.0225558,0.965926]] call InitStruct; 
+_4086_467773966_393077_03223 = ['SpawnPoint',[4086.47,3966.39,7.03223],0,[0,0,1]] call InitStruct; 
 _4372_611333916_6291526_49540 = ['IStruct',[4372.61,3916.63,26.4954],182.068,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4365_857423924_2268124_97368 = ['IStruct',[4365.86,3924.23,24.9737],182.068,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
 _4385_354003915_8430226_36677 = ['IStruct',[4385.35,3915.84,26.3668],359.219,[0,0,1], {_thisObj setvariable ['model','a3\structures_f_exp\cultural\basaltruins\basaltwall_01_d_left_f.p3d'];}] call InitStruct; // !!! realocated model !!!
@@ -1969,6 +1970,9 @@ _4092_000003968_750007_49184 = ['IStruct',[4092,3968.75,13.5162,true],180,[0.006
 
 
 
+if (!isNil'_4086_467773966_393077_03223') then {
+	_4086_467773966_393077_03223 setvariable ['spawnpointname',"RSoldier"];
+};
 if (!isNil'_4364_987303903_0249025_18652') then {
 	_4364_987303903_0249025_18652 setvariable ['edreqpower',0];
 };
