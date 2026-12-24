@@ -366,3 +366,15 @@ endclass
 	class(MagazinePistolHandmadeLoaded) extends(MagazinePistolHandmade)
 		getterconst_func(initialAmmo,"AmmoPistolHandmade");
 	endclass
+
+class(MagazineHeavyMachineGun) extends(IMagazineBase)
+	var(name,"Магазин ""Толстяка""");
+	var(model,"a3\structures_f_epb\items\military\ammobox_rounds_f.p3d");
+	var(material,"MatMetal");
+	var(weight,gramm(1850));
+	getterconst_func(getBulletType,"AmmoHeavy");
+	var(maxCount,100);
+endclass
+	class(MagazineHeavyMachineGunLoaded) extends(MagazineHeavyMachineGun)
+		getterconst_func(initialAmmo,"AmmoHeavy");
+	endclass	

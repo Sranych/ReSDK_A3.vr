@@ -183,6 +183,11 @@ class(RifleAuto) extends(IRangedWeapon)
 	getter_func(getShootSound,soundData("guns\ak_fire",0.85,1.15));
 endclass
 
+class(RifleAuto1) extends(RifleAuto)
+	var(name,"Автомат ""Рубеж""");
+	var(model,"ml\ml_object_new\model_14_10\ak47.p3d");
+endclass
+
 class(RifleBastard) extends(IRangedWeapon)
 	#include "ILongWeaponAuto.Interface"
 	func(canShoot)
@@ -219,4 +224,111 @@ class(RifleBastard) extends(IRangedWeapon)
 	getter_func(getUnloadMagazineSound,"guns\bar_magout");
 	getter_func(getBoltSound,"guns\bar_cock");
 	getter_func(getShootSound,soundData("guns\bar_fire",0.85,1.15));
+endclass
+
+class(HeavyMachineGun) extends(IRangedWeapon)
+	#include "ILongWeaponAuto.Interface"
+	func(canShoot)
+	{
+		objParams();
+		private _weap = callSelf(getBullet);
+		super() && !isNullReference(_weap) && {!isTypeOf(_weap,BulletCase)}
+	};
+	var(attachedWeap,weaponModule(WeapLongRangeButt));
+	var(shootCount,1);
+
+	var(name,"Пулемёт ""Судья""");
+	var(model,"ml\ml_object_new\model_14_10\dshk.p3d");
+	var(weight,36.5);
+	var(dr,5);
+	getter_func(getReqST,1);
+	var(size,ITEM_SIZE_HUGE);
+	var(basicDistance,1300);
+	var(halfDistance,450);
+	var(shootSpeed,50);
+
+	getter_func(getTwoHandAnim,ITEM_2HANIM_RIFLE);
+	getter_func(getTwoHandCombAnim,ITEM_2HANIM_COMBAT_RIFLE);
+	getter_func(getAttackVisualData,"BFX_BULLET_SHOTRIFLE");
+	getter_func(getUsingSkill,"rifle");
+	var(basicDamage,vec2(8,0));
+
+	getter_func(getReqMagazineType,"MagazineHeavyMachineGun");
+	getter_func(getAmmoCaliber,"12,7x108мм");
+	getter_func(getShootDamageType,DAMAGE_TYPE_PIERCING_HU);
+	var(allowedSlots,[INV_BACKPACK]);
+	//sounds
+	getter_func(getLoadMagazineSound,"guns\bar_magin");
+	getter_func(getUnloadMagazineSound,"guns\bar_magout");
+	getter_func(getBoltSound,"guns\bar_cock");
+	getter_func(getShootSound,soundData("guns\hpistol_fire",0.55,0.75));
+
+	//Выпадание ствола из рук всё что далее в этом классе
+	getterconst_func(processInventoryTransitions,true);
+	getterconst_func(defaultUpdateDelay,0.5);
+
+	var(oneHandHoldStart,-1);
+	var(oneHandHoldStage,0);
+
+	func(onInventorySlotChanged)
+	{
+		objParams_4(_usr,_oldLoc,_oldSlot,_newSlot);
+		if (!(_newSlot in INV_LIST_HANDS)) exitWith {
+			setSelf(oneHandHoldStart,-1);
+			setSelf(oneHandHoldStage,0);
+			callSelfParams(setUpdate,false);
+		};
+		// Перекладывание из руки в ту же руку/другую руку не перезапускает таймер
+		if (callSelf(isUpdateActive) && {equals(_oldLoc,_usr)}) exitWith {};
+		setSelf(oneHandHoldStart,tickTime);
+		setSelf(oneHandHoldStage,0);
+		callSelfParams(setUpdate,true);
+		callFuncParams(_usr,localSay,"Одной рукой я это не удержу!" arg "mind");
+	};
+
+	func(onUpdate)
+	{
+		objParams();
+		private _mob = getSelf(loc);
+		private _slot = getSelf(slot);
+		private _stillHeld = !equalTypes(_mob,objNull) && {!isNullObject(_mob)} && {!isNullReference(_mob)} && {isExistsObject(_mob)} && {isTypeOf(_mob,Mob)} && {array_exists(INV_LIST_HANDS,_slot)};
+		if (_stillHeld) then {
+			private _slotItem = getVar(_mob,slots) getOrDefault [_slot,nullPtr];
+			_stillHeld = equals(_slotItem,this);
+		};
+		if (!_stillHeld) exitWith {
+			setSelf(oneHandHoldStart,-1);
+			setSelf(oneHandHoldStage,0);
+			callSelfParams(setUpdate,false);
+		};
+		// Держание двумя руками или неактивное состояние не расходуют время одной руки
+		if (callFuncParams(_mob,isHoldedTwoHands,this) || {!callFunc(_mob,isActive)}) exitWith {
+			setSelf(oneHandHoldStart,-1);
+			setSelf(oneHandHoldStage,0);
+		};
+		if (getSelf(oneHandHoldStart) < 0) then {
+			setSelf(oneHandHoldStart,tickTime);
+		};
+		private _elapsed = tickTime - getSelf(oneHandHoldStart);
+		if (getSelf(oneHandHoldStage) < 1 && {_elapsed >= 3}) then {
+			setSelf(oneHandHoldStage,1);
+			callFuncParams(_mob,localSay,"Рука устала! Очень тяжело!" arg "mind");
+		};
+		if (_elapsed >= 6) exitWith {
+			setSelf(oneHandHoldStart,-1);
+			setSelf(oneHandHoldStage,0);
+			callSelfParams(setUpdate,false);
+			callFuncParams(_mob,localSay,"Рука болит! Не могу больше держать!" arg "error");
+			private _itemName = callSelf(getName);
+			private _actorName = callFuncParams(_mob,getNameEx,"кто");
+			private _actorNameGen = callFuncParams(_mob,getNameEx,"кого");
+			private _dropMsg = pick [
+				format["%1 не смог удержать %2",_actorName,_itemName],
+				format["Из рук %1 вываливается %2",_actorNameGen,_itemName],
+				format["%1 с грохотом роняет %2",_actorName,_itemName]
+			];
+			callFuncParams(_mob,worldSay,_dropMsg arg "act");
+			callFuncParams(_mob,dropItem,_slot);
+		};
+	};
 endclass

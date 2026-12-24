@@ -185,3 +185,15 @@ endclass
 		var(model,"\A3\Weapons_f_enoch\ammo\cartridge_762x39.p3d");
 		getterconst_func(getCaliber,".340");
 	endclass
+
+class(AmmoHeavy) extends(IAmmoBase)
+	var(model,"a3\weapons_f\ammo\cartridge_127.p3d");
+	var(weight,gramm(132));
+	getterconst_func(getCaliber,"12,7мм");
+	getterconst_func(getCasingType,"BulletCaseHeavy");
+endclass
+
+		class(BulletCaseHeavy) extends(BulletCase)
+		var(model,"a3\weapons_f\ammo\cartridge_127.p3d");
+		getterconst_func(getCaliber,"12,7мм");
+	endclass

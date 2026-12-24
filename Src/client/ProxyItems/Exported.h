@@ -97,3 +97,17 @@ model("\sterben_top\am_items\misc\food\scotch_new\am_scotch_new.p3d") [[INV_HAND
 model("\sterben_top\am_items\misc\food\scotch_old\am_scotch_old.p3d") [[INV_HAND_L,[[0.028,0.003,0.012],[52,-38,-65]]],[INV_HAND_R,[[-0.089,-0.064,0.003],[-62,-20,64]]]]
 model("\sterben_top\am_items\misc\food\wine\am_wine.p3d") [[INV_HAND_L,[[0.037,-0.013,0.003],[52,-38,-65]]],[INV_HAND_R,[[-0.097,-0.072,0.003],[-62,-20,64]]]]
 model("\sterben_top\am_items\misc\food\moonshinejug\moonshinejug.p3d") [[INV_HAND_L,[[-0.08,0.028,-0.105],[149,16,-29]]],[INV_HAND_R,[[-0.013,-0.038,-0.08],[-137,13,22]]]]
+
+
+
+model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_BACKPACK,[[0.104,-0.289,0.288],[18,-88,4]]],[INV_HAND_L,[[-0.607,-0.022,-0.39],[79,39,-91]]],[INV_HAND_R,[[0.292,0.05,-0.591],[-91,55,86]]]]
+// первый рабочий вариант нормальный model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_BACKPACK,[[0.104,-0.289,0.288],[18,-88,4]]],[INV_HAND_L,[[-0.633,0.02,-0.256],[86,37,-98]]],[INV_HAND_R,[[0.263,-0.08,-0.674],[-88,55,98]]]]
+//Настройка для левой руки в покое ОК model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_HAND_L,[[-0.448,0.003,-0.373],[99,52,-17]]]]
+//Настройка для левой руки комбат только левая рука model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_HAND_L,[[-0.633,0.02,-0.256],[86,37,-98]]]]
+//Пиздато положение в двух руках (правая) model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_HAND_R,[[0.292,0.05,-0.591],[-91,55,86]]]]
+//Пиздато в левой руке model("\ml\ml_object_new\model_14_10\dshk.p3d") [[INV_HAND_L,[[-0.607,-0.022,-0.39],[79,39,-91]]],[INV_HAND_R,[[0.292,0.05,-0.591],[-91,55,86]]]]
+
+//model("\ml\ml_object_new\model_14_10\ak47.p3d") [[INV_HAND_R,[[0.06,-0.022,-0.111],[-82,52,4]]]]
+//model("\ml\ml_object_new\model_14_10\ak47.p3d") [[INV_HAND_L,[[-0.112,0.03,-0.12],[83,47,182]]],[INV_HAND_R,[[0.06,-0.022,-0.111],[-82,52,4]]]]
+//model("\ml\ml_object_new\model_14_10\ak47.p3d") [[INV_BACKPACK,[[0.02,-0.147,-0.005],[260,58,-92]]],[INV_HAND_L,[[-0.112,0.03,-0.12],[83,47,182]]],[INV_HAND_R,[[0.06,-0.022,-0.111],[-82,52,4]]]]
+model("\ml\ml_object_new\model_14_10\ak47.p3d") [[INV_BACKPACK,[[0.02,-0.147,-0.005],[260,58,-92]]],[INV_BACK,[[-0.256,-0.147,-0.164],[95,64,92]]],[INV_HAND_L,[[-0.112,0.03,-0.12],[83,47,182]]],[INV_HAND_R,[[0.06,-0.022,-0.111],[-82,52,4]]]]
