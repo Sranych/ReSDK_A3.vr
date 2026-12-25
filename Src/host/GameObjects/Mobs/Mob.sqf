@@ -351,6 +351,9 @@ region(Connect control events)
 		
 		//anti strafe
 		callSelfParams(sendInfo, "strafeLock" arg [true]);
+
+		//После подключения принудительно синхронизируем эффект пулемёта
+		callSelfParams(_hmgReconcile,true);
 	};
 
 	// Вызывается при отключении клиента от моба

@@ -359,6 +359,47 @@ endregion
 
 region(Inventory control)
 
+	//Состояние эффекта пулемёта: найден ли он и какой штраф DX уже применён
+	var(__hmgCarryState,false);
+	var(__hmgDxPenalty,0);
+
+	//Пересчёт эффекта по прямым слотам (контейнеры не проверяются).
+	//_forceSync принудительно отправляет состояние клиенту при подключении.
+	func(_hmgReconcile)
+	{
+		objParams_1(_forceSync);
+
+		//Эффект только у игровых персонажей, NPC его не получают
+		if ((count getSelf(playerClients)) == 0) exitWith {};
+
+		//Ищем пулемёт только в прямых слотах, включая руки
+		private _hasHmg = false;
+		{
+			if (!_hasHmg) then {
+				if (!isNullReference(_x)) then {
+					if isTypeOf(_x,HeavyMachineGun) then {
+						_hasHmg = true;
+					};
+				};
+			};
+		} foreach (values getSelf(slots));
+
+		//Применяем только разницу штрафа, чтобы перенос между слотами не суммировал DX
+		private _oldDxPenalty = getSelf(__hmgDxPenalty);
+		private _newDxPenalty = ifcheck(_hasHmg,3,0);
+		if (_oldDxPenalty != _newDxPenalty) then {
+			callSelfParams(addDX,_oldDxPenalty - _newDxPenalty);
+			setSelf(__hmgDxPenalty,_newDxPenalty);
+		};
+
+		//Отправляем состояние при изменении или принудительно после подключения
+		private _stateChanged = _hasHmg != getSelf(__hmgCarryState);
+		if (_stateChanged || _forceSync) then {
+			setSelf(__hmgCarryState,_hasHmg);
+			callSelfParams(sendInfo,"onSyncHeavyMachineGunCarry" arg [getSelf(owner) arg _hasHmg]);
+		};
+	};
+
 	func(_makeSlots)
 	{
 		objParams();
@@ -489,6 +530,9 @@ region(Inventory control)
 		if !isNullReference(_part) then {
 			callFuncParams(_part,updateGermsAt,_item);
 		};
+
+		//Пересчитываем эффект пулемёта после изменения состава слотов
+		callSelfParams(_hmgReconcile,false);
 	};
 
 	// Internal unsafe method for remove item from slot
@@ -527,6 +571,9 @@ region(Inventory control)
 		callSelfParams(syncSmdSlot,_slot);
 		//останавливаем прогресс при уничтожении предмета
 		callSelfParams(stopProgress,true);
+
+		//Пересчитываем эффект пулемёта после изменения состава слотов
+		callSelfParams(_hmgReconcile,false);
 	};
 
 

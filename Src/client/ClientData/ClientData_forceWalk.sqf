@@ -25,8 +25,12 @@ cd_fw_forceWalk = false;
 //сломанные кости на ногах записываются сюда
 decl(bool)
 cd_fw_hasBreakBone = false;
+//Флаг удержания тяжёлого пулемёта (синхронизируется с сервера)
+decl(bool)
+cd_fw_hasHeavyMachineGun = false;
 decl(bool())
-cd_fw_isForceWalk = {cd_fw_forceWalk || cd_fw_hasBreakBone || ([player] call smd_isPulling || craft_isPreviewEnabled)};
+//Принудительная ходьба, если пулемёт в руках/слотах или есть другая причина
+cd_fw_isForceWalk = {cd_fw_forceWalk || cd_fw_hasBreakBone || cd_fw_hasHeavyMachineGun || ([player] call smd_isPulling || craft_isPreviewEnabled)};
 decl(void(actor))
 cd_fw_syncForceWalk = {
 	private _mob = _this;
@@ -35,6 +39,14 @@ cd_fw_syncForceWalk = {
 	};
 	_mob forceWalk (call cd_fw_isForceWalk)
 };
+//Сервер сообщает, носит ли игрок тяжёлый пулемёт
+decl(void(actor;bool))
+cd_onSyncHeavyMachineGunCarry = {
+	params ["_unit","_hasHmg"];
+	if not_equals(_unit,player) exitWith {};
+	cd_fw_hasHeavyMachineGun = _hasHmg;
+	_unit call cd_fw_syncForceWalk;
+}; rpcAdd("onSyncHeavyMachineGunCarry",cd_onSyncHeavyMachineGunCarry);
 
 //sprint sync
 decl(bool)

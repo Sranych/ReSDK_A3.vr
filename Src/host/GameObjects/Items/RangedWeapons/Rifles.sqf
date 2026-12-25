@@ -226,6 +226,7 @@ class(RifleBastard) extends(IRangedWeapon)
 	getter_func(getShootSound,soundData("guns\bar_fire",0.85,1.15));
 endclass
 
+//Убиватор мутантов
 class(HeavyMachineGun) extends(IRangedWeapon)
 	#include "ILongWeaponAuto.Interface"
 	func(canShoot)
@@ -241,7 +242,7 @@ class(HeavyMachineGun) extends(IRangedWeapon)
 	var(model,"ml\ml_object_new\model_14_10\dshk.p3d");
 	var(weight,36.5);
 	var(dr,5);
-	getter_func(getReqST,1);
+	getter_func(getReqST,12);
 	var(size,ITEM_SIZE_HUGE);
 	var(basicDistance,1300);
 	var(halfDistance,450);
@@ -251,11 +252,11 @@ class(HeavyMachineGun) extends(IRangedWeapon)
 	getter_func(getTwoHandCombAnim,ITEM_2HANIM_COMBAT_RIFLE);
 	getter_func(getAttackVisualData,"BFX_BULLET_SHOTRIFLE");
 	getter_func(getUsingSkill,"rifle");
-	var(basicDamage,vec2(8,0));
+	var(basicDamage,vec2(5,0));
 
 	getter_func(getReqMagazineType,"MagazineHeavyMachineGun");
 	getter_func(getAmmoCaliber,"12,7x108мм");
-	getter_func(getShootDamageType,DAMAGE_TYPE_PIERCING_HU);
+	getter_func(getShootDamageType,DAMAGE_TYPE_PIERCING_LA);
 	var(allowedSlots,[INV_BACKPACK]);
 	//sounds
 	getter_func(getLoadMagazineSound,"guns\bar_magin");
