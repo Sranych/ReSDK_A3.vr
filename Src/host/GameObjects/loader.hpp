@@ -65,6 +65,7 @@ loadFile("src\host\GameObjects\Items\Office\Books.sqf");
 	loadFile("src\host\GameObjects\Items\Office\Writters.sqf");
 	loadFile("src\host\GameObjects\Items\Office\Instruments.sqf");
 loadFile("src\host\GameObjects\Items\Traps\Trap.sqf");
+loadFile("src\host\GameObjects\Items\Traps\Mines.sqf");
 loadFile("src\host\GameObjects\Items\Captives\CaptiveBase.sqf");
 
 //structures

@@ -33,7 +33,7 @@ func(onTriggerActivated)
 	objParams_1(_usr);
 };
 
-// started or stopped trigger active mode
+// Started or stopped trigger active mode
 func(setTriggerEnalbe)
 {
 	objParams_1(_mode);
@@ -53,6 +53,16 @@ func(setTriggerEnalbe)
 	} else {
 		setSelf(__tLocker,true);
 		callSelfParams(setTriggerWork,false);
+	};
+};
+
+// Останавливаем поток опроса при удалении триггера, чтобы удалённый объект
+// не оставался в CBA per-frame обработчиках и не ломал обновление остальных.
+func(destructor)
+{
+	objParams();
+	if (getSelf(_tHandle) != -1) then {
+		callSelfParams(stopUpdateMethod,"_tHandle");
 	};
 };
 
@@ -85,6 +95,9 @@ func(__tOnUpdate)
 	{
 		if ((getVar(_x,owner) distance _loc) <= _dist) then {
 			callSelfParams(onTriggerActivated,_x);
+			// Обработчик мог выключить/заблокировать триггер (например, дуд
+			// мины). В этом случае не читаем дальше поля и не перевзводим его.
+			if getSelf(__tLocker) then { break; };
 			_tCallDelay = getSelf(tCallDelay);
 			if (_tCallDelay == -1) exitWith {
 				setSelf(__tLocker,true);

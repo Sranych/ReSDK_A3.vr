@@ -150,3 +150,8 @@ class(DamageInfoGrenade) extends(DamageInfoBase)
 	var(name,"взрыв гранаты");
 	attributeParams(initGlobalSingleton,"di_grenade")
 endclass
+
+class(DamageInfoMine) extends(DamageInfoBase)
+	var(name,"взрыв мины");
+	attributeParams(initGlobalSingleton,"di_mine")
+endclass

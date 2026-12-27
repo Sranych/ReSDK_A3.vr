@@ -1,0 +1,607 @@
+// ======================================================
+// Copyright (c) 2017-2026 the ReSDK_A3 project
+// sdk.relicta.ru
+// ======================================================
+
+// Общие константы и параметры взрыва. Используются интерфейсом IExplosive
+// как гранатой, так и другими взрывающимися предметами (например, миной).
+#ifndef __IEXPLOSIVE_DEFINES__
+#define __IEXPLOSIVE_DEFINES__
+
+#define EXPLOSION_CONTEXT_ORIGIN "origin"
+#define EXPLOSION_CONTEXT_SOURCE_VISUAL "sourceVisual"
+#define EXPLOSION_CONTEXT_MOBS "mobs"
+
+#define EXPLOSION_SHRAPNEL_QUEUE "impactQueue"
+#define EXPLOSION_SHRAPNEL_OBJECTS "objectImpacts"
+#define EXPLOSION_SHRAPNEL_DUST "dustImpacts"
+
+#endif
+
+interfaceHeader
+
+/*
+	Интерфейс взрывающегося предмета.
+
+	Требует от класса-владельца:
+	- var(activator,nullPtr) - кто активировал предмет (для атрибуции урона осколками);
+
+	Параметры взрыва задаются геттерами getterconst_func и могут
+	переопределяться в конкретном классе (например, в Mine).
+	Общая последовательность детонации вызывается через performExplosion().
+*/
+
+attributeParams(hasField,"activator");
+
+// === Параметры взрыва по умолчанию (как у гранаты) ===
+getterconst_func(getBlastRadius,5);
+getterconst_func(getShrapnelRadius,20);
+getterconst_func(getConcussionRadius,8);
+getterconst_func(getBlastShakeRadius,20);
+getterconst_func(getBlastShakeCenterPositionPower,0.22);
+getterconst_func(getBlastShakeCenterDirectionPower,10);
+getterconst_func(getBlastShakeEdgeFactor,0.2);
+getterconst_func(getBlastShakeFrequency,0.02);
+getterconst_func(getBlastShakeDuration,1.4);
+getterconst_func(getExplosionRecipientRadius,35);
+getterconst_func(getExplosionSoundDistance,120);
+getterconst_func(getShrapnelCount,50);
+getterconst_func(getShrapnelSectorCount,12);
+getterconst_func(getShrapnelMinElevation,1);
+getterconst_func(getShrapnelMaxElevation,16);
+getterconst_func(getShrapnelHitsPerFrame,3);
+getterconst_func(getBlastDamageDice,7);
+getterconst_func(getBlastEdgeDamageFactor,0.1);
+getterconst_func(getBlastObjectDamageMultiplier,3);
+getterconst_func(getShrapnelDamageDice,2);
+// Название осколка для текста попадания и причина урона. Конкретный
+// взрывающийся предмет может переопределить их (например, Mine).
+getterconst_func(getShrapnelProjectileName,"осколок гранаты");
+getterconst_func(getExplosionDamageCause,di_grenade);
+
+// Возвращает моба-владельца локации или nullPtr, если локация не принадлежит мобу.
+// Нужно для определения точки взрыва предмета, находящегося в руках.
+func(getMobOwnerFromLoc)
+{
+	objParams_1(_loc);
+	if (equalTypes(_loc,objNull) || {isNullReference(_loc)} || {!isExistsObject(_loc)}) exitWith {nullPtr};
+	private _owner = callFunc(_loc,getSourceLoc);
+	if (isNullReference(_owner) || {!isExistsObject(_owner)} || {!isTypeOf(_owner,Mob)}) exitWith {nullPtr};
+	_owner
+};
+
+region(explosion)
+
+func(hasBlastLine)
+{
+	objParams_4(_origin,_targetPos,_sourceVis,_targetVis);
+	private _hits = [
+		_origin,
+		_targetPos,
+		_sourceVis,
+		_targetVis,
+		8,
+		true,
+		false,
+		false
+	] call si_getIntersectObjects;
+	private _blockingIndex = _hits findIf {
+		private _hitTarget = [_x] call si_handleObjectReturnCheckVirtual;
+		isNullReference(_hitTarget) || {not_equals(_hitTarget,this)}
+	};
+	_blockingIndex == -1
+};
+
+// Spatial queries are rooted at the explosion, not at the grenade's current
+// inventory/world owner. The latter made an in-hand grenade see its holder
+// while a thrown grenade could miss every mob around the detonation point.
+func(getExplosionMobs)
+{
+	objParams_2(_origin,_radius);
+	["BasicMob",_origin,_radius,true,true] call getMobsOnPosition
+};
+
+func(createExplosionContext)
+{
+	objParams_2(_origin,_sourceVis);
+	createHashMapFromArray [
+		[EXPLOSION_CONTEXT_ORIGIN,_origin],
+		[EXPLOSION_CONTEXT_SOURCE_VISUAL,_sourceVis],
+		[EXPLOSION_CONTEXT_MOBS,callSelfParams(getExplosionMobs,_origin arg callSelf(getExplosionRecipientRadius))]
+	]
+};
+
+func(getExplosionMobPosition)
+{
+	objParams_1(_mob);
+	private _owner = getVar(_mob,owner);
+	_owner modelToWorldVisual (_owner selectionPosition "spine3")
+};
+
+func(getMobSelectionPosition)
+{
+	objParams_2(_mob,_selection);
+	private _owner = getVar(_mob,owner);
+	_owner modelToWorldVisual (_owner selectionPosition _selection)
+};
+
+// Select the body region nearest to the detonation using actual animated
+// model selections. Object origins are not reliable indicators of whether a
+// grenade is above, below, or beside a person.
+func(getBlastMobTargetData)
+{
+	objParams_2(_mob,_origin);
+	private _candidates = [
+		[TARGET_ZONE_HEAD,callSelfParams(getMobSelectionPosition,_mob arg "head")],
+		[TARGET_ZONE_TORSO,callSelfParams(getMobSelectionPosition,_mob arg "spine3")],
+		[TARGET_ZONE_ABDOMEN,callSelfParams(getMobSelectionPosition,_mob arg "pelvis")],
+		[TARGET_ZONE_LEG_L,callSelfParams(getMobSelectionPosition,_mob arg "leftleg")],
+		[TARGET_ZONE_LEG_R,callSelfParams(getMobSelectionPosition,_mob arg "rightleg")]
+	];
+	private _best = _candidates select 0;
+	private _bestDistance = _origin distance (_best select 1);
+	private _candidateDistance = 0;
+	{
+		_candidateDistance = _origin distance (_x select 1);
+		if (_candidateDistance < _bestDistance) then {
+			_best = _x;
+			_bestDistance = _candidateDistance;
+		};
+	} foreach _candidates;
+
+	private _zone = callFuncParams(_mob,redirectZoneInExistingParts,_best select 0);
+	private _selection = [_zone] call gurps_convertTargetZoneToArmaSelection;
+	[_zone,callSelfParams(getMobSelectionPosition,_mob arg _selection)]
+};
+
+func(getBlastSecondaryZone)
+{
+	objParams_2(_mob,_primaryZone);
+	private _zone = TARGET_ZONE_TORSO;
+	if (_primaryZone == TARGET_ZONE_TORSO) then {_zone = TARGET_ZONE_ABDOMEN};
+	if (_primaryZone == TARGET_ZONE_LEG_L) then {_zone = TARGET_ZONE_LEG_R};
+	if (_primaryZone == TARGET_ZONE_LEG_R) then {_zone = TARGET_ZONE_LEG_L};
+	callFuncParams(_mob,redirectZoneInExistingParts,_zone)
+};
+
+func(getVisualCenter)
+{
+	objParams_1(_visual);
+	private _bounds = boundingBoxReal _visual;
+	private _min = _bounds select 0;
+	private _max = _bounds select 1;
+	_visual modelToWorldVisual [
+		((_min select 0) + (_max select 0)) / 2,
+		((_min select 1) + (_max select 1)) / 2,
+		((_min select 2) + (_max select 2)) / 2
+	]
+};
+
+func(addBlastWaveTarget)
+{
+	objParams_3(_targets,_visual,_preferredPos);
+	private _target = [_visual] call si_handleObjectReturnCheckVirtual;
+	if isNullReference(_target) exitWith {};
+	if equals(_target,this) exitWith {};
+	if callFunc(_target,isMob) exitWith {};
+	if !callFunc(_target,canApplyDamage) exitWith {};
+
+	private _key = getVar(_target,pointer);
+	private _stored = _targets getOrDefault [_key,[]];
+	if (count _stored == 0 || {_visual call noe_server_isNGO} || {count _preferredPos > 0}) then {
+		_targets set [_key,[_target,_visual,_preferredPos]];
+	};
+};
+
+// One spatial set for blast damage. Mobs use their authoritative owner model;
+// other damageable objects retain the nearby visual that was discovered. A
+// downward probe also catches broad floors and structures whose object origin
+// lies outside the radius even though their geometry is directly below it.
+func(getBlastWaveTargets)
+{
+	objParams_2(_context,_radius);
+	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
+	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
+	private _targets = createHashMap;
+	private _key = "";
+	{
+		if (_origin distance (callSelfParams(getExplosionMobPosition,_x)) > _radius) then {continue};
+		_key = getVar(_x,pointer);
+		_targets set [_key,[_x,getVar(_x,owner),[]]];
+	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
+
+	{
+		callSelfParams(addBlastWaveTarget,_targets arg _x arg []);
+	} foreach (_origin nearObjects _radius);
+
+	private _downHits = [
+		_origin,
+		_origin vectorAdd [0,0,-_radius],
+		_sourceVis,
+		objNull,
+		8,
+		true,
+		false,
+		true
+	] call si_getIntersectObjects;
+	private _probeResolved = false;
+	{
+		if (_probeResolved) exitWith {};
+		_x params ["_downVisual","_downPos"];
+		private _downTarget = [_downVisual] call si_handleObjectReturnCheckVirtual;
+		if (!isNullReference(_downTarget) && {equals(_downTarget,this)}) then {continue};
+		_probeResolved = true;
+		callSelfParams(addBlastWaveTarget,_targets arg _downVisual arg _downPos);
+	} foreach _downHits;
+	values _targets
+};
+
+// Returns [impact-or-center position, unobstructed]. A hit on another visual
+// belonging to the same virtual object is still a valid blast path.
+func(getBlastObjectTargetData)
+{
+	objParams_4(_origin,_target,_sourceVis,_targetVis);
+	private _center = callSelfParams(getVisualCenter,_targetVis);
+	private _hits = [
+		_origin,
+		_center,
+		_sourceVis,
+		objNull,
+		8,
+		true,
+		false,
+		true
+	] call si_getIntersectObjects;
+	private _result = [_center,true];
+	private _rayResolved = false;
+	{
+		if (_rayResolved) exitWith {};
+		_x params ["_hitVisual","_hitPos"];
+		private _hitTarget = [_hitVisual] call si_handleObjectReturnCheckVirtual;
+		if (!isNullReference(_hitTarget) && {equals(_hitTarget,this)}) then {continue};
+		_result = [_hitPos,equals(_hitTarget,_target)];
+		_rayResolved = true;
+	} foreach _hits;
+	_result
+};
+
+// Returns [target, position, unobstructed, is-mob, target-zone].
+func(getBlastTargetData)
+{
+	objParams_3(_origin,_sourceVis,_targetRecord);
+	_targetRecord params ["_target","_targetVis","_preferredPos"];
+	// Earlier blast hits can destroy other entries in the captured target set.
+	if isNullReference(_target) exitWith {[]};
+	if equals(_target,this) exitWith {[]};
+
+	private _isMob = callFunc(_target,isMob);
+	if (!_isMob && {!callFunc(_target,canApplyDamage)}) exitWith {[]};
+	if (_isMob) exitWith {
+		private _mobData = callSelfParams(getBlastMobTargetData,_target arg _origin);
+		private _targetZone = _mobData select 0;
+		private _targetPos = _mobData select 1;
+		[
+			_target,
+			_targetPos,
+			callSelfParams(hasBlastLine,_origin arg _targetPos arg _sourceVis arg _targetVis),
+			true,
+			_targetZone
+		]
+	};
+
+	if (count _preferredPos > 0) exitWith {
+		[_target,_preferredPos,true,false,TARGET_ZONE_TORSO]
+	};
+	private _objectData = callSelfParams(getBlastObjectTargetData,_origin arg _target arg _sourceVis arg _targetVis);
+	[_target,_objectData select 0,_objectData select 1,false,TARGET_ZONE_TORSO]
+};
+
+func(applyBlastDamage)
+{
+	objParams_6(_target,_targetPos,_targetZone,_isMob,_damage,_distance);
+	private _cause = callSelf(getExplosionDamageCause);
+	if (_isMob) exitWith {
+		callFuncParams(_target,applyDamage,_damage arg DAMAGE_TYPE_BLAST arg _targetZone arg DIR_RANDOM arg _cause);
+		if (_distance <= (callSelf(getBlastRadius) * 0.35)) then {
+			private _secondaryZone = callSelfParams(getBlastSecondaryZone,_target arg _targetZone);
+			callFuncParams(_target,applyDamage,round ((_damage * 0.5) max 1) arg DAMAGE_TYPE_BLAST arg _secondaryZone arg DIR_RANDOM arg _cause);
+		};
+	};
+
+	private _objectDamage = round (_damage * callSelf(getBlastObjectDamageMultiplier));
+	// Цель может быть устойчивее к взрыву конкретного источника (например,
+	// мина к взрыву другой мины). Обычные цели возвращают множитель 1.
+	_objectDamage = round (_objectDamage * callFuncParams(_target,getExplosionDamageMultiplier,this));
+	// Scoped exref consumed by sendDamageVisualOnPos throughout nested damage.
+	private _suppressObjectDamageSounds = true;
+	callFuncParams(_target,applyDamage,_objectDamage arg DAMAGE_TYPE_BLAST arg _targetPos arg _cause);
+};
+
+func(applyBlastWave)
+{
+	objParams_1(_context);
+	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
+	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
+	private _radius = callSelf(getBlastRadius);
+	#ifdef DEBUG_GRENADES
+	private _debugRays = [];
+	#endif
+	private _baseDamage = callSelf(getBlastDamageDice) call gurps_throwdices;
+
+	{
+		private _targetData = callSelfParams(getBlastTargetData,_origin arg _sourceVis arg _x);
+		if (count _targetData == 0) then {continue};
+		_targetData params ["_target","_targetPos","_hasLine","_isMob","_targetZone"];
+		private _distance = _origin distance _targetPos;
+		#ifdef DEBUG_GRENADES
+		private _rayColor = [1,0,0,0.85];
+		if (_hasLine) then {_rayColor = [0,1,0,0.85]};
+		_debugRays pushBack [_origin,_targetPos,_rayColor];
+		#endif
+		if (_distance > _radius || {!_hasLine}) then {continue};
+		private _factor = linearConversion [0,_radius,_distance,1,callSelf(getBlastEdgeDamageFactor),true];
+		private _damage = round ((_baseDamage * _factor) max 1);
+		callSelfParams(applyBlastDamage,_target arg _targetPos arg _targetZone arg _isMob arg _damage arg _distance);
+	} foreach callSelfParams(getBlastWaveTargets,_context arg _radius);
+	#ifdef DEBUG_GRENADES
+	_debugRays
+	#endif
+};
+
+func(sendShrapnelDust)
+{
+	objParams_2(_context,_impacts);
+	if (count _impacts == 0) exitWith {};
+	private _recipients = _context get EXPLOSION_CONTEXT_MOBS;
+	{
+		_x params ["_hitPos","_normal","_effectId"];
+		{
+			if (isNullReference(_x) || {!isExistsObject(_x)}) then {continue};
+			// Match the ordinary melee impact lifetime. Holding the emitter open
+			// for 0.35 seconds turned each fragment strike into a smoke cloud.
+			callFuncParams(_x,sendInfo,"do_fe" arg [_hitPos arg _effectId arg _normal]);
+		} foreach _recipients;
+	} foreach _impacts;
+};
+
+func(getShrapnelImpactEffect)
+{
+	objParams_2(_target,_fallbackEffect);
+	if isNullReference(_target) exitWith {_fallbackEffect};
+	private _material = callFunc(_target,getMaterial);
+	if isNullReference(_material) exitWith {_fallbackEffect};
+	callFunc(_material,getDamageEffect)
+};
+
+func(rollShrapnelDamage)
+{
+	objParams_3(_distance,_radius,_diceMultiplier);
+	private _factor = linearConversion [0,_radius,_distance,1,0.25,true];
+	private _dice = callSelf(getShrapnelDamageDice) * _diceMultiplier;
+	round (((_dice call gurps_throwdices) * _factor) max 1)
+};
+
+// Returns [intersection data, unobstructed ray end]. Random calls stay here so
+// each ray retains the original azimuth/elevation consumption order.
+func(traceShrapnelRay)
+{
+	objParams_2(_traceConfig,_rayIndex);
+	_traceConfig params ["_origin","_sourceVis","_radius","_sectorCount","_sectorWidth","_sectorOffset","_minElevation","_maxElevation"];
+	private _sector = (_sectorOffset + (_rayIndex - 1)) mod _sectorCount;
+	private _azimuth = (_sector * _sectorWidth) + random _sectorWidth;
+	private _elevation = rand(_minElevation,_maxElevation);
+	private _direction = [sin _azimuth * cos _elevation,cos _azimuth * cos _elevation,sin _elevation];
+	private _endPos = _origin vectorAdd (_direction vectorMultiply _radius);
+	[[_origin,_endPos,_sourceVis] call si_getIntersectData,_endPos]
+};
+
+func(collectShrapnelHit)
+{
+	objParams_6(_origin,_radius,_usr,_fallbackImpactEffect,_hitData,_accumulator);
+	private _hitObj = _hitData select 0;
+	if isNullReference(_hitObj) exitWith {};
+
+	private _hitPos = _hitData select 1;
+	private _target = [_hitObj] call si_handleObjectReturnCheckVirtual;
+	private _dustImpacts = _accumulator get EXPLOSION_SHRAPNEL_DUST;
+	if (isNullReference(_target) || {(!callFunc(_target,isMob) && {!callFunc(_target,canApplyDamage)})}) exitWith {
+		private _impactEffect = callSelfParams(getShrapnelImpactEffect,_target arg _fallbackImpactEffect);
+		_dustImpacts pushBack [_hitPos,_hitData select 2,_impactEffect];
+	};
+
+	private _distance = _origin distance _hitPos;
+	private _impactQueue = _accumulator get EXPLOSION_SHRAPNEL_QUEUE;
+	if callFunc(_target,isMob) exitWith {
+		private _damage = callSelfParams(rollShrapnelDamage,_distance arg _radius arg 1);
+		_impactQueue pushBack [_target,_hitPos,_damage,_usr,_distance,callSelf(getShrapnelProjectileName),callSelf(getExplosionDamageCause)];
+	};
+
+	private _objectImpacts = _accumulator get EXPLOSION_SHRAPNEL_OBJECTS;
+	private _targetKey = getVar(_target,pointer);
+	private _storedImpact = _objectImpacts getOrDefault [_targetKey,[]];
+	if (count _storedImpact == 0) exitWith {
+		_objectImpacts set [_targetKey,[_target,_hitPos,_distance,1]];
+	};
+
+	_storedImpact set [3,(_storedImpact select 3) + 1];
+	_objectImpacts set [_targetKey,_storedImpact];
+	private _impactEffect = callSelfParams(getShrapnelImpactEffect,_target arg _fallbackImpactEffect);
+	_dustImpacts pushBack [_hitPos,_hitData select 2,_impactEffect];
+};
+
+func(finalizeShrapnelImpacts)
+{
+	objParams_4(_context,_radius,_usr,_accumulator);
+	private _impactQueue = _accumulator get EXPLOSION_SHRAPNEL_QUEUE;
+	{
+		_x params ["_objectTarget","_objectHitPos","_objectDistance","_hitCount"];
+		private _damage = callSelfParams(rollShrapnelDamage,_objectDistance arg _radius arg _hitCount);
+		// Устойчивость цели к осколкам конкретного источника считается здесь,
+		// пока источник взрыва ещё существует (очередь обрабатывается позже).
+		_damage = round (_damage * callFuncParams(_objectTarget,getExplosionDamageMultiplier,this));
+		_impactQueue pushBack [_objectTarget,_objectHitPos,_damage,_usr,_objectDistance,callSelf(getShrapnelProjectileName),callSelf(getExplosionDamageCause)];
+	} foreach values (_accumulator get EXPLOSION_SHRAPNEL_OBJECTS);
+
+	callSelfParams(sendShrapnelDust,_context arg (_accumulator get EXPLOSION_SHRAPNEL_DUST));
+	if (count _impactQueue > 0) then {
+		private _queueArgs = [_impactQueue,callSelf(getShrapnelHitsPerFrame)];
+		nextFrameParams(grenade_processShrapnelQueue,_queueArgs);
+	};
+};
+
+func(applyShrapnel)
+{
+	objParams_1(_context);
+	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
+	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
+	private _radius = callSelf(getShrapnelRadius);
+	#ifdef DEBUG_GRENADES
+	private _debugRays = [];
+	#endif
+	private _usr = getSelf(activator);
+	private _sectorCount = callSelf(getShrapnelSectorCount);
+	private _traceConfig = [
+		_origin,
+		_sourceVis,
+		_radius,
+		_sectorCount,
+		360 / _sectorCount,
+		randInt(0,_sectorCount - 1),
+		callSelf(getShrapnelMinElevation),
+		callSelf(getShrapnelMaxElevation)
+	];
+	private _fallbackImpactEffect = "SLIGHT_DAM_BETON" call lightSys_getConfigIdByName;
+	private _accumulator = createHashMapFromArray [
+		[EXPLOSION_SHRAPNEL_QUEUE,[]],
+		[EXPLOSION_SHRAPNEL_OBJECTS,createHashMap],
+		[EXPLOSION_SHRAPNEL_DUST,[]]
+	];
+
+	for "_i" from 1 to callSelf(getShrapnelCount) do {
+		private _rayData = callSelfParams(traceShrapnelRay,_traceConfig arg _i);
+		_rayData params ["_hitData","_endPos"];
+		#ifdef DEBUG_GRENADES
+		private _rayEnd = _endPos;
+		private _hitObj = _hitData select 0;
+		if !isNullReference(_hitObj) then {_rayEnd = _hitData select 1};
+		_debugRays pushBack [_origin,_rayEnd,[1,0.65,0,0.85]];
+		#endif
+		callSelfParams(collectShrapnelHit,_origin arg _radius arg _usr arg _fallbackImpactEffect arg _hitData arg _accumulator);
+	};
+
+	callSelfParams(finalizeShrapnelImpacts,_context arg _radius arg _usr arg _accumulator);
+	#ifdef DEBUG_GRENADES
+	_debugRays
+	#endif
+};
+
+func(sendExplosionPresentation)
+{
+	objParams_1(_context);
+	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
+	private _concussionRadius = callSelf(getConcussionRadius);
+	private _shakeRadius = callSelf(getBlastShakeRadius);
+	private _effectId = "SLIGHT_FX_GRENADE_1" call lightSys_getConfigIdByName;
+	private _effectUp = vec3(0,0,1);
+	private _distance = 0;
+	private _intensity = 0;
+	private _shakeFactor = 0;
+	{
+		if (isNullReference(_x) || {!isExistsObject(_x)}) then {continue};
+		_distance = _origin distance (callSelfParams(getExplosionMobPosition,_x));
+		callFuncParams(_x,sendInfo,"do_fe" arg [_origin arg _effectId arg _effectUp arg 0.55]);
+		if (_distance <= _shakeRadius) then {
+			_shakeFactor = linearConversion [
+				0,
+				_shakeRadius,
+				_distance,
+				1,
+				callSelf(getBlastShakeEdgeFactor),
+				true
+			];
+			callFuncParams(_x,addCamShake,callSelf(getBlastShakeCenterPositionPower) * _shakeFactor arg callSelf(getBlastShakeCenterDirectionPower) * _shakeFactor arg callSelf(getBlastShakeFrequency) arg callSelf(getBlastShakeDuration));
+		};
+		if (_distance <= _concussionRadius) then {
+			_intensity = linearConversion [0,_concussionRadius,_distance,1,0.05,true];
+			callFuncParams(_x,sendInfo,"grenade_concussion" arg [_origin arg _intensity]);
+		};
+	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
+};
+
+#ifdef DEBUG_GRENADES
+func(sendExplosionDebug)
+{
+	objParams_3(_context,_radius,_rays);
+	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
+	{
+		if (isNullReference(_x) || {!isExistsObject(_x)}) then {continue};
+		callFuncParams(_x,sendInfo,"grenade_debug" arg [_origin arg _radius arg _rays]);
+	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
+};
+#endif
+
+// A ray aimed at the model origin can be stopped by the object itself.
+// Put a world explosive's detonation point just above its rotated visual bounds
+// so neither blast nor client visibility depends on which end faces the mob.
+func(getExplosionOrigin)
+{
+	objParams_1(_sourceVis);
+	if !callSelf(isInWorld) exitWith {
+		private _holder = callSelfParams(getMobOwnerFromLoc,getSelf(loc));
+		if !isNullReference(_holder) exitWith {
+			private _selection = "spine3";
+			if (getSelf(slot) == INV_HAND_L) then {_selection = "lefthand"};
+			if (getSelf(slot) == INV_HAND_R) then {_selection = "righthand"};
+			callSelfParams(getMobSelectionPosition,_holder arg _selection)
+		};
+		getPosATL _sourceVis vectorAdd [0,0,0.15]
+	};
+
+	private _bounds = boundingBoxReal _sourceVis;
+	private _min = _bounds select 0;
+	private _max = _bounds select 1;
+	private _centerWorld = callSelfParams(getVisualCenter,_sourceVis);
+	private _topZ = _centerWorld select 2;
+	private _corners = [
+		[_min select 0,_min select 1,_min select 2],
+		[_max select 0,_min select 1,_min select 2],
+		[_min select 0,_max select 1,_min select 2],
+		[_max select 0,_max select 1,_min select 2],
+		[_min select 0,_min select 1,_max select 2],
+		[_max select 0,_min select 1,_max select 2],
+		[_min select 0,_max select 1,_max select 2],
+		[_max select 0,_max select 1,_max select 2]
+	];
+	{
+		_topZ = _topZ max ((_sourceVis modelToWorldVisual _x) select 2);
+	} foreach _corners;
+	[_centerWorld select 0,_centerWorld select 1,_topZ + 0.05]
+};
+
+// Общая последовательность детонации: звук, визуальные эффекты, урон взрывом
+// и осколками. Класс-владелец сам решает, что делать до/после взрыва
+// (например, граната дополнительно отрывает руку, а мина удаляется).
+func(performExplosion)
+{
+	objParams();
+	private _sourceVis = ifcheck(callSelf(isInWorld),getSelf(loc),callSelf(getBasicLoc));
+	private _origin = callSelfParams(getExplosionOrigin,_sourceVis);
+	callSelfParams(playSound,"atmos\grenade-explosion-" + str randInt(1,3) arg rand(0.8,1.2) arg callSelf(getExplosionSoundDistance) arg 1 arg _origin);
+	private _context = callSelfParams(createExplosionContext,_origin arg _sourceVis);
+	callSelfParams(sendExplosionPresentation,_context);
+	#ifdef DEBUG_GRENADES
+	private _blastRays =
+	#endif
+	callSelfParams(applyBlastWave,_context);
+	#ifdef DEBUG_GRENADES
+	private _shrapnelRays =
+	#endif
+	callSelfParams(applyShrapnel,_context);
+	#ifdef DEBUG_GRENADES
+	private _blastRadius = callSelf(getBlastRadius);
+	private _debugRays = _blastRays + _shrapnelRays;
+	callSelfParams(sendExplosionDebug,_context arg _blastRadius arg _debugRays);
+	#endif
+};
+
+endregion

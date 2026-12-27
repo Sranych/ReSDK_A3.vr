@@ -1330,6 +1330,15 @@ region(throwing and bullets functions)
 		delete(_throwed);
 	};
 
+	// Множитель урона от взрыва/осколков конкретного источника.
+	// По умолчанию все объекты получают полный урон; наследники могут снижать
+	// его только для выбранного типа источника (например, Mine для взрыва мины).
+	func(getExplosionDamageMultiplier)
+	{
+		objParams_1(_source);
+		1
+	};
+
 endclass
 
 editor_attribute("InterfaceClass")

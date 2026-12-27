@@ -12,6 +12,7 @@
 editor_attribute("InterfaceClass")
 class(ITrapItem) extends(Item)
 	autoref var(trapStruct,nullPtr); //Ссылка на структуру ловушки
+	var(emplacer,"map"); //Источник/владелец установки (для атрибуции урона и логов)
 	getter_func(isTrapActive,!isNullReference(getSelf(trapStruct))); //Создана ли структура ловушки
 	//Работает ли эта ловушка в данный момент
 	getter_func(isTrapEnabled,callSelf(isTrapActive) && {callFunc(getSelf(trapStruct),tIsEnabled)});
@@ -45,6 +46,13 @@ class(ITrapItem) extends(Item)
 		objParams_1(_usr);
 	};
 
+	//Хук для наследников: позволяет настроить созданную структуру триггера
+	//(радиус, задержки и т.п.) сразу после её создания.
+	func(configureTrapStruct)
+	{
+		objParams_1(_struct);
+	};
+
 	//создание или удаление ловушки
 	func(setTrapActive)
 	{
@@ -58,8 +66,17 @@ class(ITrapItem) extends(Item)
 			private _t = ["TrapVirtualStruct",getPosATL getSelf(loc),null,false] call createStructure;
 			setSelf(trapStruct,_t);
 			setVar(_t,trapObj,this);
+			callSelfParams(configureTrapStruct,_t);
 		} else {
-			delete(getSelf(trapStruct)); //potential ptr list owerflow
+			private _trap = getSelf(trapStruct);
+			// Сначала обнуляем ссылку, чтобы объект-ловушка не считался активным
+			// во время своего деструктора/удаления.
+			setSelf(trapStruct,nullPtr);
+			// Удаляем структуру на следующем кадре: она может быть удалена
+			// внутри собственного обработчика триггера. Тогда после вызова
+			// onTriggerActivated в ITrigger.__tOnUpdate объект ещё остаётся
+			// валидным до конца текущего кадра.
+			nextFrameParams({delete(_this)},_trap);
 		};
 
 		_bcond
@@ -68,14 +85,22 @@ class(ITrapItem) extends(Item)
 	func(setTrapEnable)
 	{
 		objParams_1(_mode);
-		if (!callSelf(isTrapActive) && _mode) then {
-			callSelfParams(setTrapActive,true);
-		};
-		if (callSelf(isTrapActive) && !_mode) then {
-			callSelfParams(setTrapActive,false);
-		};
 
-		callFuncParams(getSelf(trapStruct),setTriggerEnalbe,_mode);
+		if (_mode) then {
+			if (!callSelf(isTrapActive)) then {
+				if (!callSelfParams(setTrapActive,true)) exitWith {};
+			};
+			callFuncParams(getSelf(trapStruct),setTriggerEnalbe,true);
+		} else {
+			if (callSelf(isTrapActive)) then {
+				private _trap = getSelf(trapStruct);
+				// Сначала останавливаем поток опроса, затем удаляем структуру.
+				if (!isNullReference(_trap)) then {
+					callFuncParams(_trap,setTriggerEnalbe,false);
+				};
+				callSelfParams(setTrapActive,false);
+			};
+		};
 	};
 
 	func(canPickup)
@@ -100,58 +125,8 @@ class(ITrapItem) extends(Item)
 		callSelfParams(setTrapEnable,false);
 	};
 
-/*	func(onPutdown)
-	{
-		objParams_1(_usr);
-		super();
-	};
-
-	func(onDrop)
-	{
-		objParams_1(_usr);
-		super();
-	};*/
-
-
-
-
-endclass
-
-//Виртуальный триггер ловушки. Не должен быть создан пользователем
-class(TrapVirtualStruct) extends(IStruct)
-	var(model,"a3\structures_f\system\cluttercutter_small_f.p3d");
-
-	#include "..\..\Interfaces\ITrigger.Interface"
-	//attributeParams(hasField,"tDistance" arg "tDelay" arg "tCallDelay");
-	var(tDistance,0.4);
-	var(tDelay,0.1);
-	var(tCallDelay,0.2);
-	var(trapObj,nullPtr);
-
-	func(onTriggerActivated)
-	{
-		objParams_1(_usr);
-		if !isTypeOf(_usr,Mob) exitwith {};//только мобы могу активировать ловушку
-		callFuncParams(getSelf(trapObj),onActivateTrap,_usr);
-		callFuncParams(getSelf(trapObj),setTrapEnable,false);
-	};
-
-	//onEnterArea, onLeaveArea - дают нам возможность на отправку видимых ловушек этим персонажем.
-
-endclass
-
-
-class(Trap) extends(ITrapItem)
-	var(name,"Капкан");
-	var(model,"relicta_models\models\weapons\kapkan\kapkan.p3d");
-	var(material,"MatMetal");
-	var(desc,"Стальной капкан. Используется кочевниками для поимки монстров... и иногда людей.");
-	var(size,ITEM_SIZE_MEDIUM);
-	var(weight,1.35);
-	var(dr,4);
-	getter_func(objectHealthType,OBJECT_TYPE_COMPLEX);
+	//Общая логика взведения/обезвреживания для всех ловушек и мин.
 	getter_func(getMainActionName,ifcheck(callSelf(isTrapActive),"Обезвредить","Активировать"));
-	var(emplacer,"map");
 	func(onMainAction)
 	{
 		objParams_1(_usr);
@@ -186,6 +161,59 @@ class(Trap) extends(ITrapItem)
 		};
 	};
 
+/*	func(onPutdown)
+	{
+		objParams_1(_usr);
+		super();
+	};
+
+	func(onDrop)
+	{
+		objParams_1(_usr);
+		super();
+	};*/
+
+
+
+
+endclass
+
+//Виртуальный триггер ловушки. Не должен быть создан пользователем
+class(TrapVirtualStruct) extends(IStruct)
+	var(model,"a3\structures_f\system\cluttercutter_small_f.p3d");
+
+	#include "..\..\Interfaces\ITrigger.Interface"
+	//attributeParams(hasField,"tDistance" arg "tDelay" arg "tCallDelay");
+	var(tDistance,0.4);
+	var(tDelay,0.1);
+	var(tCallDelay,0.2);
+	var(trapObj,nullPtr);
+
+	func(onTriggerActivated)
+	{
+		objParams_1(_usr);
+		if !isTypeOf(_usr,Mob) exitwith {};//только мобы могу активировать ловушку
+		private _trapObj = getSelf(trapObj);
+		if (isNullReference(_trapObj) || {isdeleted(_trapObj)}) exitWith {};
+		callFuncParams(_trapObj,onActivateTrap,_usr);
+		if (isdeleted(this) || {isdeleted(_trapObj)}) exitWith {};
+		callFuncParams(_trapObj,setTrapEnable,false);
+	};
+
+	//onEnterArea, onLeaveArea - дают нам возможность на отправку видимых ловушек этим персонажем.
+
+endclass
+
+
+class(Trap) extends(ITrapItem)
+	var(name,"Капкан");
+	var(model,"relicta_models\models\weapons\kapkan\kapkan.p3d");
+	var(material,"MatMetal");
+	var(desc,"Стальной капкан. Используется кочевниками для поимки монстров... и иногда людей.");
+	var(size,ITEM_SIZE_MEDIUM);
+	var(weight,1.35);
+	var(dr,4);
+	getter_func(objectHealthType,OBJECT_TYPE_COMPLEX);
 
 	func(getDescFor)
 	{
