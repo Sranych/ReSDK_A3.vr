@@ -255,7 +255,7 @@ class(HeavyMachineGun) extends(IRangedWeapon)
 	var(basicDamage,vec2(5,0));
 
 	getter_func(getReqMagazineType,"MagazineHeavyMachineGun");
-	getter_func(getAmmoCaliber,"12,7x108мм");
+	getter_func(getAmmoCaliber,"12.7x108мм");
 	getter_func(getShootDamageType,DAMAGE_TYPE_PIERCING_LA);
 	var(allowedSlots,[INV_BACKPACK]);
 	//sounds
