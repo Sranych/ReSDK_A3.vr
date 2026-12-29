@@ -12,7 +12,7 @@ Count modules: 34
  - [CraftMenu](client//CraftMenu.md) - 3 files
  - [DiscordRPC](client//DiscordRPC.md) - 3 files
  - [GeometryFixer](client//GeometryFixer.md) - 3 files
- - [GrenadeEffects](client//GrenadeEffects.md) - 3 files
+ - [ExplosiveEffects](client//ExplosiveEffects.md) - 3 files
  - [Hud](client//Hud.md) - 1 files
  - [InputSystem](client//InputSystem.md) - 6 files
  - [Interactions](client//Interactions.md) - 22 files

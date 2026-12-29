@@ -72,29 +72,22 @@ func(getMobOwnerFromLoc)
 
 region(explosion)
 
-func(hasBlastLine)
+// Возвращает точку первого препятствия в ATL или пустой массив, если путь свободен.
+func(getBlastLineBlocker)
 {
 	objParams_4(_origin,_targetPos,_sourceVis,_targetVis);
-	private _hits = [
-		_origin,
-		_targetPos,
-		_sourceVis,
-		_targetVis,
-		8,
-		true,
-		false,
-		false
-	] call si_getIntersectObjects;
+	private _hits = [_origin,_targetPos,_sourceVis,_targetVis,8,true,false,true] call si_getIntersectObjects;
 	private _blockingIndex = _hits findIf {
-		private _hitTarget = [_x] call si_handleObjectReturnCheckVirtual;
+		private _hitTarget = [_x select 0] call si_handleObjectReturnCheckVirtual;
 		isNullReference(_hitTarget) || {not_equals(_hitTarget,this)}
 	};
-	_blockingIndex == -1
+	if (_blockingIndex == -1) exitWith {[]};
+	(_hits select _blockingIndex) select 1
 };
 
-// Spatial queries are rooted at the explosion, not at the grenade's current
-// inventory/world owner. The latter made an in-hand grenade see its holder
-// while a thrown grenade could miss every mob around the detonation point.
+// Пространственные проверки начинаются от эпицентра.
+// Привязка к владельцу гранаты в руке или в мире ошибочно включала держащего персонажа.
+// После броска такая привязка могла пропустить всех персонажей вокруг взрыва.
 func(getExplosionMobs)
 {
 	objParams_2(_origin,_radius);
@@ -125,9 +118,9 @@ func(getMobSelectionPosition)
 	_owner modelToWorldVisual (_owner selectionPosition _selection)
 };
 
-// Select the body region nearest to the detonation using actual animated
-// model selections. Object origins are not reliable indicators of whether a
-// grenade is above, below, or beside a person.
+// Найти ближайшую к эпицентру часть тела по фактическим точкам анимированной модели.
+// Начало координат модели не позволяет надёжно определить, находится ли граната
+// выше, ниже или сбоку от персонажа.
 func(getBlastMobTargetData)
 {
 	objParams_2(_mob,_origin);
@@ -193,10 +186,10 @@ func(addBlastWaveTarget)
 	};
 };
 
-// One spatial set for blast damage. Mobs use their authoritative owner model;
-// other damageable objects retain the nearby visual that was discovered. A
-// downward probe also catches broad floors and structures whose object origin
-// lies outside the radius even though their geometry is directly below it.
+// Общий набор целей взрывной волны. Для персонажей используется их основная модель.
+// Для остальных повреждаемых объектов используется модель, найденная поблизости.
+// Проверка вниз также находит широкие полы и конструкции, чья геометрия находится под взрывом,
+// даже если начало координат объекта за пределами радиуса.
 func(getBlastWaveTargets)
 {
 	objParams_2(_context,_radius);
@@ -236,8 +229,9 @@ func(getBlastWaveTargets)
 	values _targets
 };
 
-// Returns [impact-or-center position, unobstructed]. A hit on another visual
-// belonging to the same virtual object is still a valid blast path.
+// Возвращает [точка попадания или центр, путь свободен].
+// Другая модель того же виртуального объекта тоже считается попаданием в цель.
+// В отладочной сборке дополнительно возвращает конечную точку и препятствие в AGL.
 func(getBlastObjectTargetData)
 {
 	objParams_4(_origin,_target,_sourceVis,_targetVis);
@@ -253,6 +247,9 @@ func(getBlastObjectTargetData)
 		true
 	] call si_getIntersectObjects;
 	private _result = [_center,true];
+	#ifdef DEBUG_EXPLOSIONS
+	_result append [_center,[]];
+	#endif
 	private _rayResolved = false;
 	{
 		if (_rayResolved) exitWith {};
@@ -260,17 +257,26 @@ func(getBlastObjectTargetData)
 		private _hitTarget = [_hitVisual] call si_handleObjectReturnCheckVirtual;
 		if (!isNullReference(_hitTarget) && {equals(_hitTarget,this)}) then {continue};
 		_result = [_hitPos,equals(_hitTarget,_target)];
+		#ifdef DEBUG_EXPLOSIONS
+		private _hitAgl = ASLToAGL (ATLToASL _hitPos);
+		if (_result select 1) then {
+			_result append [_hitAgl,[]];
+		} else {
+			_result append [_center,_hitAgl];
+		};
+		#endif
 		_rayResolved = true;
 	} foreach _hits;
 	_result
 };
 
-// Returns [target, position, unobstructed, is-mob, target-zone].
+// Возвращает [цель, позиция, путь свободен, цель является персонажем, зона поражения].
+// В отладочной сборке добавляет конечную точку и препятствие в AGL.
 func(getBlastTargetData)
 {
 	objParams_3(_origin,_sourceVis,_targetRecord);
 	_targetRecord params ["_target","_targetVis","_preferredPos"];
-	// Earlier blast hits can destroy other entries in the captured target set.
+	// Предыдущие попадания могли уничтожить другие объекты из списка целей.
 	if isNullReference(_target) exitWith {[]};
 	if equals(_target,this) exitWith {[]};
 
@@ -280,40 +286,68 @@ func(getBlastTargetData)
 		private _mobData = callSelfParams(getBlastMobTargetData,_target arg _origin);
 		private _targetZone = _mobData select 0;
 		private _targetPos = _mobData select 1;
-		[
-			_target,
-			_targetPos,
-			callSelfParams(hasBlastLine,_origin arg _targetPos arg _sourceVis arg _targetVis),
-			true,
-			_targetZone
-		]
+		private _blockerPos = callSelfParams(getBlastLineBlocker,_origin arg _targetPos arg _sourceVis arg _targetVis);
+		private _hasLine = count _blockerPos == 0;
+		private _result = [_target,_targetPos,_hasLine,true,_targetZone];
+		#ifdef DEBUG_EXPLOSIONS
+		if (!_hasLine) then {_blockerPos = ASLToAGL (ATLToASL _blockerPos)};
+		_result append [_targetPos,_blockerPos];
+		#endif
+		_result
 	};
 
 	if (count _preferredPos > 0) exitWith {
-		[_target,_preferredPos,true,false,TARGET_ZONE_TORSO]
+		private _result = [_target,_preferredPos,true,false,TARGET_ZONE_TORSO];
+		#ifdef DEBUG_EXPLOSIONS
+		_result append [ASLToAGL (ATLToASL _preferredPos),[]];
+		#endif
+		_result
 	};
 	private _objectData = callSelfParams(getBlastObjectTargetData,_origin arg _target arg _sourceVis arg _targetVis);
-	[_target,_objectData select 0,_objectData select 1,false,TARGET_ZONE_TORSO]
+	private _result = [_target,_objectData select 0,_objectData select 1,false,TARGET_ZONE_TORSO];
+	#ifdef DEBUG_EXPLOSIONS
+	_result append (_objectData select [2,2]);
+	#endif
+	_result
 };
 
 func(applyBlastDamage)
 {
 	objParams_6(_target,_targetPos,_targetZone,_isMob,_damage,_distance);
+	#ifdef DEBUG_EXPLOSIONS
+	private _outcome = ["none"];
+	#endif
 	private _cause = callSelf(getExplosionDamageCause);
 	if (_isMob) exitWith {
-		callFuncParams(_target,applyDamage,_damage arg DAMAGE_TYPE_BLAST arg _targetZone arg DIR_RANDOM arg _cause);
+		private _damageArgs = [_damage,DAMAGE_TYPE_BLAST,_targetZone,DIR_RANDOM,_cause];
+		#ifdef DEBUG_EXPLOSIONS
+		// После причины идёт необязательная информация об оружии.
+		_damageArgs append [nil,_outcome];
+		#endif
+		callFuncParamsInline(_target,applyDamage,_damageArgs);
 		if (_distance <= (callSelf(getBlastRadius) * 0.35)) then {
 			private _secondaryZone = callSelfParams(getBlastSecondaryZone,_target arg _targetZone);
-			callFuncParams(_target,applyDamage,round ((_damage * 0.5) max 1) arg DAMAGE_TYPE_BLAST arg _secondaryZone arg DIR_RANDOM arg _cause);
+			_damageArgs set [0,round ((_damage * 0.5) max 1)];
+			_damageArgs set [2,_secondaryZone];
+			_damageArgs set [3,DIR_RANDOM];
+			callFuncParamsInline(_target,applyDamage,_damageArgs);
 		};
+		#ifdef DEBUG_EXPLOSIONS
+		_outcome select 0
+		#endif
 	};
 
 	private _objectDamage = round (_damage * callSelf(getBlastObjectDamageMultiplier));
 	// Для объектов применяем сопротивление цели взрывной волне от этого источника.
 	_objectDamage = round (_objectDamage * callFuncParams(_target,getExplosionDamageMultiplier,this arg true));
-	// Scoped exref consumed by sendDamageVisualOnPos throughout nested damage.
+	// Локальный флаг exref виден в sendDamageVisualOnPos и во вложенных вызовах урона.
 	private _suppressObjectDamageSounds = true;
+	#ifdef DEBUG_EXPLOSIONS
+	callFuncParams(_target,applyDamage,_objectDamage arg DAMAGE_TYPE_BLAST arg _targetPos arg _cause arg _outcome);
+	_outcome select 0
+	#else
 	callFuncParams(_target,applyDamage,_objectDamage arg DAMAGE_TYPE_BLAST arg _targetPos arg _cause);
+	#endif
 };
 
 func(applyBlastWave)
@@ -323,7 +357,7 @@ func(applyBlastWave)
 	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
 	private _radius = callSelf(getBlastRadius);
 	#ifdef DEBUG_EXPLOSIONS
-	private _debugRays = [];
+	private _debugResults = [];
 	#endif
 	private _baseDamage = callSelf(getBlastDamageDice) call gurps_throwdices;
 
@@ -332,18 +366,35 @@ func(applyBlastWave)
 		if (count _targetData == 0) then {continue};
 		_targetData params ["_target","_targetPos","_hasLine","_isMob","_targetZone"];
 		private _distance = _origin distance _targetPos;
+		if (_distance > _radius) then {continue};
 		#ifdef DEBUG_EXPLOSIONS
-		private _rayColor = [1,0,0,0.85];
-		if (_hasLine) then {_rayColor = [0,1,0,0.85]};
-		_debugRays pushBack [_origin,_targetPos,_rayColor];
+		// В RPC передаём только лучи с известными трёхмерными координатами.
+		private _drawPos = _targetData param [5,[]];
+		private _positionType = [0,0,0];
 		#endif
-		if (_distance > _radius || {!_hasLine}) then {continue};
+		if (!_hasLine) then {
+			#ifdef DEBUG_EXPLOSIONS
+			private _blockerPos = _targetData param [6,[]];
+			if (_drawPos isEqualTypeArray _positionType && {_blockerPos isEqualTypeArray _positionType}) then {
+				_debugResults pushBack [_drawPos,"blocked",_blockerPos];
+			};
+			#endif
+			continue;
+		};
 		private _factor = linearConversion [0,_radius,_distance,1,callSelf(getBlastEdgeDamageFactor),true];
 		private _damage = round ((_baseDamage * _factor) max 1);
+		#ifdef DEBUG_EXPLOSIONS
+		private _outcome =
+		#endif
 		callSelfParams(applyBlastDamage,_target arg _targetPos arg _targetZone arg _isMob arg _damage arg _distance);
+		#ifdef DEBUG_EXPLOSIONS
+		if (_drawPos isEqualTypeArray _positionType) then {
+			_debugResults pushBack [_drawPos,_outcome,[]];
+		};
+		#endif
 	} foreach callSelfParams(getBlastWaveTargets,_context arg _radius);
 	#ifdef DEBUG_EXPLOSIONS
-	_debugRays
+	_debugResults
 	#endif
 };
 
@@ -356,8 +407,8 @@ func(sendShrapnelDust)
 		_x params ["_hitPos","_normal","_effectId"];
 		{
 			if (isNullReference(_x) || {!isExistsObject(_x)}) then {continue};
-			// Match the ordinary melee impact lifetime. Holding the emitter open
-			// for 0.35 seconds turned each fragment strike into a smoke cloud.
+			// Использовать ту же длительность эффекта, что и при обычном ударе в ближнем бою.
+			// При длительности 0,35 секунды каждое попадание осколка создавало облако дыма.
 			callFuncParams(_x,sendInfo,"do_fe" arg [_hitPos arg _effectId arg _normal]);
 		} foreach _recipients;
 	} foreach _impacts;
@@ -380,8 +431,8 @@ func(rollShrapnelDamage)
 	round (((_dice call gurps_throwdices) * _factor) max 1)
 };
 
-// Returns [intersection data, unobstructed ray end]. Random calls stay here so
-// each ray retains the original azimuth/elevation consumption order.
+// Возвращает [данные пересечения, конец свободного луча].
+// Случайные углы вычисляются здесь, чтобы сохранить порядок выбора азимута и угла возвышения.
 func(traceShrapnelRay)
 {
 	objParams_2(_traceConfig,_rayIndex);
@@ -391,7 +442,12 @@ func(traceShrapnelRay)
 	private _elevation = rand(_minElevation,_maxElevation);
 	private _direction = [sin _azimuth * cos _elevation,cos _azimuth * cos _elevation,sin _elevation];
 	private _endPos = _origin vectorAdd (_direction vectorMultiply _radius);
+	#ifdef DEBUG_EXPLOSIONS
+	private _hitData = [_origin,_endPos,_sourceVis,objNull,true] call si_getIntersectData;
+	[_hitData,_endPos]
+	#else
 	[[_origin,_endPos,_sourceVis] call si_getIntersectData,_endPos]
+	#endif
 };
 
 func(collectShrapnelHit)
@@ -455,7 +511,7 @@ func(applyShrapnel)
 	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
 	private _radius = callSelf(getShrapnelRadius);
 	#ifdef DEBUG_EXPLOSIONS
-	private _debugRays = [];
+	private _debugFragments = [];
 	#endif
 	private _usr = getSelf(activator);
 	private _sectorCount = callSelf(getShrapnelSectorCount);
@@ -480,17 +536,16 @@ func(applyShrapnel)
 		private _rayData = callSelfParams(traceShrapnelRay,_traceConfig arg _i);
 		_rayData params ["_hitData","_endPos"];
 		#ifdef DEBUG_EXPLOSIONS
-		private _rayEnd = _endPos;
-		private _hitObj = _hitData select 0;
-		if !isNullReference(_hitObj) then {_rayEnd = _hitData select 1};
-		_debugRays pushBack [_origin,_rayEnd,[1,0.65,0,0.85]];
+		private _hitSurface = _hitData select 3;
+		private _rayEnd = ifcheck(_hitSurface,ASLToAGL (ATLToASL (_hitData select 1)),_endPos);
+		_debugFragments pushBack [_rayEnd,_hitSurface];
 		#endif
 		callSelfParams(collectShrapnelHit,_origin arg _radius arg _usr arg _fallbackImpactEffect arg _hitData arg _accumulator);
 	};
 
 	callSelfParams(finalizeShrapnelImpacts,_context arg _radius arg _usr arg _accumulator);
 	#ifdef DEBUG_EXPLOSIONS
-	_debugRays
+	_debugFragments
 	#endif
 };
 
@@ -522,7 +577,7 @@ func(sendExplosionPresentation)
 		};
 		if (_distance <= _concussionRadius) then {
 			_intensity = linearConversion [0,_concussionRadius,_distance,1,0.05,true];
-			callFuncParams(_x,sendInfo,"grenade_concussion" arg [_origin arg _intensity]);
+			callFuncParams(_x,sendInfo,"explosive_concussion" arg [_origin arg _intensity]);
 		};
 	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
 };
@@ -530,18 +585,18 @@ func(sendExplosionPresentation)
 #ifdef DEBUG_EXPLOSIONS
 func(sendExplosionDebug)
 {
-	objParams_3(_context,_radius,_rays);
+	objParams_4(_context,_radius,_blastResults,_fragments);
 	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
 	{
 		if (isNullReference(_x) || {!isExistsObject(_x)}) then {continue};
-		callFuncParams(_x,sendInfo,"grenade_debug" arg [_origin arg _radius arg _rays]);
+		callFuncParams(_x,sendInfo,"explosive_debug" arg [_origin arg _radius arg _blastResults arg _fragments]);
 	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
 };
 #endif
 
-// A ray aimed at the model origin can be stopped by the object itself.
-// Put a world explosive's detonation point just above its rotated visual bounds
-// so neither blast nor client visibility depends on which end faces the mob.
+// Луч к началу координат модели может упереться в саму модель.
+// Эпицентр предмета в мире размещаем чуть выше границ его повёрнутой модели,
+// чтобы расчёт волны и видимость эффекта не зависели от ориентации предмета.
 func(getExplosionOrigin)
 {
 	objParams_1(_sourceVis);
@@ -589,17 +644,16 @@ func(performExplosion)
 	private _context = callSelfParams(createExplosionContext,_origin arg _sourceVis);
 	callSelfParams(sendExplosionPresentation,_context);
 	#ifdef DEBUG_EXPLOSIONS
-	private _blastRays =
+	private _blastResults =
 	#endif
 	callSelfParams(applyBlastWave,_context);
 	#ifdef DEBUG_EXPLOSIONS
-	private _shrapnelRays =
+	private _fragments =
 	#endif
 	callSelfParams(applyShrapnel,_context);
 	#ifdef DEBUG_EXPLOSIONS
 	private _blastRadius = callSelf(getBlastRadius);
-	private _debugRays = _blastRays + _shrapnelRays;
-	callSelfParams(sendExplosionDebug,_context arg _blastRadius arg _debugRays);
+	callSelfParams(sendExplosionDebug,_context arg _blastRadius arg _blastResults arg _fragments);
 	#endif
 };
 

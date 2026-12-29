@@ -169,34 +169,40 @@ si_handleObjectReturnCheckVirtual = {
 	#endif
 };
 
-//Получает информацию об объекте пересечения в виде: [object, intersect position as ATL,vectorUp lod]
+// Возвращает объект, точку пересечения в ATL и нормаль поверхности.
+// При запросе четвёртое поле подтверждает пересечение, в том числе с грунтом.
 //При изменении данной функции исправь реализацию в interact::th::getItscData()
 si_getIntersectData = {
-	params ["_p1","_p2",["_ig1",objnull],["_ig2",objnull]];
+	params ["_p1","_p2",["_ig1",objNull],["_ig2",objNull],["_includeSurfaceHit",false]];
 	private _ins = lineIntersectsSurfaces [
-  		AGLToASL _p1,
-  		AGLToASL _p2,
-  		_ig1,
+		AGLToASL _p1,
+		AGLToASL _p2,
+		_ig1,
 		_ig2,
 		true,
 		1,
 		INTERACT_LODS_CHECK_STANDART
- 	];
-	if (count _ins == 0) exitWith {[objnull,[0,0,0],[0,0,0]]};
-	if isNotSecondPassObject(_ins select 0 select 2) exitWith {
-		[_ins select 0 select 2,asltoatl (_ins select 0 select 0),_ins select 0 select 1]
+	];
+	if (count _ins > 0 && {!isNotSecondPassObject(_ins select 0 select 2)}) then {
+		_ins = lineIntersectsSurfaces [
+			AGLToASL _p1,
+			AGLToASL _p2,
+			_ig1,
+			_ig2,
+			true,
+			1,
+			INTERACT_LODS_CHECK_GEOM
+		];
 	};
-	_ins = lineIntersectsSurfaces [
-		AGLToASL _p1,
-		AGLToASL _p2,
-  		_ig1,
-		_ig2,
-		true,
-		1,
-		INTERACT_LODS_CHECK_GEOM
- 	];
-	if (count _ins == 0) exitWith {[objnull,[0,0,0],[0,0,0]]};
-	[_ins select 0 select 2,asltoatl (_ins select 0 select 0),_ins select 0 select 1]
+
+	private _hitSurface = count _ins > 0;
+	private _result = [objNull,[0,0,0],[0,0,0]];
+	if (_hitSurface) then {
+		(_ins select 0) params ["_position","_normal","_object"];
+		_result = [_object,ASLToATL _position,_normal];
+	};
+	if (_includeSurfaceHit) then {_result pushBack _hitSurface};
+	_result
 };
 
 si_getIntersectDataV2 = {

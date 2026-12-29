@@ -1387,6 +1387,11 @@ region(Log macros)
 	{
 		// количество урона, тип повреждений, хитзона, причина урона
 		objParams_6(_amount,_type,_hitZone,_dir,_cause,_vec2WeaponInfo);
+		#ifdef DEBUG_EXPLOSIONS
+		// Одна запись объединяет попадания волны в несколько частей тела.
+		private _blastOutcome = _this param [7,[]];
+		private _reportBlastOutcome = _type == DAMAGE_TYPE_BLAST && {count _blastOutcome > 0};
+		#endif
 
 		#ifdef SP_MODE
 			sp_checkWSim("damage");
@@ -1430,6 +1435,11 @@ region(Log macros)
 		_amount = callSelfParams(onDrProtectProcess,_hitZone arg _amount arg _type);
 
 		if (_amount <= 0) then {
+			#ifdef DEBUG_EXPLOSIONS
+			if (_reportBlastOutcome && {(_blastOutcome select 0) == "none"}) then {
+				_blastOutcome set [0,"absorbed"];
+			};
+			#endif
 			rp_log("No damage pass on DR. Dmg %1; Part %2",_amount arg _bodyPart);
 			MOD(_postMessageEffect, + " Урон был незначителен");
 			if isRuleCritAttackInRange(
@@ -1605,6 +1615,9 @@ region(Log macros)
 				[this,_woundType arg _type arg _woundSize arg _bodyPart arg _hitZone] call woundSystem_onWoundProcess;
 			};
 
+			#ifdef DEBUG_EXPLOSIONS
+			if (_reportBlastOutcome) then {_blastOutcome set [0,"damaged"]};
+			#endif
 			//Когда по части последний раз нанесли урон
 			setVar(callSelfParams(getPart,_bodyPart),lastDamageTime,tickTime);
 			setSelf(lastDamageTime,tickTime);

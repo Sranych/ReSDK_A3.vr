@@ -976,8 +976,9 @@ vs_calcLowpassEffect = {
 	        _q = _q min 1;
         };
 
-		if (grenadefx_hearingIntensity > 0) then {
-			_cutoff = _cutoff min linearConversion [0,1,grenadefx_hearingIntensity,22000,700,true];
+		private _hearingIntensity = missionNamespace getVariable ["explosivefx_hearingIntensity",0];
+		if (_hearingIntensity > 0) then {
+			_cutoff = _cutoff min linearConversion [0,1,_hearingIntensity,22000,700,true];
 			_q = _q min 1;
 		};
     };

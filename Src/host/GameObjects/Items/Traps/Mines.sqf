@@ -214,7 +214,12 @@ class(Mine) extends(ITrapItem)
 			};
 		};
 		// При успешной цепной реакции пропускаем урон от взрыва, запустившего детонацию.
-		if (_chained) exitWith {};
+		if (_chained) exitWith {
+			#ifdef DEBUG_EXPLOSIONS
+			private _blastOutcome = _this param [5,[]];
+			if (count _blastOutcome > 0) then {_blastOutcome set [0,"detonation"]};
+			#endif
+		};
 
 		if (!isNullVar(_cause) && {equalTypes(_cause,"")} && {equals(_cause,"attack")}) then {
 			// _caller передаётся боевой системой только при атаке персонажа.

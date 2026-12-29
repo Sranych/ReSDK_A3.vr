@@ -23,7 +23,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 272](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L272)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 278](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L278)
 ## debug_t(data)
 
 Type: constant
@@ -37,7 +37,7 @@ Replaced value:
 ```sqf
 traceformat("[THROW_DEBUG]: %1",data)
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 278](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L278)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 284](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L284)
 ## debug_line(p,v,clr)
 
 Type: constant
@@ -54,7 +54,7 @@ Replaced value:
 __D_IL_OBJ = "Sign_Arrow_F" createVehicle [0,0,0]; si_debug_listVectors pushBack __D_IL_OBJ; \
 __D_IL_OBJ setPosAtl p; __D_IL_OBJ setVectorUp v; __D_IL_OBJ setObjectTexture [0,format["#(rgb,8,8,3)color(%1,%2,%3,1)",clr select 0,clr select 1,clr select 2]];
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 279](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L279)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 285](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L285)
 ## debug_t(data)
 
 Type: constant
@@ -68,7 +68,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 284](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L284)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 290](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L290)
 ## debug_line(p,v,clr)
 
 Type: constant
@@ -84,7 +84,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 285](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L285)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 291](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L291)
 ## logshotgun(txt,vars)
 
 Type: constant
@@ -99,7 +99,7 @@ Replaced value:
 ```sqf
 errorformat("[SH_DEBUG_SHOTGUN]: %1 %2",txt arg [vars]);
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 492](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L492)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 498](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L498)
 ## logshotgun(txt,vars)
 
 Type: constant
@@ -114,7 +114,7 @@ Replaced value:
 ```sqf
 
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 494](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L494)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 500](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L500)
 ## si_internal_rayObject
 
 Type: Variable
@@ -138,7 +138,7 @@ Initial value:
 ```sqf
 [] //obj, vecpos, vecdir, dist, precdown, downlevel, speed
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 275](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L275)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 281](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L281)
 ## si_debug_listVectors
 
 Type: Variable
@@ -152,7 +152,7 @@ Initial value:
 ```sqf
 []
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 282](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L282)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 288](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L288)
 ## si_throwModes
 
 Type: Variable
@@ -164,7 +164,7 @@ Initial value:
 ```sqf
 [...
 ```
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 635](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L635)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 641](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L641)
 ## si_throwingProcess
 
 Type: function
@@ -204,10 +204,11 @@ Type: function
 Description: При изменении данной функции исправь реализацию в interact::th::getItscData()
 - Param: _p1
 - Param: _p2
-- Param: _ig1 (optional, default objnull)
-- Param: _ig2 (optional, default objnull)
+- Param: _ig1 (optional, default objNull)
+- Param: _ig2 (optional, default objNull)
+- Param: _includeSurfaceHit (optional, default false)
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 174](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L174)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 175](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L175)
 ## si_getIntersectDataV2
 
 Type: function
@@ -218,7 +219,7 @@ Description:
 - Param: _ig1 (optional, default objnull)
 - Param: _ig2 (optional, default objnull)
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 202](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L202)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 208](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L208)
 ## si_getIntersectObjects
 
 Type: function
@@ -233,7 +234,7 @@ Description:
 - Param: _retAsVObj (optional, default false)
 - Param: _retIPos (optional, default false)
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 221](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L221)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 227](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L227)
 ## si_addThrowTask
 
 Type: function
@@ -250,7 +251,7 @@ Description:
 - Param: _throwMode (optional, default SI_TM_THROW)
 - Param: _addPenaltySupressFire
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 288](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L288)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 294](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L294)
 ## si_onFlyWorldActionLoad
 
 Type: function
@@ -258,7 +259,7 @@ Type: function
 Description: например взрыв летящей гранаты
 - Param: _tempObj
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 411](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L411)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 417](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L417)
 ## si_onThrowingEnd
 
 Type: function
@@ -267,7 +268,7 @@ Description:
 - Param: _tempObj
 - Param: _barrierObj
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 427](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L427)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 433](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L433)
 ## si_onBulletAct
 
 Type: function
@@ -276,7 +277,7 @@ Description:
 - Param: _tempObj
 - Param: _barrierObj
 
-File: [host\ServerInteraction\ServerInteractionInit.sqf at line 456](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L456)
+File: [host\ServerInteraction\ServerInteractionInit.sqf at line 462](../../../Src/host/ServerInteraction/ServerInteractionInit.sqf#L462)
 # ServerInteractionShared.sqf
 
 ## addInteractSecondPassObj(path)

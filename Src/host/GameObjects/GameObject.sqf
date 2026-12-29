@@ -1790,6 +1790,11 @@ class(IDestructible) extends(GameObject)
 	{
 		// количество урона, тип повреждений, мировая позиция по которой пришлись повреждения, (опциональная) причина урона
 		objParams_4(_amount,_type,_worldPos,_cause);
+		#ifdef DEBUG_EXPLOSIONS
+		// Необязательная запись результата передаётся только для отладки взрывной волны.
+		private _blastOutcome = _this param [5,[]];
+		private _reportBlastOutcome = _type == DAMAGE_TYPE_BLAST && {count _blastOutcome > 0};
+		#endif
 		//traceformat("%1::applyDamage main - count: %2; dt: %3; pos: %4; cause: %5",this arg _amount arg _type arg _worldPos arg _cause);
 		private _canUseEffect = true;
 		private _canUseSound = true;
@@ -1849,6 +1854,11 @@ class(IDestructible) extends(GameObject)
 		_useBlockSound = _amount <= 0;
 		call _effector;
 
+		#ifdef DEBUG_EXPLOSIONS
+		if (_reportBlastOutcome) then {
+			_blastOutcome set [0,ifcheck(_amount > 0,"damaged","absorbed")];
+		};
+		#endif
 		modSelf(hp,- _amount);
 		private _newhp = getSelf(hp);
 		private _maxhp = getSelf(hpMax);
@@ -1872,12 +1882,18 @@ class(IDestructible) extends(GameObject)
 			callSelfParams(onChangeObjectHP,3);
 			private _rr = (getSelf(ht) call gurps_rollstd);
 			if DICE_ISFAIL(getRollType(_rr)) then {
+				#ifdef DEBUG_EXPLOSIONS
+				if (_reportBlastOutcome) then {_blastOutcome set [0,"destroyed"]};
+				#endif
 				callSelf(onDestroyed);
 				delete(this);
 			};
 		};
 		if (_newhp <= (-5*_maxhp)) exitWith {
 			callSelfParams(onChangeObjectHP,4);
+			#ifdef DEBUG_EXPLOSIONS
+			if (_reportBlastOutcome) then {_blastOutcome set [0,"destroyed"]};
+			#endif
 			callSelf(onDestroyed);
 			delete(this);
 		};

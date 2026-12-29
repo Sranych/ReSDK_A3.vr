@@ -255,7 +255,14 @@
 	#define SERVERDISABLEDLLCHECK
 #endif
 
+#ifndef EDITOR
+	#ifndef DEBUG
+		#undef DEBUG_EXPLOSIONS
+	#endif
+#endif
+
 #ifdef RELEASE
+	#undef DEBUG_EXPLOSIONS
 	#undef ENABLE_RPCLOG_CONSOLE_CLIENT
 	#undef DISABLETEAMSPEAK
 #endif

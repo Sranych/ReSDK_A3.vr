@@ -5,4 +5,5 @@
 ## [Руководство по редактору и созданию контента](EditorGuides/README.md)
 ## [Архитектура проекта](PROJECT_ARCHITECTURE.md)
 ## [Руководство по программированию](ScriptingGuides/README.md)
+## [Проектная документация для разработчиков](Project/README.md)
 ## [Сгенерированная API документация](API/README.md)
