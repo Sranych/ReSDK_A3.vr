@@ -373,16 +373,9 @@ region(Inventory control)
 		if ((count getSelf(playerClients)) == 0) exitWith {};
 
 		//Ищем пулемёт только в прямых слотах, включая руки
-		private _hasHmg = false;
-		{
-			if (!_hasHmg) then {
-				if (!isNullReference(_x)) then {
-					if isTypeOf(_x,HeavyMachineGun) then {
-						_hasHmg = true;
-					};
-				};
-			};
-		} foreach (values getSelf(slots));
+		private _hasHmg = ((values getSelf(slots)) findIf {
+			!isNullReference(_x) && {isTypeOf(_x,HeavyMachineGun)}
+		}) >= 0;
 
 		//Применяем только разницу штрафа, чтобы перенос между слотами не суммировал DX
 		private _oldDxPenalty = getSelf(__hmgDxPenalty);
@@ -531,8 +524,9 @@ region(Inventory control)
 			callFuncParams(_part,updateGermsAt,_item);
 		};
 
-		//Пересчитываем эффект пулемёта после изменения состава слотов
-		callSelfParams(_hmgReconcile,false);
+		if isTypeOf(_item,HeavyMachineGun) then {
+			callSelfParams(_hmgReconcile,false);
+		};
 	};
 
 	// Internal unsafe method for remove item from slot
@@ -572,8 +566,9 @@ region(Inventory control)
 		//останавливаем прогресс при уничтожении предмета
 		callSelfParams(stopProgress,true);
 
-		//Пересчитываем эффект пулемёта после изменения состава слотов
-		callSelfParams(_hmgReconcile,false);
+		if isTypeOf(_item,HeavyMachineGun) then {
+			callSelfParams(_hmgReconcile,false);
+		};
 	};
 
 
