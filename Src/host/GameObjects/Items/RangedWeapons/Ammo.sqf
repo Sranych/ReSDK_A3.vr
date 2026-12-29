@@ -193,7 +193,7 @@ class(AmmoHeavy) extends(IAmmoBase)
 	getterconst_func(getCasingType,"BulletCaseHeavy");
 endclass
 
-		class(BulletCaseHeavy) extends(BulletCase)
-		var(model,"a3\weapons_f\ammo\cartridge_127.p3d");
-		getterconst_func(getCaliber,"12.7мм");
-	endclass
+class(BulletCaseHeavy) extends(BulletCase)
+	var(model,"a3\weapons_f\ammo\cartridge_127.p3d");
+	getterconst_func(getCaliber,"12.7мм");
+endclass

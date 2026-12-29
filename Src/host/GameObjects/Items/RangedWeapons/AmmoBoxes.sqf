@@ -281,7 +281,7 @@ endclass
 	endclass
 
 class(AmmoBoxHeavy) extends(AmmoBoxBase)
-	getter_func(createdType,"AmmoHeavy");
-	getter_func(initialCount,200);
+	getterconst_func(createdType,"AmmoHeavy");
+	getterconst_func(initialCount,200);
 	var(model,"sterben_top\am_items\props\wastes\ammobox01\ammobox01.p3d");
 endclass

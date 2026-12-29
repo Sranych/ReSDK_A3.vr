@@ -368,7 +368,7 @@ endclass
 	endclass
 
 class(MagazineHeavyMachineGun) extends(IMagazineBase)
-	var(name,"Магазин ""Толстяка""");
+	var(name,"Магазин ""Судьи""");
 	var(model,"a3\structures_f_epb\items\military\ammobox_rounds_f.p3d");
 	var(material,"MatMetal");
 	var(weight,gramm(1850));
@@ -377,4 +377,4 @@ class(MagazineHeavyMachineGun) extends(IMagazineBase)
 endclass
 	class(MagazineHeavyMachineGunLoaded) extends(MagazineHeavyMachineGun)
 		getterconst_func(initialAmmo,"AmmoHeavy");
-	endclass	
+	endclass
