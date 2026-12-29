@@ -92,3 +92,69 @@ traps_syncObject = {
 	_obj hideObject (!_doKnown);
 	
 }; rpcAdd("syncTrap",traps_syncObject);
+
+#ifdef EDITOR
+// При горячей перезагрузке флаг отладки может быть уже снят.
+if !isNullVar(traps_debugDrawHandle) then {
+	removeMissionEventHandler ["Draw3D",traps_debugDrawHandle];
+	traps_debugDrawHandle = null;
+	traps_debugLines = null;
+};
+#ifdef DEBUG_TRAPS
+/*
+	Заранее строим контуры единичного радиуса. Вблизи рисуем кольца
+	в трёх плоскостях, вдали оставляем только горизонтальное кольцо.
+*/
+private _makeRing = {
+	params ["_step","_axes"];
+	private _segments = [];
+	{
+		_x params ["_u","_v"];
+		for "_angle" from 0 to (360 - _step) step _step do {
+			private _next = _angle + _step;
+			_segments pushBack [
+				(_u vectorMultiply (cos _angle)) vectorAdd (_v vectorMultiply (sin _angle)),
+				(_u vectorMultiply (cos _next)) vectorAdd (_v vectorMultiply (sin _next))
+			];
+		};
+	} forEach _axes;
+	_segments
+};
+private _horizontal = [[1,0,0],[0,1,0]];
+traps_debugNearRing = [30,[_horizontal,[[1,0,0],[0,0,1]],[[0,1,0],[0,0,1]]]] call _makeRing;
+traps_debugFarRing = [45,[_horizontal]] call _makeRing;
+traps_debugLines = [];
+traps_debugRefreshAt = 0;
+traps_debugDrawHandle = addMissionEventHandler ["Draw3D",{
+	// Видимость и координаты обновляем по таймеру. Готовые линии рисуем каждый кадр.
+	if (diag_tickTime >= traps_debugRefreshAt) then {
+		traps_debugRefreshAt = diag_tickTime + 0.15;
+		private _camera = positionCameraToWorld [0,0,0];
+		private _lines = [];
+		private _triggers = missionNamespace getVariable ["trap_debugTriggers",[]];
+		private _expired = false;
+		{
+			_x params ["_visual","_radius"];
+			if isNullReference(_visual) then {_expired = true; continue};
+			private _center = ASLToAGL (getPosASL _visual);
+			private _distance = _camera distance _center;
+			if (_distance > 40 || {worldToScreen _center isEqualTo []}) then {continue};
+			private _ring = ifcheck(_distance < 8,traps_debugNearRing,traps_debugFarRing);
+			{
+				_x params ["_from","_to"];
+				_lines pushBack [
+					_center vectorAdd (_from vectorMultiply _radius),
+					_center vectorAdd (_to vectorMultiply _radius),
+					[0.1,0.85,1,0.9]
+				];
+			} forEach _ring;
+		} forEach _triggers;
+		if (_expired) then {
+			missionNamespace setVariable ["trap_debugTriggers",_triggers select {!isNullReference(_x select 0)}];
+		};
+		traps_debugLines = _lines;
+	};
+	{drawLine3D _x} forEach traps_debugLines;
+}];
+#endif
+#endif

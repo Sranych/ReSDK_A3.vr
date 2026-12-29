@@ -15,7 +15,7 @@ if !isNullVar(grenadefx_updateHandle) then {
 if (!isNullVar(grenadefx_tinnitusHandle) && {grenadefx_tinnitusHandle != "0"}) then {
 	grenadefx_tinnitusHandle call vs_audio_stopSound;
 };
-#ifdef DEBUG_GRENADES
+#ifdef DEBUG_EXPLOSIONS
 if !isNullVar(grenadefx_debugObjects) then {
 	{deleteVehicle _x} foreach grenadefx_debugObjects;
 };
@@ -32,19 +32,20 @@ decl(float) grenadefx_hearingFadeDuration = 4;
 decl(float) grenadefx_hearingDuration = grenadefx_hearingSteadyDuration + grenadefx_hearingFadeDuration;
 decl(float) grenadefx_tinnitusVolume = 1;
 
-#ifdef DEBUG_GRENADES
+#ifdef DEBUG_EXPLOSIONS
 decl(mesh[]) grenadefx_debugObjects = [];
 #endif
 
 #include "GrenadeEffects_functions.sqf"
 call grenadefx_cleanupLegacyVisualState;
-#ifdef DEBUG_GRENADES
+#ifdef DEBUG_EXPLOSIONS
 #include "GrenadeEffects_debug.sqf"
 #endif
 
 decl(int) grenadefx_updateHandle = startUpdate(grenadefx_update,0.1);
 
 rpcAdd("grenade_concussion",grenadefx_onExplosion);
-#ifdef DEBUG_GRENADES
+#ifdef DEBUG_EXPLOSIONS
+// IExplosive использует RPC grenade_debug и для гранат, и для мин.
 rpcAdd("grenade_debug",grenadefx_onDebugExplosion);
 #endif

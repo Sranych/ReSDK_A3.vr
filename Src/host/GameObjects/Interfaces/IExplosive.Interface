@@ -309,9 +309,8 @@ func(applyBlastDamage)
 	};
 
 	private _objectDamage = round (_damage * callSelf(getBlastObjectDamageMultiplier));
-	// Цель может быть устойчивее к взрыву конкретного источника (например,
-	// мина к взрыву другой мины). Обычные цели возвращают множитель 1.
-	_objectDamage = round (_objectDamage * callFuncParams(_target,getExplosionDamageMultiplier,this));
+	// Для объектов применяем сопротивление цели взрывной волне от этого источника.
+	_objectDamage = round (_objectDamage * callFuncParams(_target,getExplosionDamageMultiplier,this arg true));
 	// Scoped exref consumed by sendDamageVisualOnPos throughout nested damage.
 	private _suppressObjectDamageSounds = true;
 	callFuncParams(_target,applyDamage,_objectDamage arg DAMAGE_TYPE_BLAST arg _targetPos arg _cause);
@@ -323,7 +322,7 @@ func(applyBlastWave)
 	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
 	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
 	private _radius = callSelf(getBlastRadius);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	private _debugRays = [];
 	#endif
 	private _baseDamage = callSelf(getBlastDamageDice) call gurps_throwdices;
@@ -333,7 +332,7 @@ func(applyBlastWave)
 		if (count _targetData == 0) then {continue};
 		_targetData params ["_target","_targetPos","_hasLine","_isMob","_targetZone"];
 		private _distance = _origin distance _targetPos;
-		#ifdef DEBUG_GRENADES
+		#ifdef DEBUG_EXPLOSIONS
 		private _rayColor = [1,0,0,0.85];
 		if (_hasLine) then {_rayColor = [0,1,0,0.85]};
 		_debugRays pushBack [_origin,_targetPos,_rayColor];
@@ -343,7 +342,7 @@ func(applyBlastWave)
 		private _damage = round ((_baseDamage * _factor) max 1);
 		callSelfParams(applyBlastDamage,_target arg _targetPos arg _targetZone arg _isMob arg _damage arg _distance);
 	} foreach callSelfParams(getBlastWaveTargets,_context arg _radius);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	_debugRays
 	#endif
 };
@@ -438,7 +437,7 @@ func(finalizeShrapnelImpacts)
 		private _damage = callSelfParams(rollShrapnelDamage,_objectDistance arg _radius arg _hitCount);
 		// Устойчивость цели к осколкам конкретного источника считается здесь,
 		// пока источник взрыва ещё существует (очередь обрабатывается позже).
-		_damage = round (_damage * callFuncParams(_objectTarget,getExplosionDamageMultiplier,this));
+		_damage = round (_damage * callFuncParams(_objectTarget,getExplosionDamageMultiplier,this arg false));
 		_impactQueue pushBack [_objectTarget,_objectHitPos,_damage,_usr,_objectDistance,callSelf(getShrapnelProjectileName),callSelf(getExplosionDamageCause)];
 	} foreach values (_accumulator get EXPLOSION_SHRAPNEL_OBJECTS);
 
@@ -455,7 +454,7 @@ func(applyShrapnel)
 	private _origin = _context get EXPLOSION_CONTEXT_ORIGIN;
 	private _sourceVis = _context get EXPLOSION_CONTEXT_SOURCE_VISUAL;
 	private _radius = callSelf(getShrapnelRadius);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	private _debugRays = [];
 	#endif
 	private _usr = getSelf(activator);
@@ -480,7 +479,7 @@ func(applyShrapnel)
 	for "_i" from 1 to callSelf(getShrapnelCount) do {
 		private _rayData = callSelfParams(traceShrapnelRay,_traceConfig arg _i);
 		_rayData params ["_hitData","_endPos"];
-		#ifdef DEBUG_GRENADES
+		#ifdef DEBUG_EXPLOSIONS
 		private _rayEnd = _endPos;
 		private _hitObj = _hitData select 0;
 		if !isNullReference(_hitObj) then {_rayEnd = _hitData select 1};
@@ -490,7 +489,7 @@ func(applyShrapnel)
 	};
 
 	callSelfParams(finalizeShrapnelImpacts,_context arg _radius arg _usr arg _accumulator);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	_debugRays
 	#endif
 };
@@ -528,7 +527,7 @@ func(sendExplosionPresentation)
 	} foreach (_context get EXPLOSION_CONTEXT_MOBS);
 };
 
-#ifdef DEBUG_GRENADES
+#ifdef DEBUG_EXPLOSIONS
 func(sendExplosionDebug)
 {
 	objParams_3(_context,_radius,_rays);
@@ -589,15 +588,15 @@ func(performExplosion)
 	callSelfParams(playSound,"atmos\grenade-explosion-" + str randInt(1,3) arg rand(0.8,1.2) arg callSelf(getExplosionSoundDistance) arg 1 arg _origin);
 	private _context = callSelfParams(createExplosionContext,_origin arg _sourceVis);
 	callSelfParams(sendExplosionPresentation,_context);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	private _blastRays =
 	#endif
 	callSelfParams(applyBlastWave,_context);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	private _shrapnelRays =
 	#endif
 	callSelfParams(applyShrapnel,_context);
-	#ifdef DEBUG_GRENADES
+	#ifdef DEBUG_EXPLOSIONS
 	private _blastRadius = callSelf(getBlastRadius);
 	private _debugRays = _blastRays + _shrapnelRays;
 	callSelfParams(sendExplosionDebug,_context arg _blastRadius arg _debugRays);

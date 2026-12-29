@@ -9,13 +9,21 @@
 #include "..\..\GameConstants.hpp"
 
 
+#ifdef EDITOR
+#ifdef DEBUG_TRAPS
+// Данные локального превью. В отрисовку передаём только модель и радиус.
+trap_debugTriggers = [];
+#endif
+#endif
+
 editor_attribute("InterfaceClass")
 class(ITrapItem) extends(Item)
 	autoref var(trapStruct,nullPtr); //Ссылка на структуру ловушки
 	var(emplacer,"map"); //Источник/владелец установки (для атрибуции урона и логов)
 	getter_func(isTrapActive,!isNullReference(getSelf(trapStruct))); //Создана ли структура ловушки
-	//Работает ли эта ловушка в данный момент
-	getter_func(isTrapEnabled,callSelf(isTrapActive) && {callFunc(getSelf(trapStruct),tIsEnabled)});
+	// Опрос запускается только при входе моба в чанк. Отсутствие таймера
+	// не означает, что ловушка обезврежена.
+	getter_func(isTrapEnabled,callSelf(isTrapActive) && {!getVar(getSelf(trapStruct),__tLocker)});
 
 	getterconst_func(activateOnCreate,false); //Будет активировать ловушку при создании
 
@@ -32,6 +40,7 @@ class(ITrapItem) extends(Item)
 	func(__initTrap) //внутренняя функция инициализации при флаге activateOnCreate
 	{
 		objParams();
+		if (isNullReference(this) || {!callSelf(isInWorld)}) exitWith {};
 		callSelfParams(setTrapEnable,true);
 	};
 
@@ -46,40 +55,42 @@ class(ITrapItem) extends(Item)
 		objParams_1(_usr);
 	};
 
-	//Хук для наследников: позволяет настроить созданную структуру триггера
-	//(радиус, задержки и т.п.) сразу после её создания.
-	func(configureTrapStruct)
-	{
-		objParams_1(_struct);
-	};
+	getterconst_func(getTrapStructType,"TrapVirtualStruct");
 
-	//создание или удаление ловушки
+	// Создаёт триггер или останавливает его и откладывает удаление.
 	func(setTrapActive)
 	{
 		objParams_1(_mode);
-		if equals(_mode,callSelf(isTrapActive)) exitWith {false}; //already setted
+		if equals(_mode,callSelf(isTrapActive)) exitWith {false};
 
-		private _bcond = true;
-
-		if (_mode) then {
-			if !callSelf(isInWorld) exitWith {_bcond = false};
-			private _t = ["TrapVirtualStruct",getPosATL getSelf(loc),null,false] call createStructure;
-			setSelf(trapStruct,_t);
-			setVar(_t,trapObj,this);
-			callSelfParams(configureTrapStruct,_t);
-		} else {
-			private _trap = getSelf(trapStruct);
-			// Сначала обнуляем ссылку, чтобы объект-ловушка не считался активным
-			// во время своего деструктора/удаления.
-			setSelf(trapStruct,nullPtr);
-			// Удаляем структуру на следующем кадре: она может быть удалена
-			// внутри собственного обработчика триггера. Тогда после вызова
-			// onTriggerActivated в ITrigger.__tOnUpdate объект ещё остаётся
-			// валидным до конца текущего кадра.
-			nextFrameParams({delete(_this)},_trap);
+		if (_mode) exitWith {
+			if !callSelf(isInWorld) exitWith {false};
+			private _trigger = [callSelf(getTrapStructType),getPosATL getSelf(loc),null,false] call createStructure;
+			if (isNullVar(_trigger) || {isNullReference(_trigger)}) exitWith {false};
+			setSelf(trapStruct,_trigger);
+			setVar(_trigger,trapObj,this);
+			#ifdef EDITOR
+			#ifdef DEBUG_TRAPS
+			trap_debugTriggers pushBack [getVar(_trigger,loc),getVar(_trigger,tDistance)];
+			#endif
+			#endif
+			true
 		};
 
-		_bcond
+		/*
+			Сразу останавливаем опрос и разрываем обе ссылки. Удаляем структуру
+			на следующем кадре, чтобы её обработчик успел завершиться.
+		*/
+		private _trigger = getSelf(trapStruct);
+		callFuncParams(_trigger,setTriggerEnalbe,false);
+		setSelf(trapStruct,nullPtr);
+		setVar(_trigger,trapObj,nullPtr);
+
+		private _removeTrigger = {
+			if (!isNullReference(_this) && {!isdeleted(_this)}) then {delete(_this)};
+		};
+		nextFrameParams(_removeTrigger,_trigger);
+		true
 	};
 	//Включение системного объекта ловушки
 	func(setTrapEnable)
@@ -87,19 +98,10 @@ class(ITrapItem) extends(Item)
 		objParams_1(_mode);
 
 		if (_mode) then {
-			if (!callSelf(isTrapActive)) then {
-				if (!callSelfParams(setTrapActive,true)) exitWith {};
-			};
+			if (!callSelf(isTrapActive) && {!callSelfParams(setTrapActive,true)}) exitWith {};
 			callFuncParams(getSelf(trapStruct),setTriggerEnalbe,true);
 		} else {
-			if (callSelf(isTrapActive)) then {
-				private _trap = getSelf(trapStruct);
-				// Сначала останавливаем поток опроса, затем удаляем структуру.
-				if (!isNullReference(_trap)) then {
-					callFuncParams(_trap,setTriggerEnalbe,false);
-				};
-				callSelfParams(setTrapActive,false);
-			};
+			callSelfParams(setTrapActive,false);
 		};
 	};
 
@@ -141,17 +143,18 @@ class(ITrapItem) extends(Item)
 	func(onChangeTrapState)
 	{
 		objParams_1(_usr);
+		// Пока шло действие, мину могли поднять или перевести в состояние детонации.
+		if (!callSelf(isInWorld) || {!callSelf(canUseMainAction)}) exitWith {};
 		private _prevstate = callSelf(isTrapEnabled);
 		private _roll = callFuncParams(_usr,checkSkill,"traps");
 		if (getRollType(_roll) in [DICE_FAIL,DICE_CRITFAIL] && _prevstate) exitWith {
 			callFuncParams(_usr,meSay,"допускает фатальную ошибку при обезвреживании " + callSelfParams(getNameFor,_usr));
-			if (_prevstate) then {
-				callSelfParams(setTrapEnable,!_prevstate);
-				callSelfParams(onActivateHandTrap,_usr);
-			};
+			callSelfParams(setTrapEnable,false);
+			callSelfParams(onActivateHandTrap,_usr);
 		};
 
 		callSelfParams(setTrapEnable,!_prevstate);
+		if (callSelf(isTrapEnabled) == _prevstate) exitWith {};
 
 		if (_prevstate) then {
 			callFuncParams(_usr,meSay,"разряжает " + callSelfParams(getNameFor,_usr));
@@ -192,11 +195,12 @@ class(TrapVirtualStruct) extends(IStruct)
 	func(onTriggerActivated)
 	{
 		objParams_1(_usr);
-		if !isTypeOf(_usr,Mob) exitwith {};//только мобы могу активировать ловушку
+		if !isTypeOf(_usr,Mob) exitWith {};
 		private _trapObj = getSelf(trapObj);
 		if (isNullReference(_trapObj) || {isdeleted(_trapObj)}) exitWith {};
 		callFuncParams(_trapObj,onActivateTrap,_usr);
-		if (isdeleted(this) || {isdeleted(_trapObj)}) exitWith {};
+		// При осечке мина оставляет отключение триггера этому обработчику.
+		if (isNullReference(this) || {isNullReference(getSelf(trapObj))}) exitWith {};
 		callFuncParams(_trapObj,setTrapEnable,false);
 	};
 

@@ -90,15 +90,17 @@ func(__tOnUpdate)
 	//lock update check
 	if getSelf(__tLocker) exitWith {};
 	
-	_dist = getSelf(tDistance);
-	_loc = getSelf(loc);
+	private _dist = getSelf(tDistance);
+	private _loc = getSelf(loc);
 	{
 		if ((getVar(_x,owner) distance _loc) <= _dist) then {
 			callSelfParams(onTriggerActivated,_x);
-			// Обработчик мог выключить/заблокировать триггер (например, дуд
-			// мины). В этом случае не читаем дальше поля и не перевзводим его.
-			if getSelf(__tLocker) then { break; };
-			_tCallDelay = getSelf(tCallDelay);
+			/*
+				Обработчик мины может остановить триггер прямо во время опроса.
+				Выходим из цикла до чтения полей и планирования повторной активации.
+			*/
+			if (isNullReference(this) || {getSelf(__tLocker)}) then {break};
+			private _tCallDelay = getSelf(tCallDelay);
 			if (_tCallDelay == -1) exitWith {
 				setSelf(__tLocker,true);
 				callSelfParams(setTriggerWork,false);
@@ -106,9 +108,9 @@ func(__tOnUpdate)
 			};
 			if (_tCallDelay > 0) then {
 				setSelf(__tLocker,true);
-				_code = {
+				private _code = {
 					objParams();
-					if isNullObject(this) exitWith {};
+					if isNullReference(this) exitWith {};
 					setSelf(__tLocker,false);
 				};
 				invokeAfterDelayParams(_code,_tCallDelay,this);
