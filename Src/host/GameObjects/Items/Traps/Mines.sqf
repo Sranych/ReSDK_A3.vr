@@ -21,7 +21,8 @@
 // Урон получает сама мина. Её служебному триггеру не нужны материал и расчёт HP.
 editor_attribute("HiddenClass")
 class(MineVirtualStruct) extends(TrapVirtualStruct)
-	var(tDistance,0.20);
+	// Радиус срабатывания триггера мины
+	var(tDistance,0.25);
 	getterconst_func(canApplyDamage,false);
 endclass
 
@@ -40,7 +41,7 @@ class(Mine) extends(ITrapItem)
 
 	// === Ручки настройки мины ===
 	// Время от срабатывания (наступания/попытки снять) до взрыва.
-	// Случайная задержка запала (значения можно менять при балансировке).
+	// Случайная задержка запала в секундах.
 	getterconst_func(getFuseDurationMin,0.2);
 	getterconst_func(getFuseDurationMax,0.5);
 	// Шанс, что попадание пули вызовет немедленный взрыв мины.
@@ -53,11 +54,20 @@ class(Mine) extends(ITrapItem)
 	// Задержка цепного взрыва от соседней мины.
 	getterconst_func(getChainDetonationDelayMin,0.2);
 	getterconst_func(getChainDetonationDelayMax,0.4);
+	// Количество осколков мины и радиус взрыва
+	getterconst_func(getShrapnelCount,50);
+	getterconst_func(getBlastRadius,4);
+	// Базовый урон одного попадания осколка d6
+	getterconst_func(getShrapnelDamageDice,1);
+	// Базовый урон взрывной волны d6
+	getterconst_func(getBlastDamageDice,5);
+	// Доля базового урона волны на границе радиуса. От центра до края множитель снижается линейно.
+	getterconst_func(getBlastEdgeDamageFactor,0.1);
 	// Имя осколка мины для текста попадания и причина урона в логах.
 	getterconst_func(getShrapnelProjectileName,"осколок мины");
 	getterconst_func(getExplosionDamageCause,di_mine);
-	getterconst_func(getShrapnelMinElevation,30);
-	getterconst_func(getShrapnelMaxElevation,50);
+	getterconst_func(getShrapnelMinElevation,10);
+	getterconst_func(getShrapnelMaxElevation,90);
 	// Множители урона мине от взрыва/осколков другой мины и гранаты.
 	// Остальной урон (пули, огонь, ближний бой) наносится без изменений.
 	getterconst_func(getMineExplosionDamageMultiplier,0.1);
