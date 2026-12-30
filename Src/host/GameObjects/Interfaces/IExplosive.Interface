@@ -73,13 +73,14 @@ func(getMobOwnerFromLoc)
 region(explosion)
 
 // Возвращает точку первого препятствия в ATL или пустой массив, если путь свободен.
+// При проверке укрытия персонажа волна проходит через предметы.
 func(getBlastLineBlocker)
 {
 	objParams_4(_origin,_targetPos,_sourceVis,_targetVis);
-	private _hits = [_origin,_targetPos,_sourceVis,_targetVis,8,true,false,true] call si_getIntersectObjects;
+	private _hits = [_origin,_targetPos,_sourceVis,_targetVis,-1,true,false,true] call si_getIntersectObjects;
 	private _blockingIndex = _hits findIf {
 		private _hitTarget = [_x select 0] call si_handleObjectReturnCheckVirtual;
-		isNullReference(_hitTarget) || {not_equals(_hitTarget,this)}
+		isNullReference(_hitTarget) || {not_equals(_hitTarget,this) && {!callFunc(_hitTarget,isItem)}}
 	};
 	if (_blockingIndex == -1) exitWith {[]};
 	(_hits select _blockingIndex) select 1
