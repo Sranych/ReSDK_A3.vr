@@ -21,9 +21,59 @@
 // Урон получает сама мина. Её служебному триггеру не нужны материал и расчёт HP.
 editor_attribute("HiddenClass")
 class(MineVirtualStruct) extends(TrapVirtualStruct)
-	// Радиус срабатывания триггера мины
+	// Радиус срабатывания триггера мины.
 	var(tDistance,0.25);
+	// Опрос продолжается после нажатия до схода персонажа.
+	var(tCallDelay,0);
+	// Единственный элемент хранит факт нажатия, даже если персонажа удалили.
+	var_array(pressedBy);
 	getterconst_func(canApplyDamage,false);
+
+	func(onTriggerActivated)
+	{
+		objParams_1(_usr);
+		if (!array_isempty(getSelf(pressedBy)) || {!isTypeOf(_usr,Mob)}) exitWith {};
+		private _mine = getSelf(trapObj);
+		if (isNullReference(_mine) || {isdeleted(_mine)}) exitWith {};
+		if callFuncParams(_mine,onActivateTrap,_usr) then {
+			setSelf(pressedBy,[_usr]);
+		};
+	};
+
+	func(setTriggerWork)
+	{
+		objParams_1(_mode);
+		// При выходе из чанка продолжаем ждать схода. Отключение мины прерывает опрос.
+		if (!_mode && {!getSelf(__tLocker)} && {!array_isempty(getSelf(pressedBy))}) exitWith {};
+		super();
+	};
+
+	func(__tOnUpdate)
+	{
+		updateParams();
+		if getSelf(__tLocker) exitWith {};
+		private _pressedBy = getSelf(pressedBy);
+		if (array_isempty(_pressedBy)) exitWith {super()};
+
+		private _mine = getSelf(trapObj);
+		if (isNullReference(_mine) || {isdeleted(_mine)} || {!callFunc(_mine,isInWorld)} || {isNullReference(getVar(_mine,loc))}) exitWith {
+			setSelf(pressedBy,[]);
+			callSelfParams(setTriggerWork,false);
+		};
+
+		private _pressedMob = _pressedBy select 0;
+		private _hasMob = !isNullReference(_pressedMob) && {!isdeleted(_pressedMob)};
+		private _mobModel = ifcheck(_hasMob,getVar(_pressedMob,owner),objNull);
+		if (!isNullReference(_mobModel) && {(_mobModel distance getSelf(loc)) <= getSelf(tDistance)}) exitWith {};
+
+		setSelf(pressedBy,[]);
+		// При пустом чанке повторного вызова onLeaveArea уже не будет.
+		if (array_isempty(getSelf(tListInside))) then {
+			callSelfParams(setTriggerWork,false);
+		};
+		private _activator = ifcheck(_hasMob,_pressedMob,nullPtr);
+		callFuncParams(_mine,startMineFuse,_activator arg true);
+	};
 endclass
 
 class(Mine) extends(ITrapItem)
@@ -40,13 +90,12 @@ class(Mine) extends(ITrapItem)
 	getterconst_func(objectHealthType,OBJECT_TYPE_COMPLEX);
 
 	// === Ручки настройки мины ===
-	// Время от срабатывания (наступания/попытки снять) до взрыва.
-	// Случайная задержка запала в секундах.
+	// Задержка до взрыва после схода с мины или опасного обращения, в секундах.
 	getterconst_func(getFuseDurationMin,0.2);
 	getterconst_func(getFuseDurationMax,0.5);
 	// Шанс, что попадание пули вызовет немедленный взрыв мины.
 	getterconst_func(getBulletDetonateChance,10);
-	// Шанс осечки при наступании: 10 = 10% несрабатываний, 90% запуск запала.
+	// Шанс осечки в процентах. При успешном нажатии запал ждёт схода персонажа.
 	getterconst_func(getStepDudChance,10);
 	// Шанс цепной детонации от взрывной волны гранаты/другой мины.
 	getterconst_func(getGrenadeDetonationChance,2);
@@ -78,7 +127,7 @@ class(Mine) extends(ITrapItem)
 	getterconst_func(getActivationSoundPitchMin,0.9);
 	getterconst_func(getActivationSoundPitchMax,1.1);
 	getterconst_func(getActivationSoundDistance,35);
-	// Звук успешного срабатывания запала — отдельный звук, не похожий на осечку.
+	// Звук чеки при наступании и при опасном обращении с миной.
 	getterconst_func(getFuseSound,"guns\pin_pull");
 	getterconst_func(getFuseSoundPitchMin,0.95);
 	getterconst_func(getFuseSoundPitchMax,1.05);
@@ -151,7 +200,7 @@ class(Mine) extends(ITrapItem)
 		callSelfParams(playSound,callSelf(getActivationSound) arg _pitch arg callSelf(getActivationSoundDistance) arg 1 arg (getPosATL getSelf(loc)));
 	};
 
-	// Отдельный звук успешного запуска запала (не совпадает со звуком осечки).
+	// Воспроизводит звук чеки с небольшим разбросом высоты тона.
 	func(playFuseSound)
 	{
 		objParams();
@@ -261,36 +310,49 @@ class(Mine) extends(ITrapItem)
 		true
 	};
 
-	// Запускает запал: звук срабатывания и отложенный взрыв.
-	// Вызывается при наступании (TrapVirtualStruct) или при опасном обращении.
+	// Запускает отложенный взрыв при сходе с мины или при опасном обращении.
 	func(startMineFuse)
 	{
-		objParams_1(_usr);
-		if (!callSelf(isInWorld) || {!(getSelf(mineState) in [MINE_STATE_SAFE,MINE_STATE_ARMED])}) exitWith {};
+		params ['this',"_usr",["_steppedOff",false]];
+		if (!(getSelf(mineState) in [MINE_STATE_SAFE,MINE_STATE_ARMED]) || {!callSelf(isInWorld)} || {isNullReference(getSelf(loc))}) exitWith {};
 
 		setSelf(mineState,MINE_STATE_FUSE);
 		if (!isNullReference(_usr)) then {
 			setSelf(activator,_usr);
 		};
-		callSelf(playFuseSound);
+		if (_steppedOff) then {
+			callSelfParams(playSound,"electronics\lightswitch" arg 1 arg 7 arg 0.65 arg (getPosATL getSelf(loc)));
+		} else {
+			callSelf(playFuseSound);
+		};
 		callSelfParams(setTrapEnable,false);
 
 		private _duration = rand(callSelf(getFuseDurationMin),callSelf(getFuseDurationMax)) max 0;
 		callSelfAfter(detonateMine,_duration);
 	};
 
-	// При осечке TrapVirtualStruct выключит триггер после возврата из метода.
+	// Возвращает true, если триггер должен дождаться схода персонажа.
 	func(onActivateTrap)
 	{
 		objParams_1(_usr);
-		if (getSelf(mineState) != MINE_STATE_ARMED) exitWith {};
+		if (getSelf(mineState) != MINE_STATE_ARMED || {!callSelf(isInWorld)} || {isNullReference(getSelf(loc))}) exitWith {false};
 		if (prob_new(callSelf(getStepDudChance))) exitWith {
 			// Сухой щелчок, как у гранаты с бракованным запалом.
 			setSelf(mineState,MINE_STATE_SAFE);
 			callSelf(playDudSound);
 			callSelfParams(worldSay,"Мина сухо щёлкает. Взрыватель не сработал." arg "event" arg 20 arg false);
+			callSelfParams(setTrapEnable,false);
+			false
 		};
-		callSelfParams(startMineFuse,_usr);
+
+		callSelf(playFuseSound);
+		private _message = pick [
+			"Мина издаёт леденящий щелчок.",
+			"Мина отзывается резким щелчком.",
+			"Из мины раздаётся металлический щелчок."
+		];
+		callSelfParams(worldSay,"<t color='#AD1D1D' size='1.3'>" + _message + "</t>" arg "default" arg 7 arg false);
+		true
 	};
 
 	// Опасное обращение с взведённой миной (например, попытка поднять).
